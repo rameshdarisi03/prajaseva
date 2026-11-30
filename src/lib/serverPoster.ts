@@ -37,6 +37,7 @@ export interface PosterData {
   constituencyName?: string;
   constituencySlogan?: string;
   mlaName?: string;
+  organizationSlug?: string;
 }
 
 function formatDate(isoStr?: string | null): string {
@@ -480,7 +481,7 @@ export async function generateServerPosterBuffer(data: PosterData): Promise<Buff
 
   // Generate QR Code
   const appBaseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://prajaseva-one.vercel.app';
-  const qrUrl = `${appBaseUrl}/p/org_mangalagiri?track=${data.ticketNumber}`;
+  const qrUrl = `${appBaseUrl}/p/${data.organizationSlug || 'org_mangalagiri'}?track=${data.ticketNumber}`;
   const qrDataUrl = await QRCode.toDataURL(qrUrl, { margin: 1, width: 140 });
   const qrImg = await loadImage(qrDataUrl);
 
@@ -545,9 +546,10 @@ export async function generateAndUploadPoster(
       resolvedAt: complaint.resolved_at || new Date().toISOString(),
       submittedForApprovalAt: complaint.submitted_for_approval_at,
       turnaroundTime: turnaroundTime,
-      constituencyName: complaint.organization?.name || 'మంగళగిరి శాసనసభ నియోజకవర్గం',
-      constituencySlogan: complaint.organization?.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...',
-      mlaName: complaint.organization?.mlaName || 'Sri Ramesh Darisi',
+      constituencyName: complaint.organization?.name || 'Constituency Office',
+      constituencySlogan: complaint.organization?.constituency_slogan || complaint.organization?.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...',
+      mlaName: complaint.organization?.mla_name || complaint.organization?.mlaName || 'Constituency Office',
+      organizationSlug: complaint.organization?.slug || 'org_mangalagiri',
     });
 
     const storagePath = `posters/${complaint.ticket_number}_victory_poster_${Date.now()}.jpg`;
@@ -569,7 +571,7 @@ export async function generateAndUploadPoster(
     // Archive to Zoho WorkDrive asynchronously
     try {
       const folderId = await resolveComplaintFolder({
-        constituencyName: complaint.organization?.name || 'Mangalagiri',
+        constituencyName: complaint.organization?.name || 'Constituency',
         wardNumber: complaint.ward?.ward_number || '01',
         ticketNumber: complaint.ticket_number,
       });

@@ -264,7 +264,7 @@ export async function PATCH(req: NextRequest) {
 
           // Archive official victory poster to Zoho WorkDrive
           const folderId = await resolveComplaintFolder({
-            constituencyName: complaint.organization?.name || 'Mangalagiri',
+            constituencyName: complaint.organization?.name || 'Constituency',
             wardNumber: complaint.ward?.ward_number || '01',
             ticketNumber: complaint.ticket_number,
           });
@@ -316,8 +316,8 @@ export async function PATCH(req: NextRequest) {
           citizenName: complaint.citizen_name,
           ticketNumber: complaint.ticket_number,
           category: complaint.category,
-          wardName: complaint.ward?.name || 'Mangalagiri',
-          mlaName: complaint.organization?.mla_name || 'Ramesh Darisi',
+          wardName: complaint.ward?.name || complaint.organization?.name || 'Constituency',
+          mlaName: complaint.organization?.mla_name || 'Constituency Office',
           posterUrl: posterUrl || '',
           turnaroundTime: turnaroundStr,
           mlaGroupId: complaint.organization?.whatsapp_group_mla,

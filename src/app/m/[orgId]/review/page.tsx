@@ -761,7 +761,7 @@ export default function ReviewQAPage({
                           {ticket.citizen_name}
                         </div>
                         <div className="text-[11px] text-slate-500 truncate mt-0.5">
-                          Ward {ticket.ward?.ward_number || '01'} • {ticket.location_address || 'Mangalagiri'}
+                          Ward {ticket.ward?.ward_number || '01'} • {ticket.location_address || 'Constituency'}
                         </div>
                         <div className="text-[10px] text-emerald-600 font-semibold mt-0.5">
                           ✓ GPS Verified ({ticket.proximity_meters || 22}m)
@@ -841,7 +841,7 @@ export default function ReviewQAPage({
                               )}
                             </div>
                             <div className="text-[11px] text-slate-600 truncate mt-0.5" title={ticket.location_address || ''}>
-                              {ticket.location_address || 'Mangalagiri Assembly'}
+                              {ticket.location_address || 'Constituency Location'}
                             </div>
                           </td>
 
@@ -1011,7 +1011,7 @@ export default function ReviewQAPage({
                         {t.citizen_name}
                       </span>
                       <span className="text-[11px] text-slate-500 truncate">
-                        {t.category} • {t.location_address || 'Mangalagiri'}
+                        {t.category} • {t.location_address || 'Constituency'}
                       </span>
                     </div>
 

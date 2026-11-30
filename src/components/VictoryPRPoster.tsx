@@ -231,7 +231,8 @@ export default function VictoryPRPoster({
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('praja_coalition_branding');
+      const storageKey = org?.slug ? `praja_coalition_branding_${org.slug}` : 'praja_coalition_branding';
+      const saved = localStorage.getItem(storageKey) || localStorage.getItem('praja_coalition_branding');
       if (saved) {
         const parsed = JSON.parse(saved);
         if (!parsed.parties) parsed.parties = DEFAULT_PARTIES;
@@ -239,7 +240,7 @@ export default function VictoryPRPoster({
         if (parsed.posterLang) setActiveLang(parsed.posterLang);
       }
     } catch {}
-  }, []);
+  }, [org?.slug]);
 
   // Sync when parent updates config prop
   useEffect(() => {

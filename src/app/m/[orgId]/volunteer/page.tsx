@@ -410,7 +410,7 @@ export default function VolunteerDeskPage({
                     <MapPin className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
                     <div>
                       <span className="text-xs font-bold text-slate-900 block">
-                        {detailTicket.location_address || 'Mangalagiri'}
+                        {detailTicket.location_address || 'Constituency Location'}
                       </span>
                       <span className="text-[11px] text-slate-500">
                         {detailTicket.latitude && detailTicket.longitude
@@ -777,7 +777,7 @@ export default function VolunteerDeskPage({
 
                     <div className="min-w-0 flex-1 space-y-1">
                       <div className="text-xs font-bold text-slate-900 truncate">
-                        {ticket.location_address || 'Mangalagiri'}
+                        {ticket.location_address || 'Constituency Location'}
                       </div>
                       <div className="text-[11px] text-slate-500 truncate flex items-center gap-1">
                         <MapPin className="w-3 h-3 text-red-500 shrink-0" />

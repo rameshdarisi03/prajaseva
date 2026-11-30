@@ -209,7 +209,8 @@ export default function SettingsAndQRPage({
     }
 
     try {
-      const savedCoalition = localStorage.getItem('praja_coalition_branding');
+      const storageKey = `praja_coalition_branding_${orgParam}`;
+      const savedCoalition = localStorage.getItem(storageKey) || localStorage.getItem('praja_coalition_branding');
       if (savedCoalition) {
         setCoalitionConfig(JSON.parse(savedCoalition));
       }
@@ -229,6 +230,7 @@ export default function SettingsAndQRPage({
   const handleSaveCoalitionConfig = (e: React.FormEvent) => {
     e.preventDefault();
     try {
+      localStorage.setItem(`praja_coalition_branding_${orgParam}`, JSON.stringify(coalitionConfig));
       localStorage.setItem('praja_coalition_branding', JSON.stringify(coalitionConfig));
       setSaveSuccessMsg('✓ Coalition leadership & poster branding settings saved!');
       setTimeout(() => setSaveSuccessMsg(null), 4000);

@@ -548,7 +548,7 @@ export default function OperationsBoardPage({
                   {t.landmarkLabel}
                 </span>
                 <p className="text-slate-800 font-medium">
-                  {detailTicket.location_address || 'Mangalagiri Assembly Constituency'}
+                  {detailTicket.location_address || 'Constituency Location'}
                 </p>
               </div>
 
@@ -1354,7 +1354,7 @@ export default function OperationsBoardPage({
                         <span className="text-slate-300">•</span>
                         <span className="text-slate-500 text-[11px] truncate flex items-center gap-1">
                           <MapPin className="w-3 h-3 text-red-500 shrink-0" />
-                          Ward {ticketWard?.ward_number || '01'} • {ticket.location_address || 'Mangalagiri'}
+                          Ward {ticketWard?.ward_number || '01'} • {ticket.location_address || 'Constituency'}
                         </span>
                       </div>
                     </div>

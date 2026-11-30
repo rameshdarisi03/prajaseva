@@ -280,7 +280,7 @@ export default function ScopedCitizenPortal({
           const defaultLat = 16.4419;
           const defaultLng = 80.5649;
           setCoords({ lat: defaultLat, lng: defaultLng });
-          setLocationName('Mangalagiri Central Area, AP');
+          setLocationName(org?.name || 'Constituency Location');
           setGpsLoading(false);
         },
         { enableHighAccuracy: true, timeout: 8000, maximumAge: 10000 }
