@@ -757,19 +757,12 @@ export default function FounderPortalPage() {
                 )}
               </div>
 
-              {/* 2. Domain & Branding */}
+              {/* 2. Branding & Slogan */}
               <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
                 <p className="text-xs font-extrabold text-[#EECDA3] flex items-center gap-1.5">
-                  <Globe className="w-4 h-4" /> Domain & Branding Slot
+                  <Sparkles className="w-4 h-4" /> Branding & Slogan
                 </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <input
-                    type="text"
-                    value={customDomain}
-                    onChange={(e) => setCustomDomain(e.target.value)}
-                    placeholder="Custom Domain (e.g. seva.constituency.in)"
-                    className="w-full h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
-                  />
+                <div className="grid grid-cols-1 gap-3">
                   <input
                     type="text"
                     value={partyName}
@@ -782,7 +775,7 @@ export default function FounderPortalPage() {
                     value={constituencySlogan}
                     onChange={(e) => setConstituencySlogan(e.target.value)}
                     placeholder="Constituency Slogan"
-                    className="sm:col-span-2 w-full h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
+                    className="w-full h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
                   />
                 </div>
               </div>
