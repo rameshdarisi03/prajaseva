@@ -8,6 +8,7 @@ import { Complaint } from '@/types';
 import { calculateTurnaround } from '@/lib/dateUtils';
 import { IndianLanguage } from '@/lib/mgmtI18n';
 import { EXTRA_I18N, fitTextClass } from '@/lib/extraI18n';
+import { resolveLocalizedSlogan } from '@/lib/sloganTranslator';
 
 export interface LeaderProfile {
   enabled: boolean;
@@ -363,7 +364,7 @@ export default function VictoryPRPoster({
       `📍 ${ticket.location_address || 'వార్డు పరిధి'}\n` +
       `⏱️ ${t.inTurnaround}: ${turnaroundTime}\n` +
       `📋 #${ticket.ticket_number}\n\n` +
-      `"${org?.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...'}"\n` +
+      `"${resolveLocalizedSlogan(org?.constituencySlogan, activeLang)}"\n` +
       `${t.scanTitle}: ${portalUrl}`
     );
     window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
@@ -589,7 +590,7 @@ export default function VictoryPRPoster({
               {org?.name || 'మంగళగిరి శాసనసభ నియోజకవర్గం'}
             </h2>
             <p className="text-[8px] sm:text-[9px] text-amber-200/80 font-medium">
-              "{org?.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...'}"
+              "{resolveLocalizedSlogan(org?.constituencySlogan, activeLang)}"
             </p>
           </div>
 

@@ -39,6 +39,7 @@ import {
 } from 'lucide-react';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N, fitTextClass } from '@/lib/extraI18n';
+import { resolveLocalizedSlogan } from '@/lib/sloganTranslator';
 import { SUPPORTED_LANGUAGES } from '@/lib/landingI18n';
 import { CITIZEN_TRANSLATIONS } from '@/lib/citizenI18n';
 import { ComplaintCategory, Complaint } from '@/types';
@@ -709,7 +710,7 @@ export default function ScopedCitizenPortal({
               {ct.portalSubtitle}
             </p>
             <h2 className="text-lg font-bold text-white mt-0.5">
-              {MGMT_TRANSLATIONS[lang]?.constituencySlogan || org.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...'}
+              {resolveLocalizedSlogan(org.constituencySlogan, lang)}
             </h2>
           </div>
           <div className="hidden sm:flex items-center gap-2 bg-white/10 backdrop-blur-xs px-3 py-1.5 rounded-full text-xs font-medium border border-white/20">

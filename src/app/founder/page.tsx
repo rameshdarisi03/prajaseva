@@ -22,6 +22,7 @@ import {
   Sparkles,
   RefreshCw,
 } from 'lucide-react';
+import { extractPrimarySlogan } from '@/lib/sloganTranslator';
 
 interface OrganizationItem {
   id: string;
@@ -229,7 +230,7 @@ export default function FounderPortalPage() {
     setPartyName(org.party_name || '');
     setPartyPrimaryColor(org.party_primary_color || '#16A34A');
     setPartySecondaryColor(org.party_secondary_color || '#F59E0B');
-    setConstituencySlogan(org.constituency_slogan || '');
+    setConstituencySlogan(extractPrimarySlogan(org.constituency_slogan));
     setCustomDomain(org.custom_domain || '');
     setWhatsappGroupMla(org.whatsapp_group_mla || '');
     setWhatsappGroupTown(org.whatsapp_group_town || '');

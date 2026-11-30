@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { supabaseAdmin } from '@/lib/supabase';
 import { verifySignedOtpToken } from '@/lib/otpStore';
 import { sendStaffOnboardingMessage } from '@/lib/whatsapp';
+import { extractPrimarySlogan, translateSloganToAllLanguages } from '@/lib/sloganTranslator';
 
 function verifyFounderRequest(req: NextRequest): boolean {
   const masterPhone = (process.env.FOUNDER_PHONE || '9206651295').replace(/\D/g, '').slice(-10);
@@ -116,6 +117,10 @@ export async function POST(req: NextRequest) {
           .replace(/[^a-z0-9_-]/g, '')
       : generateServerOrgId12();
 
+    const cachedSlogan = await translateSloganToAllLanguages(
+      constituencySlogan?.trim() || 'ప్రజల కోసం... ప్రజా సేవలో...'
+    );
+
     const { data: newOrg, error: orgErr } = await supabaseAdmin
       .from('organizations')
       .insert({
@@ -128,7 +133,7 @@ export async function POST(req: NextRequest) {
         party_name: partyName?.trim() || null,
         party_primary_color: partyPrimaryColor || '#16A34A',
         party_secondary_color: partySecondaryColor || '#F59E0B',
-        constituency_slogan: constituencySlogan?.trim() || 'ప్రజల కోసం... ప్రజా సేవలో...',
+        constituency_slogan: cachedSlogan,
         whatsapp_group_mla: whatsappGroupMla?.trim() || null,
         whatsapp_group_town: whatsappGroupTown?.trim() || null,
         infrastructure_mode: infrastructureMode === 'DEDICATED_BYOK' ? 'DEDICATED_BYOK' : 'SHARED',
@@ -226,6 +231,24 @@ export async function PATCH(req: NextRequest) {
       return NextResponse.json({ error: 'Organization ID required' }, { status: 400 });
     }
 
+    let nextSloganValue: string | undefined;
+    if (constituencySlogan?.trim()) {
+      const { data: existingOrg } = await supabaseAdmin
+        .from('organizations')
+        .select('constituency_slogan')
+        .eq('id', id)
+        .maybeSingle();
+
+      const oldPrimary = extractPrimarySlogan(existingOrg?.constituency_slogan);
+      const newPrimary = extractPrimarySlogan(constituencySlogan);
+      const isAlreadyJson = String(existingOrg?.constituency_slogan || '').trim().startsWith('{');
+
+      // Only call Gemini API if the slogan text actually changed or wasn't cached yet
+      if (newPrimary !== oldPrimary || !isAlreadyJson) {
+        nextSloganValue = await translateSloganToAllLanguages(newPrimary);
+      }
+    }
+
     const { data: updated, error } = await supabaseAdmin
       .from('organizations')
       .update({
@@ -236,7 +259,7 @@ export async function PATCH(req: NextRequest) {
         party_name: partyName?.trim() || null,
         ...(partyPrimaryColor ? { party_primary_color: partyPrimaryColor } : {}),
         ...(partySecondaryColor ? { party_secondary_color: partySecondaryColor } : {}),
-        ...(constituencySlogan ? { constituency_slogan: constituencySlogan.trim() } : {}),
+        ...(nextSloganValue ? { constituency_slogan: nextSloganValue } : {}),
         whatsapp_group_mla: whatsappGroupMla?.trim() || null,
         whatsapp_group_town: whatsappGroupTown?.trim() || null,
         infrastructure_mode: infrastructureMode === 'DEDICATED_BYOK' ? 'DEDICATED_BYOK' : 'SHARED',

@@ -4,6 +4,7 @@ import path from 'path';
 import fs from 'fs';
 import { supabaseAdmin } from '@/lib/supabase';
 import { resolveComplaintFolder, uploadToZohoWorkDrive } from '@/lib/zoho';
+import { resolveLocalizedSlogan } from '@/lib/sloganTranslator';
 
 // Register Telugu fonts once at module initialization
 try {
@@ -547,7 +548,10 @@ export async function generateAndUploadPoster(
       submittedForApprovalAt: complaint.submitted_for_approval_at,
       turnaroundTime: turnaroundTime,
       constituencyName: complaint.organization?.name || 'Constituency Office',
-      constituencySlogan: complaint.organization?.constituency_slogan || complaint.organization?.constituencySlogan || 'ప్రజల కోసం... ప్రజా సేవలో...',
+      constituencySlogan: resolveLocalizedSlogan(
+        complaint.organization?.constituency_slogan || complaint.organization?.constituencySlogan,
+        'te'
+      ),
       mlaName: complaint.organization?.mla_name || complaint.organization?.mlaName || 'Constituency Office',
       organizationSlug: complaint.organization?.slug || 'org_mangalagiri',
     });
