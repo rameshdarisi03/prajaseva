@@ -86,9 +86,9 @@ export async function POST(req: NextRequest) {
       initialWardCount = 5,
     } = body;
 
-    if (!name?.trim() || !slug?.trim() || !founderPhone?.trim() || !mlaName?.trim()) {
+    if (!name?.trim() || !founderPhone?.trim() || !mlaName?.trim()) {
       return NextResponse.json(
-        { error: 'Constituency Name, Slug, Leader Name, and Admin Mobile are required.' },
+        { error: 'Constituency Name, Leader Name, and Admin Mobile are required.' },
         { status: 400 }
       );
     }
@@ -98,11 +98,23 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Valid 10-digit Indian mobile number required.' }, { status: 400 });
     }
 
-    const cleanSlug = String(slug)
-      .trim()
-      .toLowerCase()
-      .replace(/[^a-z0-9_-]/g, '_')
-      .replace(/_{2,}/g, '_');
+    const generateServerOrgId12 = () => {
+      const letters = 'abcdefghjkmnpqrstuvwxyz';
+      const digits = '23456789';
+      const all = letters + digits;
+      let out = '';
+      for (let i = 0; i < 12; i++) {
+        out += all[Math.floor(Math.random() * all.length)];
+      }
+      return out;
+    };
+
+    const cleanSlug = slug?.trim()
+      ? String(slug)
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]/g, '')
+      : generateServerOrgId12();
 
     const { data: newOrg, error: orgErr } = await supabaseAdmin
       .from('organizations')

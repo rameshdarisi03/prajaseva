@@ -20,6 +20,7 @@ import {
   CheckCircle2,
   AlertCircle,
   Sparkles,
+  RefreshCw,
 } from 'lucide-react';
 
 interface OrganizationItem {
@@ -46,6 +47,25 @@ interface OrganizationItem {
 }
 
 const TRANQUIL_GRADIENT = 'linear-gradient(135deg, #EECDA3 0%, #EF629F 100%)';
+
+function generateOrgId12(): string {
+  const letters = 'abcdefghjkmnpqrstuvwxyz';
+  const digits = '23456789';
+  const all = letters + digits;
+  const arr = new Uint32Array(12);
+  if (typeof window !== 'undefined' && window.crypto?.getRandomValues) {
+    window.crypto.getRandomValues(arr);
+  } else {
+    for (let i = 0; i < 12; i++) arr[i] = Math.floor(Math.random() * 100000);
+  }
+  const chars = Array.from(arr, (n) => all[n % all.length]);
+  // Guarantee at least 3 letters and 3 digits in the 12-char ID
+  chars[1] = digits[arr[1] % digits.length];
+  chars[4] = letters[arr[4] % letters.length];
+  chars[7] = digits[arr[7] % digits.length];
+  chars[10] = letters[arr[10] % letters.length];
+  return chars.join('');
+}
 
 export default function FounderPortalPage() {
   const [checkingAuth, setCheckingAuth] = useState(true);
@@ -180,7 +200,7 @@ export default function FounderPortalPage() {
     setFormError(null);
     setFormSuccess(null);
     setName('');
-    setSlug('');
+    setSlug(generateOrgId12());
     setMlaName('');
     setMlaDesignation('Member of Legislative Assembly (MLA)');
     setFounderPhone('');
@@ -218,15 +238,6 @@ export default function FounderPortalPage() {
 
   const handleNameChange = (val: string) => {
     setName(val);
-    if (!editingOrg) {
-      const auto = val
-        .toLowerCase()
-        .replace(/assembly|constituency/gi, '')
-        .trim()
-        .replace(/[^a-z0-9]+/g, '_')
-        .replace(/^_+|_+$/g, '');
-      setSlug(auto ? `org_${auto}` : '');
-    }
   };
 
   const handleSaveOrg = async (e: React.FormEvent) => {
@@ -663,17 +674,29 @@ export default function FounderPortalPage() {
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold uppercase text-zinc-400 mb-1">
-                    URL Slug *
+                    Organization ID (12-Char Code) *
                   </label>
-                  <input
-                    type="text"
-                    value={slug}
-                    onChange={(e) => setSlug(e.target.value)}
-                    disabled={Boolean(editingOrg)}
-                    placeholder="org_tadepalli"
-                    className="w-full h-10 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-sm font-mono text-white disabled:opacity-50 focus:outline-none focus:border-[#EF629F]"
-                    required
-                  />
+                  <div className="flex gap-1.5">
+                    <input
+                      type="text"
+                      value={slug}
+                      onChange={(e) => setSlug(e.target.value.toLowerCase().replace(/[^a-z0-9_-]/g, ''))}
+                      disabled={Boolean(editingOrg)}
+                      placeholder="12-char alphanumeric ID"
+                      className="w-full h-10 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-sm font-mono text-white disabled:opacity-50 focus:outline-none focus:border-[#EF629F]"
+                      required
+                    />
+                    {!editingOrg && (
+                      <button
+                        type="button"
+                        onClick={() => setSlug(generateOrgId12())}
+                        title="Generate new 12-char ID"
+                        className="h-10 px-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-[#EECDA3] flex items-center justify-center shrink-0 cursor-pointer"
+                      >
+                        <RefreshCw className="w-4 h-4" />
+                      </button>
+                    )}
+                  </div>
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold uppercase text-zinc-400 mb-1">
