@@ -203,7 +203,7 @@ export default function ScopedCitizenPortal({
           try {
             setTrackLoading(true);
             setHasSearched(true);
-            const res = await fetch(`/api/complaints/track?query=${encodeURIComponent(trackParam.trim())}&q=${encodeURIComponent(trackParam.trim())}`);
+            const res = await fetch(`/api/complaints/track?query=${encodeURIComponent(trackParam.trim())}&q=${encodeURIComponent(trackParam.trim())}&organizationId=${encodeURIComponent(orgParam)}`);
             const data = await res.json();
             setTrackedComplaints(data.complaints || []);
           } catch {
@@ -583,7 +583,7 @@ export default function ScopedCitizenPortal({
     try {
       setTrackLoading(true);
       setHasSearched(true);
-      const res = await fetch(`/api/complaints/track?query=${encodeURIComponent(trackQuery.trim())}&q=${encodeURIComponent(trackQuery.trim())}`);
+      const res = await fetch(`/api/complaints/track?query=${encodeURIComponent(trackQuery.trim())}&q=${encodeURIComponent(trackQuery.trim())}&organizationId=${encodeURIComponent(org?.id || orgParam)}`);
       const data = await res.json();
       setTrackedComplaints(data.complaints || []);
     } catch {

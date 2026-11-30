@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { supabaseAdmin } from '@/lib/supabase';
+import { supabaseAdmin, resolveOrganizationUuid } from '@/lib/supabase';
 
 export async function GET(req: NextRequest) {
   try {
@@ -7,6 +7,8 @@ export async function GET(req: NextRequest) {
     const preset = searchParams.get('preset') || 'THIS_MONTH';
     const customStart = searchParams.get('start');
     const customEnd = searchParams.get('end');
+    const orgParam = searchParams.get('organizationId') || searchParams.get('orgId');
+    const resolvedOrgId = await resolveOrganizationUuid(orgParam);
 
     const now = new Date();
     let startDate = new Date(now.getFullYear(), now.getMonth(), 1);
@@ -27,8 +29,8 @@ export async function GET(req: NextRequest) {
       endDate = new Date(customEnd + 'T23:59:59');
     }
 
-    // 1. Fetch complaints in range
-    const { data: complaints, error } = await supabaseAdmin
+    // 1. Fetch complaints in range (scoped by organization if provided)
+    let cQuery = supabaseAdmin
       .from('complaints')
       .select(`
         id, category, status, created_at, resolved_at,
@@ -37,6 +39,12 @@ export async function GET(req: NextRequest) {
       `)
       .gte('created_at', startDate.toISOString())
       .lte('created_at', endDate.toISOString());
+
+    if (resolvedOrgId) {
+      cQuery = cQuery.eq('organization_id', resolvedOrgId);
+    }
+
+    const { data: complaints, error } = await cQuery;
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });

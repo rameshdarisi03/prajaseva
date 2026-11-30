@@ -1,10 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { supabaseAdmin } from '@/lib/supabase';
+import { supabaseAdmin, resolveOrganizationUuid } from '@/lib/supabase';
 
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
     const query = (searchParams.get('query') || searchParams.get('q'))?.trim();
+    const orgParam = searchParams.get('organizationId') || searchParams.get('orgId');
+    const resolvedOrgId = await resolveOrganizationUuid(orgParam);
 
     if (!query) {
       return NextResponse.json({ error: 'Search query required' }, { status: 400 });
@@ -41,6 +43,10 @@ export async function GET(req: NextRequest) {
         assigned_staff:staff_whitelist(id, full_name, phone)
       `)
       .order('created_at', { ascending: false });
+
+    if (resolvedOrgId) {
+      dbQuery = dbQuery.eq('organization_id', resolvedOrgId);
+    }
 
     if (isTicketPrefix) {
       // User entered full ticket like "CMP-1007" or "cmp1007"

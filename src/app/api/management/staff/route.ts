@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { supabaseAdmin } from '@/lib/supabase';
+import { supabaseAdmin, resolveOrganizationUuid } from '@/lib/supabase';
 import bcrypt from 'bcryptjs';
 import { sendStaffOnboardingMessage } from '@/lib/whatsapp';
 import { otpStore } from '@/lib/otpStore';
@@ -8,7 +8,8 @@ import { otpStore } from '@/lib/otpStore';
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
-    const orgId = searchParams.get('orgId') || '00000000-0000-0000-0000-000000000001';
+    const orgParam = searchParams.get('orgId') || searchParams.get('organizationId');
+    const resolvedOrgId = (await resolveOrganizationUuid(orgParam)) || '00000000-0000-0000-0000-000000000001';
 
     const [staffRes, wardsRes] = await Promise.all([
       supabaseAdmin
@@ -24,10 +25,12 @@ export async function GET(req: NextRequest) {
           assigned_ward_ids,
           ward:wards(id, name, ward_number)
         `)
+        .eq('organization_id', resolvedOrgId)
         .order('created_at', { ascending: false }),
       supabaseAdmin
         .from('wards')
         .select('id, name, ward_number')
+        .eq('organization_id', resolvedOrgId)
         .order('ward_number', { ascending: true })
     ]);
 

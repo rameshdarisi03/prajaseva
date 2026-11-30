@@ -1,15 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { supabaseAdmin } from '@/lib/supabase';
+import { supabaseAdmin, resolveOrganizationUuid } from '@/lib/supabase';
 
 // GET: List wards for an organization
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
-    const orgId = searchParams.get('orgId');
+    const orgParam = searchParams.get('orgId') || searchParams.get('organizationId');
+    const resolvedOrgId = await resolveOrganizationUuid(orgParam);
 
     let query = supabaseAdmin.from('wards').select('*').order('ward_number', { ascending: true });
-    if (orgId && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(orgId)) {
-      query = query.eq('organization_id', orgId);
+    if (resolvedOrgId) {
+      query = query.eq('organization_id', resolvedOrgId);
     }
 
     const { data: wards, error } = await query;

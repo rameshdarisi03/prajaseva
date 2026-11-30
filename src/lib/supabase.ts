@@ -18,3 +18,22 @@ export const supabaseAdmin = createClient(
     },
   }
 );
+
+/**
+ * Resolves an organization identifier (UUID or slug) to its canonical UUID.
+ */
+export async function resolveOrganizationUuid(orgParam?: string | null): Promise<string | null> {
+  if (!orgParam) return null;
+  const trimmed = orgParam.trim();
+  if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(trimmed)) {
+    return trimmed;
+  }
+  const cleanSlug = trimmed.replace(/^org[_-]/i, '');
+  const { data } = await supabaseAdmin
+    .from('organizations')
+    .select('id')
+    .or(`slug.eq.${trimmed},slug.eq.org_${cleanSlug},slug.eq.${cleanSlug}`)
+    .limit(1)
+    .maybeSingle();
+  return data?.id || null;
+}
