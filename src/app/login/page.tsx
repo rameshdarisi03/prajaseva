@@ -3,6 +3,10 @@
 import React, { useState, useEffect, Suspense } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import PwaInstallButton from '@/components/PwaInstallButton';
+import { IndianLanguage } from '@/lib/mgmtI18n';
+import { SUPPORTED_LANGUAGES } from '@/lib/landingI18n';
+import { LOGIN_TRANSLATIONS } from '@/lib/loginI18n';
+import { fitTextClass } from '@/lib/extraI18n';
 import {
   Lock,
   AlertCircle,
@@ -14,7 +18,9 @@ import {
   CheckCircle2,
   ArrowLeft,
   UserCheck,
-  Building2
+  Building2,
+  Globe2,
+  ChevronDown
 } from 'lucide-react';
 
 function LoginForm() {
@@ -23,7 +29,30 @@ function LoginForm() {
   const redirectTarget = searchParams.get('redirect');
   const reasonParam = searchParams.get('reason');
 
-  // Step state: PHONE -> PIN (if 1 org + pin) -> OTP -> SELECT_ORG (if 2+ orgs) -> SET_PIN
+  const [lang, setLang] = useState<IndianLanguage>('en');
+  const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
+
+  useEffect(() => {
+    try {
+      const savedLang = localStorage.getItem('praja_seva_lang') as IndianLanguage;
+      if (savedLang && LOGIN_TRANSLATIONS[savedLang]) {
+        setLang(savedLang);
+      }
+    } catch {}
+  }, []);
+
+  const handleSelectLang = (newLang: IndianLanguage) => {
+    setLang(newLang);
+    setIsLangMenuOpen(false);
+    try {
+      localStorage.setItem('praja_seva_lang', newLang);
+      window.dispatchEvent(new CustomEvent('praja_lang_change', { detail: newLang }));
+    } catch {}
+  };
+
+  const lt = LOGIN_TRANSLATIONS[lang] || LOGIN_TRANSLATIONS.en;
+
+  // Step state: PHONE -> PIN (if 1 org + pin) -> OTP -> SELECT_ORG (if 2+ orgs) -> PIN / SET_PIN
   const [authStep, setAuthStep] = useState<'PHONE' | 'PIN' | 'OTP' | 'SELECT_ORG' | 'SET_PIN'>('PHONE');
   const [flowReason, setFlowReason] = useState<'LOGIN' | 'FORGOT_PIN' | 'NEW_USER'>('LOGIN');
   const [orgSessions, setOrgSessions] = useState<any[]>([]);
@@ -178,7 +207,12 @@ function LoginForm() {
       const res = await fetch('/api/management/auth', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'verify_pin', phone: inputPhone, pin: inputPin }),
+        body: JSON.stringify({
+          action: 'verify_pin',
+          phone: inputPhone,
+          pin: inputPin,
+          organizationId: selectedOrgSession?.organizationId,
+        }),
       });
       const data = await res.json().catch(() => ({ error: 'Unable to reach authentication server' }));
 
@@ -313,16 +347,50 @@ function LoginForm() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8 font-sans">
+    <div className="min-h-screen bg-[#FAF9F6] flex flex-col font-sans">
+      {/* Top Language Bar */}
+      <header className="w-full px-4 sm:px-6 pt-3 flex items-center justify-end relative z-30">
+        <div className="relative">
+          <button
+            type="button"
+            onClick={() => setIsLangMenuOpen((prev) => !prev)}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs text-xs font-bold text-slate-700 hover:bg-slate-50 cursor-pointer"
+          >
+            <Globe2 className="w-3.5 h-3.5 text-blue-600" />
+            <span>{SUPPORTED_LANGUAGES.find((l) => l.code === lang)?.nativeName || 'English'}</span>
+            <ChevronDown className="w-3 h-3 text-slate-400" />
+          </button>
+
+          {isLangMenuOpen && (
+            <div className="absolute right-0 mt-1.5 w-44 bg-white rounded-2xl border border-slate-200 shadow-xl py-1.5 z-50">
+              {SUPPORTED_LANGUAGES.map((item) => (
+                <button
+                  key={item.code}
+                  type="button"
+                  onClick={() => handleSelectLang(item.code)}
+                  className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-slate-50 cursor-pointer ${
+                    lang === item.code ? 'font-extrabold text-blue-600 bg-blue-50/50' : 'font-medium text-slate-700'
+                  }`}
+                >
+                  <span>{item.nativeName}</span>
+                  <span className="text-[10px] text-slate-400">{item.name}</span>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      </header>
+
+      <div className="flex-1 flex flex-col justify-center py-6 px-4 sm:px-6 lg:px-8">
       <div className="sm:mx-auto sm:w-full sm:max-w-md text-center">
         <div className="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center mx-auto shadow-sm">
           <Lock className="w-7 h-7" />
         </div>
         <h2 className="mt-4 text-2xl font-extrabold text-slate-900 tracking-tight">
-          Praja Seva Command Center
+          {lt.title}
         </h2>
         <p className="mt-1 text-xs text-slate-500">
-          Official Constituency Management & Field Volunteer Portal
+          {lt.subtitle}
         </p>
       </div>
 
@@ -349,7 +417,7 @@ function LoginForm() {
             <form onSubmit={handleCheckPhone} className="space-y-4">
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-                  Official Mobile Number
+                  {lt.mobileLabel}
                 </label>
                 <div className="relative">
                   <div className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 font-bold text-sm">
@@ -359,7 +427,7 @@ function LoginForm() {
                     type="tel"
                     value={inputPhone}
                     onChange={(e) => handlePhoneChange(e.target.value)}
-                    placeholder="Enter 10-digit mobile number"
+                    placeholder="10-digit mobile"
                     maxLength={16}
                     className="w-full h-11 pl-12 pr-3.5 rounded-xl bg-slate-50 border border-slate-200 font-mono text-slate-900 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
                     required
@@ -367,7 +435,7 @@ function LoginForm() {
                   />
                 </div>
                 <p className="text-[11px] text-slate-400 mt-1.5 leading-relaxed">
-                  Enter your registered constituency mobile number to proceed.
+                  {lt.mobileHint}
                 </p>
               </div>
 
@@ -376,7 +444,7 @@ function LoginForm() {
                 disabled={authLoading || inputPhone.length < 10}
                 className="w-full h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
               >
-                {authLoading ? 'Verifying Account...' : 'Continue'}
+                {authLoading ? lt.checkingBtn : lt.continueBtn}
                 <ChevronRight className="w-4 h-4" />
               </button>
             </form>
@@ -393,10 +461,15 @@ function LoginForm() {
                     {userName ? userName.slice(0, 2).toUpperCase() : 'PS'}
                   </div>
                   <div>
-                    <div className="text-xs font-bold text-slate-900 truncate max-w-[170px]">
+                    <div className="text-xs font-bold text-slate-900 break-words">
                       {userName || 'Staff Member'}
                     </div>
-                    <div className="text-[11px] font-mono text-slate-500">
+                    {selectedOrgSession?.organizationName && (
+                      <div className="text-[10px] font-semibold text-blue-700 leading-tight mt-0.5 break-words">
+                        {selectedOrgSession.organizationName}
+                      </div>
+                    )}
+                    <div className="text-[11px] font-mono text-slate-500 mt-0.5">
                       +91 {inputPhone}
                     </div>
                   </div>
@@ -404,19 +477,23 @@ function LoginForm() {
                 <button
                   type="button"
                   onClick={() => {
-                    setAuthStep('PHONE');
+                    if (orgSessions.length > 1) {
+                      setAuthStep('SELECT_ORG');
+                    } else {
+                      setAuthStep('PHONE');
+                    }
                     setInputPin('');
                     setAuthError(null);
                   }}
-                  className="text-xs text-blue-600 hover:underline font-semibold"
+                  className="text-xs text-blue-600 hover:underline font-semibold shrink-0"
                 >
-                  Change
+                  {lt.backBtn}
                 </button>
               </div>
 
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5 text-center">
-                  Enter 4-Digit Security PIN
+                  {lt.pinLabel}
                 </label>
                 <input
                   type="password"
@@ -436,7 +513,7 @@ function LoginForm() {
                 disabled={authLoading || inputPin.length !== 4}
                 className="w-full h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
               >
-                {authLoading ? 'Verifying PIN...' : 'Login with PIN'}
+                {authLoading ? lt.verifyingBtn : lt.unlockBtn}
                 <ChevronRight className="w-4 h-4" />
               </button>
 
@@ -447,7 +524,7 @@ function LoginForm() {
                   disabled={authLoading}
                   className="text-xs text-amber-700 hover:text-amber-800 font-semibold hover:underline"
                 >
-                  Forgot PIN? Reset via WhatsApp OTP
+                  {lt.forgotPin}
                 </button>
                 <button
                   type="button"
@@ -455,7 +532,7 @@ function LoginForm() {
                   disabled={authLoading}
                   className="text-xs text-slate-500 hover:text-slate-800 font-medium"
                 >
-                  Or login with WhatsApp OTP instead
+                  {lt.loginOtpInstead}
                 </button>
               </div>
             </form>
@@ -470,7 +547,7 @@ function LoginForm() {
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
                     <MessageSquare className="w-3.5 h-3.5 text-emerald-600" />
-                    Enter WhatsApp OTP
+                    {lt.otpLabel}
                   </label>
                   <button
                     type="button"
@@ -481,7 +558,7 @@ function LoginForm() {
                     }}
                     className="text-xs text-blue-600 hover:underline font-semibold"
                   >
-                    Change Number
+                    {lt.backBtn}
                   </button>
                 </div>
 
@@ -498,7 +575,7 @@ function LoginForm() {
                 />
 
                 <div className="mt-2.5 flex items-center justify-between text-xs text-slate-500">
-                  <span>Sent to WhatsApp +91 {inputPhone}</span>
+                  <span>{lt.otpSentTo} +91 {inputPhone}</span>
                   {resendCooldown > 0 ? (
                     <span className="text-slate-400 font-mono font-medium">{resendCooldown}s</span>
                   ) : (
@@ -538,10 +615,10 @@ function LoginForm() {
                 className="w-full h-11 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
               >
                 {authLoading
-                  ? 'Verifying OTP...'
+                  ? lt.verifyingBtn
                   : flowReason === 'LOGIN'
-                  ? 'Verify OTP & Login'
-                  : 'Verify & Create PIN'}
+                  ? lt.verifyOtpLogin
+                  : lt.verifyCreatePin}
                 <ChevronRight className="w-4 h-4" />
               </button>
             </form>
@@ -552,71 +629,75 @@ function LoginForm() {
           {/* ============================================================= */}
           {authStep === 'SELECT_ORG' && (
             <div className="space-y-4">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-2">
                 <button
                   type="button"
                   onClick={() => {
                     setAuthStep('PHONE');
                     setAuthError(null);
                   }}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer shrink-0"
                 >
-                  <ArrowLeft className="w-3.5 h-3.5" /> Back
+                  <ArrowLeft className="w-3.5 h-3.5" /> {lt.backBtn}
                 </button>
                 <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
-                  {orgSessions.length} Organizations Found
+                  {orgSessions.length} {lt.orgsFound}
                 </span>
               </div>
 
               <div className="text-center pb-1">
-                <h3 className="text-base font-extrabold text-slate-900">Select Organization</h3>
-                <p className="text-xs text-slate-500 mt-0.5">
-                  Choose which constituency workspace you want to open
+                <h3 className="text-base font-extrabold text-slate-900">{lt.selectOrgTitle}</h3>
+                <p className="text-xs text-slate-500 mt-0.5 leading-snug">
+                  {lt.selectOrgSubtitle}
                 </p>
               </div>
 
-              <div className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+              <div className="space-y-2.5 max-h-80 overflow-y-auto pr-0.5">
                 {orgSessions.map((orgSess) => (
                   <button
                     key={orgSess.organizationId}
                     type="button"
                     onClick={() => {
                       setSelectedOrgSession(orgSess);
+                      setUserName(orgSess.name || userName);
+                      setUserRole(orgSess.role || 'ADMIN');
+                      setAuthError(null);
                       if (!orgSess.hasPin) {
                         setAuthStep('SET_PIN');
                         setNewPin('');
                         setConfirmPin('');
                       } else {
-                        handleSessionLogin(orgSess);
+                        setInputPin('');
+                        setAuthStep('PIN');
                       }
                     }}
-                    className="w-full p-3.5 rounded-2xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition flex items-center justify-between gap-3 text-left cursor-pointer group active:scale-[0.99]"
+                    className="w-full p-3.5 rounded-2xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition flex items-start justify-between gap-3 text-left cursor-pointer group active:scale-[0.99]"
                   >
-                    <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 group-hover:bg-blue-600 group-hover:text-white transition">
+                    <div className="flex items-start gap-3 min-w-0 flex-1">
+                      <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5 group-hover:bg-blue-600 group-hover:text-white transition">
                         <Building2 className="w-5 h-5" />
                       </div>
-                      <div className="min-w-0">
-                        <p className="text-sm font-extrabold text-slate-900 truncate">
+                      <div className="min-w-0 flex-1 space-y-1.5">
+                        <p className={`font-extrabold text-slate-900 break-words ${fitTextClass(orgSess.organizationName, 'sm')}`}>
                           {orgSess.organizationName}
                         </p>
-                        <div className="flex items-center gap-2 mt-0.5">
+                        <div className="flex flex-wrap items-center gap-1.5">
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
                             orgSess.role === 'ADMIN'
                               ? 'bg-indigo-100 text-indigo-700'
                               : 'bg-emerald-100 text-emerald-700'
                           }`}>
-                            {orgSess.role === 'ADMIN' ? 'Admin' : 'Field Volunteer'}
+                            {orgSess.role === 'ADMIN' ? lt.roleAdmin : lt.roleVolunteer}
                           </span>
                           {!orgSess.hasPin && (
                             <span className="text-[10px] text-amber-600 font-semibold">
-                              • Setup PIN
+                              • {lt.setupPinBadge}
                             </span>
                           )}
                         </div>
                       </div>
                     </div>
-                    <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 shrink-0" />
+                    <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 shrink-0 mt-2.5" />
                   </button>
                 ))}
               </div>
@@ -633,16 +714,16 @@ function LoginForm() {
                   <KeyRound className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 text-base">
-                  {flowReason === 'FORGOT_PIN' ? 'Create New Security PIN' : 'Set Your 4-Digit Security PIN'}
+                  {flowReason === 'FORGOT_PIN' ? lt.resetPinTitle : lt.setPinTitle}
                 </h3>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  Choose a 4-digit PIN for instant 1-tap login across all your devices.
+                  {lt.setPinSubtitle}
                 </p>
               </div>
 
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
-                  New 4-Digit PIN
+                  {lt.newPinLabel}
                 </label>
                 <input
                   type="password"
@@ -659,7 +740,7 @@ function LoginForm() {
 
               <div>
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
-                  Confirm 4-Digit PIN
+                  {lt.confirmPinLabel}
                 </label>
                 <input
                   type="password"
@@ -685,7 +766,7 @@ function LoginForm() {
                 disabled={authLoading || newPin.length !== 4 || confirmPin.length !== 4}
                 className="w-full h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 whitespace-nowrap"
               >
-                {authLoading ? 'Saving Security PIN...' : 'Save PIN & Open Dashboard'}
+                {authLoading ? lt.savingPinBtn : lt.savePinBtn}
                 <ChevronRight className="w-4 h-4" />
               </button>
             </form>
@@ -694,8 +775,9 @@ function LoginForm() {
 
         {/* Direct PWA Install Button */}
         <div className="mt-4">
-          <PwaInstallButton />
+          <PwaInstallButton lang={lang} />
         </div>
+      </div>
       </div>
     </div>
   );
