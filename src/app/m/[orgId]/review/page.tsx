@@ -643,7 +643,7 @@ export default function ReviewQAPage({
               <option value="ALL">{t.allWardsFilter} ({wards.length})</option>
               {wards.map((w) => (
                 <option key={w.id} value={w.id}>
-                  {formatWardDisplay(w.ward_number, w.name)}
+                  {formatWardDisplay(w.ward_number, w.name, lang)}
                 </option>
               ))}
             </select>

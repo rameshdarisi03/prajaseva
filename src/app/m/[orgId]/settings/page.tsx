@@ -30,7 +30,7 @@ import {
   RotateCcw
 } from 'lucide-react';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
-import { stripWardNumberPrefix } from '@/lib/wardUtils';
+import { stripWardNumberPrefix, formatWardBadge } from '@/lib/wardUtils';
 import VictoryPRPoster, {
   CoalitionBrandingConfig,
   DEFAULT_COALITION_CONFIG,
@@ -218,7 +218,7 @@ export default function SettingsAndQRPage({
     } catch {}
 
     const handleLangChange = (e: any) => {
-      const newLang = e.detail?.lang as IndianLanguage;
+      const newLang = (typeof e.detail === 'string' ? e.detail : e.detail?.lang) as IndianLanguage;
       if (newLang && MGMT_TRANSLATIONS[newLang]) {
         setLang(newLang);
       }
@@ -1059,19 +1059,21 @@ export default function SettingsAndQRPage({
                   key={ward.id}
                   className="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-2xs flex items-center justify-between gap-3 hover:border-slate-300 transition"
                 >
-                  {/* Ward Number Square Pill */}
-                  <div className="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200/80 flex items-center justify-center shrink-0">
-                    <span className="font-mono font-black text-blue-700 text-sm">
-                      {ward.ward_number}
+                  {/* Ward Label Pill */}
+                  <div className="px-2.5 py-1.5 rounded-xl bg-blue-50 border border-blue-200/80 flex items-center justify-center shrink-0">
+                    <span className="font-bold text-blue-700 text-xs whitespace-nowrap">
+                      {formatWardBadge(ward.ward_number, lang)}
                     </span>
                   </div>
 
                   {/* Ward / Area Name & Status (Full Width Breathing Room) */}
                   <div className="min-w-0 flex-1">
-                    <h4 className="font-bold text-slate-900 text-sm leading-snug break-words">
-                      {stripWardNumberPrefix(ward.ward_number, ward.name) || `Ward ${ward.ward_number}`}
-                    </h4>
-                    <div className="flex items-center gap-1.5 mt-1">
+                    {stripWardNumberPrefix(ward.ward_number, ward.name) && (
+                      <h4 className="font-bold text-slate-900 text-sm leading-snug break-words">
+                        {stripWardNumberPrefix(ward.ward_number, ward.name)}
+                      </h4>
+                    )}
+                    <div className={`flex items-center gap-1.5 ${stripWardNumberPrefix(ward.ward_number, ward.name) ? 'mt-1' : ''}`}>
                       <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60">
                         <CheckCircle2 className="w-3 h-3 text-emerald-600 shrink-0" />
                         Active on Portal
@@ -1124,11 +1126,11 @@ export default function SettingsAndQRPage({
                 ) : (
                   wards.map((ward) => (
                     <tr key={ward.id} className="hover:bg-slate-50/80 transition">
-                      <td className="px-5 py-4 font-mono font-bold text-blue-600 text-sm">
-                        {ward.ward_number}
+                      <td className="px-5 py-4 font-bold text-blue-600 text-sm whitespace-nowrap">
+                        {formatWardBadge(ward.ward_number, lang)}
                       </td>
                       <td className="px-5 py-4 font-bold text-slate-900 text-sm">
-                        {stripWardNumberPrefix(ward.ward_number, ward.name) || `Ward ${ward.ward_number}`}
+                        {stripWardNumberPrefix(ward.ward_number, ward.name) || '—'}
                       </td>
                       <td className="px-5 py-4">
                         <span className="inline-flex items-center gap-1.5 text-emerald-700 font-semibold text-xs bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200/60">

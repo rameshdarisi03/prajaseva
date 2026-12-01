@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N } from '@/lib/extraI18n';
-import { stripWardNumberPrefix } from '@/lib/wardUtils';
+import { stripWardNumberPrefix, formatWardBadge } from '@/lib/wardUtils';
 
 interface AssignedWardSummary {
   id: string;
@@ -343,11 +343,13 @@ export default function StaffManagementPage({
                                 : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-100/70'
                             }`}
                           >
-                            <div className="flex items-center gap-2">
-                              <span className="w-5 h-5 rounded flex items-center justify-center text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-300 shrink-0">
-                                {w.ward_number || '#'}
+                            <div className="flex items-center gap-2 min-w-0">
+                              <span className="px-2 py-0.5 rounded flex items-center justify-center text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-300 shrink-0 whitespace-nowrap">
+                                {formatWardBadge(w.ward_number, lang)}
                               </span>
-                              <span className="truncate">{stripWardNumberPrefix(w.ward_number, w.name) || `Ward ${w.ward_number}`}</span>
+                              {stripWardNumberPrefix(w.ward_number, w.name) && (
+                                <span className="truncate">{stripWardNumberPrefix(w.ward_number, w.name)}</span>
+                              )}
                             </div>
                             <div
                               className={`w-4 h-4 rounded flex items-center justify-center shrink-0 border ${
@@ -497,7 +499,7 @@ export default function StaffManagementPage({
                           className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-blue-50 text-blue-800 border border-blue-200 text-[10px] font-semibold"
                         >
                           <MapPin className="w-2.5 h-2.5 text-blue-600" />
-                          {w.ward_number ? `Ward ${w.ward_number}` : w.name}
+                          {w.ward_number ? formatWardBadge(w.ward_number, lang) : w.name}
                         </span>
                       ))
                     ) : (
@@ -576,7 +578,7 @@ export default function StaffManagementPage({
                                 className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-blue-50 text-blue-800 border border-blue-200 text-[10px] font-semibold"
                               >
                                 <MapPin className="w-2.5 h-2.5 text-blue-600" />
-                                {w.ward_number ? `Ward ${w.ward_number}` : w.name}
+                                {w.ward_number ? formatWardBadge(w.ward_number, lang) : w.name}
                               </span>
                             ))}
                           </div>

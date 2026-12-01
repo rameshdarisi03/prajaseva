@@ -525,7 +525,7 @@ export default function OperationsBoardPage({
                   <div className="font-semibold text-slate-800 text-xs mt-0.5">
                     🏷️ {(() => {
                       const w = wards.find((item) => item.id === detailTicket.ward_id);
-                      return w ? formatWardDisplay(w.ward_number, w.name) : 'Central';
+                      return w ? formatWardDisplay(w.ward_number, w.name, lang) : 'Central';
                     })()}
                   </div>
                 </div>
@@ -1170,7 +1170,7 @@ export default function OperationsBoardPage({
               <option value="ALL">{t.allWardsOption}</option>
               {wards.map((w) => (
                 <option key={w.id} value={w.id}>
-                  {formatWardDisplay(w.ward_number, w.name)}
+                  {formatWardDisplay(w.ward_number, w.name, lang)}
                 </option>
               ))}
             </select>

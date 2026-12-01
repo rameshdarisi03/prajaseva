@@ -1267,7 +1267,7 @@ export default function ScopedCitizenPortal({
                           ? (item as any).assigned_staff?.full_name
                             ? `${ct.volunteerAssignedLabel} ${(item as any).assigned_staff.full_name}`
                             : item.ward?.name
-                            ? formatWardDisplay(item.ward.ward_number, item.ward.name)
+                            ? formatWardDisplay(item.ward.ward_number, item.ward.name, lang)
                             : ct.milestone2Desc
                           : ct.milestone2Desc,
                         timestamp: item.assigned_at,
@@ -1384,7 +1384,7 @@ export default function ScopedCitizenPortal({
                             </p>
                             {item.ward?.name && (
                               <p className="text-[11px] text-slate-500 font-medium mt-0.5">
-                                {formatWardDisplay(item.ward.ward_number, item.ward.name)}
+                                {formatWardDisplay(item.ward.ward_number, item.ward.name, lang)}
                               </p>
                             )}
                             {item.description && (
