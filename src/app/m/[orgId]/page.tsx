@@ -39,6 +39,7 @@ import { formatDateTime, calculateTurnaround } from '@/lib/dateUtils';
 import { compressImage } from '@/lib/imageCompression';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N, fitTextClass } from '@/lib/extraI18n';
+import { formatWardDisplay } from '@/lib/wardUtils';
 
 interface Ward {
   id: string;
@@ -522,7 +523,10 @@ export default function OperationsBoardPage({
                     {t.wardLabel}
                   </span>
                   <div className="font-semibold text-slate-800 text-xs mt-0.5">
-                    🏷️ Ward {wards.find(w => w.id === detailTicket.ward_id)?.ward_number || '01'} ({wards.find(w => w.id === detailTicket.ward_id)?.name || 'Central'})
+                    🏷️ {(() => {
+                      const w = wards.find((item) => item.id === detailTicket.ward_id);
+                      return w ? formatWardDisplay(w.ward_number, w.name) : 'Central';
+                    })()}
                   </div>
                 </div>
                 <div>
@@ -1166,7 +1170,7 @@ export default function OperationsBoardPage({
               <option value="ALL">{t.allWardsOption}</option>
               {wards.map((w) => (
                 <option key={w.id} value={w.id}>
-                  Ward {w.ward_number} - {w.name}
+                  {formatWardDisplay(w.ward_number, w.name)}
                 </option>
               ))}
             </select>

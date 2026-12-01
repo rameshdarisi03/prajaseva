@@ -30,6 +30,7 @@ import {
   RotateCcw
 } from 'lucide-react';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
+import { stripWardNumberPrefix } from '@/lib/wardUtils';
 import VictoryPRPoster, {
   CoalitionBrandingConfig,
   DEFAULT_COALITION_CONFIG,
@@ -298,7 +299,7 @@ export default function SettingsAndQRPage({
   const handleOpenEditWard = (ward: Ward) => {
     setEditingWardId(ward.id);
     setEditWardNumber(ward.ward_number);
-    setEditWardName(ward.name);
+    setEditWardName(stripWardNumberPrefix(ward.ward_number, ward.name) || ward.name);
     setShowEditWard(true);
   };
 
@@ -1068,7 +1069,7 @@ export default function SettingsAndQRPage({
                   {/* Ward / Area Name & Status (Full Width Breathing Room) */}
                   <div className="min-w-0 flex-1">
                     <h4 className="font-bold text-slate-900 text-sm leading-snug break-words">
-                      {ward.name}
+                      {stripWardNumberPrefix(ward.ward_number, ward.name) || `Ward ${ward.ward_number}`}
                     </h4>
                     <div className="flex items-center gap-1.5 mt-1">
                       <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200/60">
@@ -1127,7 +1128,7 @@ export default function SettingsAndQRPage({
                         {ward.ward_number}
                       </td>
                       <td className="px-5 py-4 font-bold text-slate-900 text-sm">
-                        {ward.name}
+                        {stripWardNumberPrefix(ward.ward_number, ward.name) || `Ward ${ward.ward_number}`}
                       </td>
                       <td className="px-5 py-4">
                         <span className="inline-flex items-center gap-1.5 text-emerald-700 font-semibold text-xs bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200/60">

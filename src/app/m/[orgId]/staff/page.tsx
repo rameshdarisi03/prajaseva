@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N } from '@/lib/extraI18n';
+import { stripWardNumberPrefix } from '@/lib/wardUtils';
 
 interface AssignedWardSummary {
   id: string;
@@ -346,7 +347,7 @@ export default function StaffManagementPage({
                               <span className="w-5 h-5 rounded flex items-center justify-center text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-300 shrink-0">
                                 {w.ward_number || '#'}
                               </span>
-                              <span className="truncate">{w.name}</span>
+                              <span className="truncate">{stripWardNumberPrefix(w.ward_number, w.name) || `Ward ${w.ward_number}`}</span>
                             </div>
                             <div
                               className={`w-4 h-4 rounded flex items-center justify-center shrink-0 border ${

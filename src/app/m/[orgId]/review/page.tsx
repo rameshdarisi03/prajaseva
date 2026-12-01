@@ -38,6 +38,7 @@ import { Complaint, Ward } from '@/types';
 import { formatDateTime, calculateTurnaround } from '@/lib/dateUtils';
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N, fitTextClass } from '@/lib/extraI18n';
+import { formatWardDisplay } from '@/lib/wardUtils';
 import VictoryPRPoster from '@/components/VictoryPRPoster';
 import { toJpeg } from 'html-to-image';
 
@@ -642,7 +643,7 @@ export default function ReviewQAPage({
               <option value="ALL">{t.allWardsFilter} ({wards.length})</option>
               {wards.map((w) => (
                 <option key={w.id} value={w.id}>
-                  Ward {w.ward_number} - {w.name}
+                  {formatWardDisplay(w.ward_number, w.name)}
                 </option>
               ))}
             </select>

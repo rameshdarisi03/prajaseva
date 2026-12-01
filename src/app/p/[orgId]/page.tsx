@@ -40,6 +40,7 @@ import {
 import { IndianLanguage, MGMT_TRANSLATIONS } from '@/lib/mgmtI18n';
 import { EXTRA_I18N, fitTextClass } from '@/lib/extraI18n';
 import { resolveLocalizedSlogan } from '@/lib/sloganTranslator';
+import { formatWardDisplay } from '@/lib/wardUtils';
 import { SUPPORTED_LANGUAGES } from '@/lib/landingI18n';
 import { CITIZEN_TRANSLATIONS } from '@/lib/citizenI18n';
 import { ComplaintCategory, Complaint } from '@/types';
@@ -1266,7 +1267,7 @@ export default function ScopedCitizenPortal({
                           ? (item as any).assigned_staff?.full_name
                             ? `${ct.volunteerAssignedLabel} ${(item as any).assigned_staff.full_name}`
                             : item.ward?.name
-                            ? `${item.ward.name} ${item.ward.ward_number ? `(#${item.ward.ward_number})` : ''}`
+                            ? formatWardDisplay(item.ward.ward_number, item.ward.name)
                             : ct.milestone2Desc
                           : ct.milestone2Desc,
                         timestamp: item.assigned_at,
@@ -1383,7 +1384,7 @@ export default function ScopedCitizenPortal({
                             </p>
                             {item.ward?.name && (
                               <p className="text-[11px] text-slate-500 font-medium mt-0.5">
-                                {item.ward.name} {item.ward.ward_number ? `(Ward #${item.ward.ward_number})` : ''}
+                                {formatWardDisplay(item.ward.ward_number, item.ward.name)}
                               </p>
                             )}
                             {item.description && (
