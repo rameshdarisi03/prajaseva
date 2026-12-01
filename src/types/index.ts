@@ -6,7 +6,7 @@ export type ComplaintCategory = 'DRAINAGE' | 'ROADS' | 'WATER' | 'LIGHTS' | 'GAR
 
 export type TicketStatus = 'NEW' | 'ASSIGNED' | 'IN_PROGRESS' | 'PENDING_APPROVAL' | 'RESOLVED' | 'REJECTED';
 
-export type UserRole = 'ADMIN' | 'VOLUNTEER';
+export type UserRole = 'ADMIN' | 'SECRETARY' | 'VOLUNTEER';
 
 export interface Organization {
   id: string;

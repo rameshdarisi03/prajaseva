@@ -167,7 +167,7 @@ export default function ManagementLayout({
     }
     if (session.role === 'VOLUNTEER' && pathname !== `/m/${orgParam}/volunteer`) {
       router.replace(`/m/${orgParam}/volunteer`);
-    } else if (session.role === 'ADMIN' && pathname.endsWith('/volunteer')) {
+    } else if ((session.role === 'ADMIN' || session.role === 'SECRETARY') && pathname.endsWith('/volunteer')) {
       router.replace(`/m/${orgParam}`);
     }
   }, [session?.role, session?.organizationSlug, pathname, orgParam, router]);
@@ -506,7 +506,7 @@ export default function ManagementLayout({
                   {session.name}
                 </span>
                 <span className="text-[10px] text-slate-500 font-medium">
-                  {session.role === 'ADMIN' ? 'Chief of Staff' : 'Field Volunteer'}
+                  {session.role === 'ADMIN' ? 'Chief of Staff' : session.role === 'SECRETARY' ? 'Secretary' : 'Field Volunteer'}
                 </span>
               </div>
               {isVolunteer && (

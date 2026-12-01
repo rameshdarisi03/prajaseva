@@ -61,7 +61,7 @@ CREATE TABLE IF NOT EXISTS staff_whitelist (
     organization_id UUID NOT NULL REFERENCES organizations(id) ON DELETE CASCADE,
     full_name TEXT NOT NULL,
     phone TEXT NOT NULL,                            -- 10-digit Indian mobile number
-    role TEXT NOT NULL CHECK (role IN ('ADMIN', 'VOLUNTEER')),
+    role TEXT NOT NULL CHECK (role IN ('ADMIN', 'SECRETARY', 'VOLUNTEER')),
     pin_hash TEXT NOT NULL,                         -- Bcrypt hash of 4-digit PIN
     assigned_ward_id UUID REFERENCES wards(id) ON DELETE SET NULL,
     failed_pin_attempts INT DEFAULT 0,

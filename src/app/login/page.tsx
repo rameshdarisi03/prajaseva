@@ -685,9 +685,11 @@ function LoginForm() {
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
                             orgSess.role === 'ADMIN'
                               ? 'bg-indigo-100 text-indigo-700'
+                              : orgSess.role === 'SECRETARY'
+                              ? 'bg-fuchsia-100 text-fuchsia-700'
                               : 'bg-emerald-100 text-emerald-700'
                           }`}>
-                            {orgSess.role === 'ADMIN' ? lt.roleAdmin : lt.roleVolunteer}
+                            {orgSess.role === 'ADMIN' ? lt.roleAdmin : orgSess.role === 'SECRETARY' ? 'Secretary' : lt.roleVolunteer}
                           </span>
                           {!orgSess.hasPin && (
                             <span className="text-[10px] text-amber-600 font-semibold">

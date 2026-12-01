@@ -31,7 +31,7 @@ interface StaffMember {
   id: string;
   full_name: string;
   phone: string;
-  role: 'ADMIN' | 'VOLUNTEER';
+  role: 'ADMIN' | 'SECRETARY' | 'VOLUNTEER';
   is_active: boolean;
   created_at: string;
   assigned_ward_id: string | null;
@@ -87,7 +87,7 @@ export default function StaffManagementPage({
   const [showAddModal, setShowAddModal] = useState(false);
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
-  const [role, setRole] = useState<'ADMIN' | 'VOLUNTEER'>('VOLUNTEER');
+  const [role, setRole] = useState<'ADMIN' | 'SECRETARY' | 'VOLUNTEER'>('VOLUNTEER');
   const [selectedWardIds, setSelectedWardIds] = useState<string[]>([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
@@ -269,11 +269,11 @@ export default function StaffManagementPage({
                 <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
                   Role & Permissions
                 </label>
-                <div className="grid grid-cols-2 gap-2">
+                <div className="grid grid-cols-3 gap-2">
                   <button
                     type="button"
                     onClick={() => setRole('VOLUNTEER')}
-                    className={`py-2 px-3 rounded-xl border text-xs font-bold transition flex items-center justify-center gap-1.5 ${
+                    className={`py-2 px-2 rounded-xl border text-[11px] font-bold transition flex items-center justify-center text-center ${
                       role === 'VOLUNTEER'
                         ? 'bg-blue-50 border-blue-600 text-blue-700'
                         : 'bg-white border-slate-200 text-slate-600'
@@ -284,13 +284,24 @@ export default function StaffManagementPage({
                   <button
                     type="button"
                     onClick={() => setRole('ADMIN')}
-                    className={`py-2 px-3 rounded-xl border text-xs font-bold transition flex items-center justify-center gap-1.5 ${
+                    className={`py-2 px-2 rounded-xl border text-[11px] font-bold transition flex items-center justify-center text-center ${
                       role === 'ADMIN'
                         ? 'bg-blue-50 border-blue-600 text-blue-700'
                         : 'bg-white border-slate-200 text-slate-600'
                     }`}
                   >
                     <span>Admin</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setRole('SECRETARY')}
+                    className={`py-2 px-2 rounded-xl border text-[11px] font-bold transition flex items-center justify-center text-center ${
+                      role === 'SECRETARY'
+                        ? 'bg-blue-50 border-blue-600 text-blue-700'
+                        : 'bg-white border-slate-200 text-slate-600'
+                    }`}
+                  >
+                    <span>Secretary</span>
                   </button>
                 </div>
               </div>
@@ -470,10 +481,12 @@ export default function StaffManagementPage({
                       className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
                         member.role === 'ADMIN'
                           ? 'bg-purple-100 text-purple-800 border border-purple-200'
+                          : member.role === 'SECRETARY'
+                          ? 'bg-fuchsia-100 text-fuchsia-800 border border-fuchsia-200'
                           : 'bg-blue-100 text-blue-800 border border-blue-200'
                       }`}
                     >
-                      {member.role === 'ADMIN' ? t.chiefAdminRole : t.fieldVolunteerRole}
+                      {member.role === 'ADMIN' ? t.chiefAdminRole : member.role === 'SECRETARY' ? 'Secretary' : t.fieldVolunteerRole}
                     </span>
 
                     {assignedWards.length > 0 ? (
@@ -545,10 +558,12 @@ export default function StaffManagementPage({
                           className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
                             member.role === 'ADMIN'
                               ? 'bg-purple-100 text-purple-800 border border-purple-200'
+                              : member.role === 'SECRETARY'
+                              ? 'bg-fuchsia-100 text-fuchsia-800 border border-fuchsia-200'
                               : 'bg-blue-100 text-blue-800 border border-blue-200'
                           }`}
                         >
-                          {member.role === 'ADMIN' ? t.chiefAdminRole : t.fieldVolunteerRole}
+                          {member.role === 'ADMIN' ? t.chiefAdminRole : member.role === 'SECRETARY' ? 'Secretary' : t.fieldVolunteerRole}
                         </span>
                       </td>
                       <td className="px-5 py-4">

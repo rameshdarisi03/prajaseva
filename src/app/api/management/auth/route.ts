@@ -14,7 +14,7 @@ interface MembershipRecord {
   isFounderRecord: boolean;
   name: string;
   phone: string;
-  role: 'ADMIN' | 'VOLUNTEER';
+  role: 'ADMIN' | 'SECRETARY' | 'VOLUNTEER';
   organizationId: string;
   organizationSlug: string;
   organizationName: string;
@@ -73,7 +73,7 @@ async function getMembershipsForPhone(cleanPhone: string): Promise<MembershipRec
       isFounderRecord: false,
       name: staff.full_name,
       phone: cleanPhone,
-      role: (staff.role as 'ADMIN' | 'VOLUNTEER') || 'VOLUNTEER',
+      role: (staff.role as 'ADMIN' | 'SECRETARY' | 'VOLUNTEER') || 'VOLUNTEER',
       organizationId: staff.organization_id,
       organizationSlug: org?.slug || 'org_mangalagiri',
       organizationName: org?.name || 'Constituency Command Center',
