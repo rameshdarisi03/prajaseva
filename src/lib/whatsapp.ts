@@ -25,13 +25,16 @@ export function sanitizePhone(phone: string): string {
 /**
  * Sends a WhatsApp OTP to the citizen via Meta Cloud API using the approved AUTHENTICATION template.
  */
-export async function sendWhatsAppOtp(phone: string, otpCode: string): Promise<boolean> {
-  const token = process.env.META_WHATSAPP_TOKEN;
-  const phoneId = process.env.META_WHATSAPP_PHONE_NUMBER_ID;
+export async function sendWhatsAppOtpDetailed(
+  phone: string,
+  otpCode: string
+): Promise<{ ok: boolean; error?: string }> {
+  const token = process.env.META_WHATSAPP_TOKEN?.trim();
+  const phoneId = process.env.META_WHATSAPP_PHONE_NUMBER_ID?.trim();
 
   if (!token || !phoneId) {
     console.warn('[WhatsApp] Credentials missing, cannot send OTP');
-    return false;
+    return { ok: false, error: 'WhatsApp credentials missing on server' };
   }
 
   const cleanPhone = sanitizePhone(phone);
@@ -76,13 +79,24 @@ export async function sendWhatsAppOtp(phone: string, otpCode: string): Promise<b
     const data = await res.json();
     if (data.error) {
       console.error('[WhatsApp Cloud API Error]:', data.error);
-      return false;
+      return {
+        ok: false,
+        error: `WhatsApp API (${data.error.code || res.status}): ${data.error.message || 'Unknown error'}`,
+      };
     }
-    return !!data.messages?.[0]?.id;
-  } catch (error) {
+    if (data.messages?.[0]?.id) {
+      return { ok: true };
+    }
+    return { ok: false, error: 'WhatsApp API did not return a message ID' };
+  } catch (error: any) {
     console.error('[WhatsApp OTP Error]:', error);
-    return false;
+    return { ok: false, error: error?.message || 'Network error calling WhatsApp API' };
   }
+}
+
+export async function sendWhatsAppOtp(phone: string, otpCode: string): Promise<boolean> {
+  const res = await sendWhatsAppOtpDetailed(phone, otpCode);
+  return res.ok;
 }
 
 /**

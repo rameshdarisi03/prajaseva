@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { supabaseAdmin } from '@/lib/supabase';
 import bcrypt from 'bcryptjs';
-import { sendWhatsAppOtp } from '@/lib/whatsapp';
+import { sendWhatsAppOtpDetailed } from '@/lib/whatsapp';
 import {
   storeOtp,
   verifyStoredOtp,
@@ -202,10 +202,10 @@ export async function POST(req: NextRequest) {
       storeOtp(cleanPhone, otpCode, 10 * 60 * 1000);
 
       // Dispatch via Meta WhatsApp Cloud API
-      const sent = await sendWhatsAppOtp(cleanPhone, otpCode);
-      if (!sent) {
+      const sendResult = await sendWhatsAppOtpDetailed(cleanPhone, otpCode);
+      if (!sendResult.ok) {
         return NextResponse.json({
-          error: 'Failed to dispatch WhatsApp verification code. Please check your WhatsApp number or try again shortly.',
+          error: sendResult.error || 'Failed to dispatch WhatsApp verification code. Please check your WhatsApp number or try again shortly.',
         }, { status: 502 });
       }
 

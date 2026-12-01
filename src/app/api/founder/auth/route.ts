@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { sendWhatsAppOtp } from '@/lib/whatsapp';
+import { sendWhatsAppOtpDetailed } from '@/lib/whatsapp';
 import {
   storeOtp,
   verifyStoredOtp,
@@ -50,10 +50,10 @@ export async function POST(req: NextRequest) {
       const otpCode = Math.floor(100000 + Math.random() * 900000).toString();
       storeOtp(`founder_otp_${cleanPhone}`, otpCode, 10 * 60 * 1000);
 
-      const sent = await sendWhatsAppOtp(cleanPhone, otpCode);
-      if (!sent) {
+      const sendResult = await sendWhatsAppOtpDetailed(cleanPhone, otpCode);
+      if (!sendResult.ok) {
         return NextResponse.json(
-          { error: 'Failed to send WhatsApp OTP. Please try again.' },
+          { error: sendResult.error || 'Failed to send WhatsApp OTP. Please try again.' },
           { status: 502 }
         );
       }
