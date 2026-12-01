@@ -29,8 +29,8 @@ export async function sendWhatsAppOtpDetailed(
   phone: string,
   otpCode: string
 ): Promise<{ ok: boolean; error?: string }> {
-  const token = process.env.META_WHATSAPP_TOKEN?.trim();
-  const phoneId = process.env.META_WHATSAPP_PHONE_NUMBER_ID?.trim();
+  const token = process.env.META_WHATSAPP_TOKEN?.trim().replace(/^["']|["']$/g, '');
+  const phoneId = process.env.META_WHATSAPP_PHONE_NUMBER_ID?.trim().replace(/^["']|["']$/g, '');
 
   if (!token || !phoneId) {
     console.warn('[WhatsApp] Credentials missing, cannot send OTP');
@@ -81,7 +81,7 @@ export async function sendWhatsAppOtpDetailed(
       console.error('[WhatsApp Cloud API Error]:', data.error);
       return {
         ok: false,
-        error: `WhatsApp API (${data.error.code || res.status}): ${data.error.message || 'Unknown error'}`,
+        error: `WhatsApp API (${data.error.code || res.status}, pid=${phoneId.slice(-4)}, tlen=${token.length}): ${data.error.message || 'Unknown error'}`,
       };
     }
     if (data.messages?.[0]?.id) {
