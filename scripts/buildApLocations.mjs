@@ -109,7 +109,8 @@ async function main() {
         ac_no: ac.ac_no,
         id: ac.constituency_id,
         name: ac.ac_name,
-        reservation: ac.reservation === 'None' ? 'Gen' : ac.reservation,
+        reservation:
+          !ac.reservation || ac.reservation.toLowerCase() === 'none' ? 'Gen' : ac.reservation,
         loksabha: ac.loksabha_constituency_name,
         district_id: slugify(distName),
         district_name: distName,

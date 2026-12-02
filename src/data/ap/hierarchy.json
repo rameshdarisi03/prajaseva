@@ -228,7 +228,7 @@
       "ac_no": 40,
       "id": "anaparthy",
       "name": "Anaparthy",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
       "district_name": "East Godavari"
@@ -633,7 +633,7 @@
       "ac_no": 41,
       "id": "kakinada_city",
       "name": "Kakinada City",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"
@@ -642,7 +642,7 @@
       "ac_no": 38,
       "id": "kakinada_rural",
       "name": "Kakinada Rural",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"
@@ -858,7 +858,7 @@
       "ac_no": 43,
       "id": "mummidivaram",
       "name": "Mummidivaram",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
       "district_name": "Dr. B.R. Ambedkar Konaseema"
@@ -948,7 +948,7 @@
       "ac_no": 34,
       "id": "narsipatnam",
       "name": "Narsipatnam",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
       "district_name": "Anakapalli"
@@ -1137,7 +1137,7 @@
       "ac_no": 39,
       "id": "peddapuram",
       "name": "Peddapuram",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"
@@ -1182,7 +1182,7 @@
       "ac_no": 37,
       "id": "pithapuram",
       "name": "Pithapuram",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"
@@ -1209,7 +1209,7 @@
       "ac_no": 36,
       "id": "kakinada_prathipadu",
       "name": "Prathipadu",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"
@@ -1317,7 +1317,7 @@
       "ac_no": 42,
       "id": "ramachandrapuram",
       "name": "Ramachandrapuram",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
       "district_name": "Dr. B.R. Ambedkar Konaseema"
@@ -1560,7 +1560,7 @@
       "ac_no": 35,
       "id": "tuni",
       "name": "Tuni",
-      "reservation": "none",
+      "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
       "district_name": "Kakinada"

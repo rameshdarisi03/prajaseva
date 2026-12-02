@@ -23,6 +23,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { extractPrimarySlogan } from '@/lib/sloganTranslator';
+import DarkCascadeSelect from '@/components/DarkCascadeSelect';
 
 interface OrganizationItem {
   id: string;
@@ -797,103 +798,84 @@ export default function FounderPortalPage() {
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    <div>
-                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
-                        1. State
-                      </label>
-                      <select
-                        value={selectedState}
-                        onChange={(e) => setSelectedState(e.target.value)}
-                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
-                      >
-                        <option value="Andhra Pradesh" className="bg-[#161622] text-white">
-                          Andhra Pradesh (28 Districts)
-                        </option>
-                      </select>
-                    </div>
+                    <DarkCascadeSelect
+                      label="1. State"
+                      value={selectedState}
+                      placeholder="Select State"
+                      searchable={false}
+                      options={[
+                        {
+                          value: 'Andhra Pradesh',
+                          label: 'Andhra Pradesh',
+                          sublabel: '28 Districts',
+                        },
+                      ]}
+                      onChange={(val) => setSelectedState(val)}
+                    />
 
-                    <div>
-                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
-                        2. District
-                      </label>
-                      <select
-                        value={selectedDistrictId}
-                        onChange={(e) => handleDistrictChange(e.target.value)}
-                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
-                      >
-                        <option value="" className="bg-[#161622] text-zinc-400">
-                          -- Select District --
-                        </option>
-                        {districts.map((d) => (
-                          <option key={d.id} value={d.id} className="bg-[#161622] text-white">
-                            {d.name}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                    <DarkCascadeSelect
+                      label="2. District"
+                      value={selectedDistrictId}
+                      placeholder="-- Select District --"
+                      emptyOptionLabel="-- Select District --"
+                      options={districts.map((d) => ({
+                        value: d.id,
+                        label: d.name,
+                      }))}
+                      onChange={(val) => handleDistrictChange(val)}
+                    />
 
-                    <div>
-                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
-                        3. Assembly Constituency (MLA)
-                      </label>
-                      <select
-                        value={selectedConstituency}
-                        onChange={(e) => handleConstituencyChange(e.target.value)}
-                        disabled={!selectedDistrictId}
-                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white disabled:opacity-40 focus:outline-none focus:border-[#EF629F]"
-                      >
-                        <option value="" className="bg-[#161622] text-zinc-400">
-                          {selectedDistrictId ? '-- Select Constituency --' : 'Select District first'}
-                        </option>
-                        {constituencies.map((c) => (
-                          <option key={c.id} value={c.name} className="bg-[#161622] text-white">
-                            {c.name} ({c.reservation})
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                    <DarkCascadeSelect
+                      label="3. Assembly Constituency (MLA)"
+                      value={selectedConstituency}
+                      placeholder={
+                        selectedDistrictId ? '-- Select Constituency --' : 'Select District first'
+                      }
+                      emptyOptionLabel={
+                        selectedDistrictId ? '-- Select Constituency --' : undefined
+                      }
+                      disabled={!selectedDistrictId}
+                      options={constituencies.map((c) => ({
+                        value: c.name,
+                        label: c.name,
+                        sublabel: c.reservation,
+                      }))}
+                      onChange={(val) => handleConstituencyChange(val)}
+                    />
 
-                    <div>
-                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
-                        4. Mandal (Optional)
-                      </label>
-                      <select
-                        value={selectedMandal}
-                        onChange={(e) => handleMandalChange(e.target.value)}
-                        disabled={!selectedDistrictId}
-                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white disabled:opacity-40 focus:outline-none focus:border-[#EF629F]"
-                      >
-                        <option value="" className="bg-[#161622] text-zinc-400">
-                          {selectedDistrictId ? '-- Whole Constituency / Select Mandal --' : 'Select District first'}
-                        </option>
-                        {mandals.map((m) => (
-                          <option key={m.id} value={m.name} className="bg-[#161622] text-white">
-                            {m.name}
-                          </option>
-                        ))}
-                      </select>
-                    </div>
+                    <DarkCascadeSelect
+                      label="4. Mandal (Optional)"
+                      value={selectedMandal}
+                      placeholder={
+                        selectedDistrictId
+                          ? '-- Whole Constituency / Select Mandal --'
+                          : 'Select District first'
+                      }
+                      emptyOptionLabel={
+                        selectedDistrictId ? '-- Whole Constituency / Select Mandal --' : undefined
+                      }
+                      disabled={!selectedDistrictId}
+                      options={mandals.map((m) => ({
+                        value: m.name,
+                        label: m.name,
+                      }))}
+                      onChange={(val) => handleMandalChange(val)}
+                    />
 
                     {selectedMandal && (
                       <div className="sm:col-span-2">
-                        <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
-                          5. Village / Gram Panchayat (Optional)
-                        </label>
-                        <select
+                        <DarkCascadeSelect
+                          label="5. Village / Gram Panchayat (Optional)"
                           value={selectedVillage}
-                          onChange={(e) => handleVillageChange(e.target.value)}
-                          className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
-                        >
-                          <option value="" className="bg-[#161622] text-zinc-400">
-                            -- Whole {selectedMandal} Mandal / Select Gram Panchayat --
-                          </option>
-                          {villages.map((v) => (
-                            <option key={v.code || v.name} value={v.name} className="bg-[#161622] text-white">
-                              {v.name}
-                              {v.nativeName ? ` (${v.nativeName})` : ''}
-                            </option>
-                          ))}
-                        </select>
+                          placeholder={`-- Whole ${selectedMandal} Mandal / Select Gram Panchayat --`}
+                          emptyOptionLabel={`-- Whole ${selectedMandal} Mandal / Select Gram Panchayat --`}
+                          options={villages.map((v) => ({
+                            value: v.name,
+                            label: v.name,
+                            sublabel: v.nativeName || undefined,
+                          }))}
+                          onChange={(val) => handleVillageChange(val)}
+                        />
                       </div>
                     )}
                   </div>
