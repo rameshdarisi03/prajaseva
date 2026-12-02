@@ -106,6 +106,24 @@ export default function FounderPortalPage() {
   const [whatsappGroupMla, setWhatsappGroupMla] = useState('');
   const [whatsappGroupTown, setWhatsappGroupTown] = useState('');
 
+  // Cascading Location Directory (Andhra Pradesh Official)
+  const [selectedState, setSelectedState] = useState('Andhra Pradesh');
+  const [districts, setDistricts] = useState<Array<{ id: string; name: string; code: string }>>([]);
+  const [constituencies, setConstituencies] = useState<
+    Array<{ ac_no: number; id: string; name: string; reservation: string; loksabha: string }>
+  >([]);
+  const [mandals, setMandals] = useState<Array<{ id: string; name: string; code: string }>>([]);
+  const [villages, setVillages] = useState<
+    Array<{ name: string; nativeName: string; code: string; pincode: string }>
+  >([]);
+  const [selectedDistrictId, setSelectedDistrictId] = useState('');
+  const [selectedConstituency, setSelectedConstituency] = useState('');
+  const [selectedMandal, setSelectedMandal] = useState('');
+  const [selectedVillage, setSelectedVillage] = useState('');
+  const [loadingLocations, setLoadingLocations] = useState(false);
+  const [seedStarterWards, setSeedStarterWards] = useState(true);
+  const [seedMandalVillages, setSeedMandalVillages] = useState(true);
+
   const fetchOrganizations = async () => {
     setLoadingOrgs(true);
     try {
@@ -196,7 +214,7 @@ export default function FounderPortalPage() {
     setOtpCode('');
   };
 
-  const openEnrollModal = () => {
+  const openEnrollModal = async () => {
     setEditingOrg(null);
     setFormError(null);
     setFormSuccess(null);
@@ -214,7 +232,104 @@ export default function FounderPortalPage() {
     setInitialWardCount(5);
     setWhatsappGroupMla('');
     setWhatsappGroupTown('');
+    setSelectedState('Andhra Pradesh');
+    setSelectedDistrictId('');
+    setSelectedConstituency('');
+    setSelectedMandal('');
+    setSelectedVillage('');
+    setConstituencies([]);
+    setMandals([]);
+    setVillages([]);
+    setSeedStarterWards(true);
+    setSeedMandalVillages(true);
     setModalOpen(true);
+
+    if (districts.length === 0) {
+      try {
+        setLoadingLocations(true);
+        const res = await fetch('/api/locations');
+        const data = await res.json();
+        if (data.districts) setDistricts(data.districts);
+      } catch {
+        // Non-blocking fallback to manual entry
+      } finally {
+        setLoadingLocations(false);
+      }
+    }
+  };
+
+  const handleDistrictChange = async (distId: string) => {
+    setSelectedDistrictId(distId);
+    setSelectedConstituency('');
+    setSelectedMandal('');
+    setSelectedVillage('');
+    setConstituencies([]);
+    setMandals([]);
+    setVillages([]);
+    if (!distId) return;
+
+    try {
+      setLoadingLocations(true);
+      const res = await fetch(`/api/locations?districtId=${encodeURIComponent(distId)}`);
+      const data = await res.json();
+      if (data.constituencies) setConstituencies(data.constituencies);
+      if (data.mandals) setMandals(data.mandals);
+    } catch {
+      // Ignore
+    } finally {
+      setLoadingLocations(false);
+    }
+  };
+
+  const handleConstituencyChange = (acName: string) => {
+    setSelectedConstituency(acName);
+    if (acName && !selectedMandal && !selectedVillage) {
+      setName(`${acName} Assembly Constituency`);
+      setMlaDesignation('Member of Legislative Assembly (MLA)');
+    }
+  };
+
+  const handleMandalChange = async (mandalName: string) => {
+    setSelectedMandal(mandalName);
+    setSelectedVillage('');
+    setVillages([]);
+    const distName = districts.find((d) => d.id === selectedDistrictId)?.name || '';
+
+    if (mandalName) {
+      setName(distName ? `${mandalName} Mandal (${distName})` : `${mandalName} Mandal`);
+      setMlaDesignation('Mandal Leader / MPP');
+      if (selectedDistrictId) {
+        try {
+          setLoadingLocations(true);
+          const res = await fetch(
+            `/api/locations?districtId=${encodeURIComponent(selectedDistrictId)}&mandal=${encodeURIComponent(mandalName)}`
+          );
+          const data = await res.json();
+          if (data.villages) setVillages(data.villages);
+        } catch {
+          // Ignore
+        } finally {
+          setLoadingLocations(false);
+        }
+      }
+    } else if (selectedConstituency) {
+      setName(`${selectedConstituency} Assembly Constituency`);
+      setMlaDesignation('Member of Legislative Assembly (MLA)');
+    }
+  };
+
+  const handleVillageChange = (villageName: string) => {
+    setSelectedVillage(villageName);
+    if (villageName) {
+      setName(
+        selectedMandal ? `${villageName} Gram Panchayat (${selectedMandal})` : `${villageName} Gram Panchayat`
+      );
+      setMlaDesignation('Sarpanch / Panchayat Secretary');
+    } else if (selectedMandal) {
+      const distName = districts.find((d) => d.id === selectedDistrictId)?.name || '';
+      setName(distName ? `${selectedMandal} Mandal (${distName})` : `${selectedMandal} Mandal`);
+      setMlaDesignation('Mandal Leader / MPP');
+    }
   };
 
   const openEditModal = (org: OrganizationItem) => {
@@ -277,7 +392,11 @@ export default function FounderPortalPage() {
             customDomain,
             whatsappGroupMla,
             whatsappGroupTown,
-            initialWardCount,
+            initialWardCount: seedStarterWards ? initialWardCount : 0,
+            starterWards:
+              seedStarterWards && selectedMandal && !selectedVillage && seedMandalVillages && villages.length > 0
+                ? villages.map((v) => v.name)
+                : undefined,
           };
 
       const res = await fetch('/api/founder/organizations', {
@@ -658,6 +777,132 @@ export default function FounderPortalPage() {
             )}
 
             <form onSubmit={handleSaveOrg} className="space-y-4">
+              {/* 0. Official Andhra Pradesh Location Cascade (Enroll Mode) */}
+              {!editingOrg && (
+                <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-xs font-extrabold text-[#EECDA3] flex items-center gap-1.5">
+                      <MapPin className="w-4 h-4" /> Select Official Jurisdiction (AP 2026)
+                    </p>
+                    {loadingLocations && (
+                      <span className="text-[10px] text-zinc-400 animate-pulse">Loading...</span>
+                    )}
+                    {!loadingLocations &&
+                      name.trim() &&
+                      orgs.some((o) => o.name.trim().toLowerCase() === name.trim().toLowerCase()) && (
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                          Already Enrolled
+                        </span>
+                      )}
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div>
+                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
+                        1. State
+                      </label>
+                      <select
+                        value={selectedState}
+                        onChange={(e) => setSelectedState(e.target.value)}
+                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
+                      >
+                        <option value="Andhra Pradesh" className="bg-[#161622] text-white">
+                          Andhra Pradesh (28 Districts)
+                        </option>
+                      </select>
+                    </div>
+
+                    <div>
+                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
+                        2. District
+                      </label>
+                      <select
+                        value={selectedDistrictId}
+                        onChange={(e) => handleDistrictChange(e.target.value)}
+                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
+                      >
+                        <option value="" className="bg-[#161622] text-zinc-400">
+                          -- Select District --
+                        </option>
+                        {districts.map((d) => (
+                          <option key={d.id} value={d.id} className="bg-[#161622] text-white">
+                            {d.name}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div>
+                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
+                        3. Assembly Constituency (MLA)
+                      </label>
+                      <select
+                        value={selectedConstituency}
+                        onChange={(e) => handleConstituencyChange(e.target.value)}
+                        disabled={!selectedDistrictId}
+                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white disabled:opacity-40 focus:outline-none focus:border-[#EF629F]"
+                      >
+                        <option value="" className="bg-[#161622] text-zinc-400">
+                          {selectedDistrictId ? '-- Select Constituency --' : 'Select District first'}
+                        </option>
+                        {constituencies.map((c) => (
+                          <option key={c.id} value={c.name} className="bg-[#161622] text-white">
+                            {c.name} ({c.reservation})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div>
+                      <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
+                        4. Mandal (Optional)
+                      </label>
+                      <select
+                        value={selectedMandal}
+                        onChange={(e) => handleMandalChange(e.target.value)}
+                        disabled={!selectedDistrictId}
+                        className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white disabled:opacity-40 focus:outline-none focus:border-[#EF629F]"
+                      >
+                        <option value="" className="bg-[#161622] text-zinc-400">
+                          {selectedDistrictId ? '-- Whole Constituency / Select Mandal --' : 'Select District first'}
+                        </option>
+                        {mandals.map((m) => (
+                          <option key={m.id} value={m.name} className="bg-[#161622] text-white">
+                            {m.name}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    {selectedMandal && (
+                      <div className="sm:col-span-2">
+                        <label className="block text-[10px] font-bold uppercase text-zinc-400 mb-1">
+                          5. Village / Gram Panchayat (Optional)
+                        </label>
+                        <select
+                          value={selectedVillage}
+                          onChange={(e) => handleVillageChange(e.target.value)}
+                          className="w-full h-9 px-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
+                        >
+                          <option value="" className="bg-[#161622] text-zinc-400">
+                            -- Whole {selectedMandal} Mandal / Select Gram Panchayat --
+                          </option>
+                          {villages.map((v) => (
+                            <option key={v.code || v.name} value={v.name} className="bg-[#161622] text-white">
+                              {v.name}
+                              {v.nativeName ? ` (${v.nativeName})` : ''}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    )}
+                  </div>
+                  <p className="text-[10px] text-zinc-400">
+                    Stop at Constituency, Mandal, or Gram Panchayat — or edit the Organization Name below manually.
+                  </p>
+                </div>
+              )}
+
               {/* 1. Core Constituency & Admin */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
@@ -741,18 +986,49 @@ export default function FounderPortalPage() {
                         className="w-full h-10 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-sm text-white focus:outline-none focus:border-[#EF629F]"
                       />
                     </div>
-                    <div>
-                      <label className="block text-[11px] font-bold uppercase text-zinc-400 mb-1">
-                        Initial Wards to Seed
+                    <div className="sm:col-span-2 p-3 rounded-xl bg-white/[0.03] border border-white/10 space-y-2.5">
+                      <label className="flex items-center gap-2 text-xs font-bold text-zinc-200 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={seedStarterWards}
+                          onChange={(e) => setSeedStarterWards(e.target.checked)}
+                          className="rounded accent-[#EF629F]"
+                        />
+                        <span>Auto-create starter wards at enrollment</span>
                       </label>
-                      <input
-                        type="number"
-                        min={1}
-                        max={50}
-                        value={initialWardCount}
-                        onChange={(e) => setInitialWardCount(Number(e.target.value))}
-                        className="w-full h-10 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-sm text-white focus:outline-none focus:border-[#EF629F]"
-                      />
+
+                      {seedStarterWards && (
+                        <div className="flex flex-col sm:flex-row sm:items-center gap-3 pl-5">
+                          {selectedMandal && !selectedVillage && villages.length > 0 ? (
+                            <label className="flex items-center gap-2 text-[11px] text-[#EECDA3] cursor-pointer">
+                              <input
+                                type="checkbox"
+                                checked={seedMandalVillages}
+                                onChange={(e) => setSeedMandalVillages(e.target.checked)}
+                                className="rounded accent-[#EECDA3]"
+                              />
+                              <span>
+                                Pre-fill all {Math.min(villages.length, 100)} villages/panchayats in{' '}
+                                <strong>{selectedMandal}</strong> as Wards
+                              </span>
+                            </label>
+                          ) : null}
+
+                          {(!selectedMandal || selectedVillage || !seedMandalVillages || villages.length === 0) && (
+                            <div className="flex items-center gap-2">
+                              <span className="text-[11px] text-zinc-400">Number of starter wards:</span>
+                              <input
+                                type="number"
+                                min={1}
+                                max={50}
+                                value={initialWardCount}
+                                onChange={(e) => setInitialWardCount(Number(e.target.value))}
+                                className="w-20 h-8 px-2.5 rounded-lg bg-white/[0.06] border border-white/10 text-xs text-white focus:outline-none focus:border-[#EF629F]"
+                              />
+                            </div>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </>
                 )}

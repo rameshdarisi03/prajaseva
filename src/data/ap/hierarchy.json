@@ -1,0 +1,5852 @@
+{
+  "state": "Andhra Pradesh",
+  "districts": [
+    {
+      "id": "alluri_sitharama_raju",
+      "name": "Alluri Sitharama Raju",
+      "code": "745"
+    },
+    {
+      "id": "anakapalli",
+      "name": "Anakapalli",
+      "code": "744"
+    },
+    {
+      "id": "ananthapuramu",
+      "name": "Ananthapuramu",
+      "code": "502"
+    },
+    {
+      "id": "annamayya",
+      "name": "Annamayya",
+      "code": "753"
+    },
+    {
+      "id": "bapatla",
+      "name": "Bapatla",
+      "code": "750"
+    },
+    {
+      "id": "chittoor",
+      "name": "Chittoor",
+      "code": "503"
+    },
+    {
+      "id": "dr_b_r_ambedkar_konaseema",
+      "name": "Dr. B.R. Ambedkar Konaseema",
+      "code": "747"
+    },
+    {
+      "id": "east_godavari",
+      "name": "East Godavari",
+      "code": "505"
+    },
+    {
+      "id": "eluru",
+      "name": "Eluru",
+      "code": "748"
+    },
+    {
+      "id": "guntur",
+      "name": "Guntur",
+      "code": "506"
+    },
+    {
+      "id": "kakinada",
+      "name": "Kakinada",
+      "code": "746"
+    },
+    {
+      "id": "krishna",
+      "name": "Krishna",
+      "code": "510"
+    },
+    {
+      "id": "kurnool",
+      "name": "Kurnool",
+      "code": "511"
+    },
+    {
+      "id": "markapuram",
+      "name": "Markapuram",
+      "code": "790"
+    },
+    {
+      "id": "nandyal",
+      "name": "Nandyal",
+      "code": "755"
+    },
+    {
+      "id": "ntr",
+      "name": "NTR",
+      "code": "749"
+    },
+    {
+      "id": "palnadu",
+      "name": "Palnadu",
+      "code": "751"
+    },
+    {
+      "id": "parvathipuram_manyam",
+      "name": "Parvathipuram Manyam",
+      "code": "743"
+    },
+    {
+      "id": "polavaram",
+      "name": "Polavaram",
+      "code": "791"
+    },
+    {
+      "id": "prakasam",
+      "name": "Prakasam",
+      "code": "517"
+    },
+    {
+      "id": "sri_potti_sriramulu_nellore",
+      "name": "Sri Potti Sriramulu Nellore",
+      "code": "515"
+    },
+    {
+      "id": "sri_sathya_sai",
+      "name": "Sri Sathya Sai",
+      "code": "754"
+    },
+    {
+      "id": "srikakulam",
+      "name": "Srikakulam",
+      "code": "519"
+    },
+    {
+      "id": "tirupati",
+      "name": "Tirupati",
+      "code": "752"
+    },
+    {
+      "id": "visakhapatnam",
+      "name": "Visakhapatnam",
+      "code": "520"
+    },
+    {
+      "id": "vizianagaram",
+      "name": "Vizianagaram",
+      "code": "521"
+    },
+    {
+      "id": "west_godavari",
+      "name": "West Godavari",
+      "code": "523"
+    },
+    {
+      "id": "ysr_kadapa",
+      "name": "YSR Kadapa",
+      "code": "504"
+    }
+  ],
+  "constituencies": [
+    {
+      "ac_no": 56,
+      "id": "achanta",
+      "name": "Achanta",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 105,
+      "id": "addanki",
+      "name": "Addanki",
+      "reservation": "Gen",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 146,
+      "id": "adoni",
+      "name": "Adoni",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 134,
+      "id": "allagadda",
+      "name": "Allagadda",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 147,
+      "id": "alur",
+      "name": "Alur",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 6,
+      "id": "amadalavalasa",
+      "name": "Amadalavalasa",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 44,
+      "id": "amalapuram",
+      "name": "Amalapuram",
+      "reservation": "SC",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 30,
+      "id": "anakapalle",
+      "name": "Anakapalle",
+      "reservation": "Gen",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 153,
+      "id": "anantapur_urban",
+      "name": "Anantapur Urban",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 40,
+      "id": "anaparthy",
+      "name": "Anaparthy",
+      "reservation": "none",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 28,
+      "id": "araku_valley",
+      "name": "Araku Valley",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "alluri_sitharama_raju",
+      "district_name": "Alluri Sitharama Raju"
+    },
+    {
+      "ac_no": 115,
+      "id": "atmakur",
+      "name": "Atmakur",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 76,
+      "id": "avanigadda",
+      "name": "Avanigadda",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 124,
+      "id": "badvel",
+      "name": "Badvel",
+      "reservation": "SC",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 140,
+      "id": "banaganapalle",
+      "name": "Banaganapalle",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 92,
+      "id": "bapatla",
+      "name": "Bapatla",
+      "reservation": "Gen",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 59,
+      "id": "bhimavaram",
+      "name": "Bhimavaram",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 20,
+      "id": "bhimili",
+      "name": "Bhimili",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 14,
+      "id": "bobbili",
+      "name": "Bobbili",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 166,
+      "id": "chandragiri",
+      "name": "Chandragiri",
+      "reservation": "Gen",
+      "loksabha": "Chittoor",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 15,
+      "id": "cheepurupalli",
+      "name": "Cheepurupalli",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 96,
+      "id": "chilakaluripet",
+      "name": "Chilakaluripet",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 68,
+      "id": "chintalapudi",
+      "name": "Chintalapudi",
+      "reservation": "SC",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 106,
+      "id": "chirala",
+      "name": "Chirala",
+      "reservation": "Gen",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 172,
+      "id": "chittoor",
+      "name": "Chittoor",
+      "reservation": "Gen",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 26,
+      "id": "chodavaram",
+      "name": "Chodavaram",
+      "reservation": "Gen",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 103,
+      "id": "darsi",
+      "name": "Darsi",
+      "reservation": "Gen",
+      "loksabha": "Ongole",
+      "district_id": "prakasam",
+      "district_name": "Prakasam"
+    },
+    {
+      "ac_no": 64,
+      "id": "denduluru",
+      "name": "Denduluru",
+      "reservation": "Gen",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 160,
+      "id": "dharmavaram",
+      "name": "Dharmavaram",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 141,
+      "id": "dhone",
+      "name": "Dhone",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 32,
+      "id": "elamanchili",
+      "name": "Elamanchili",
+      "reservation": "Gen",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 65,
+      "id": "eluru",
+      "name": "Eluru",
+      "reservation": "Gen",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 7,
+      "id": "etcherla",
+      "name": "Etcherla",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 16,
+      "id": "gajapathinagaram",
+      "name": "Gajapathinagaram",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 25,
+      "id": "gajuwaka",
+      "name": "Gajuwaka",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 171,
+      "id": "gangadhara_nellore",
+      "name": "Gangadhara Nellore",
+      "reservation": "SC",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 46,
+      "id": "konaseema_gannavaram",
+      "name": "Gannavaram",
+      "reservation": "SC",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 71,
+      "id": "krishna_gannavaram",
+      "name": "Gannavaram",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 112,
+      "id": "giddalur",
+      "name": "Giddalur",
+      "reservation": "Gen",
+      "loksabha": "Ongole",
+      "district_id": "markapuram",
+      "district_name": "Markapuram"
+    },
+    {
+      "ac_no": 66,
+      "id": "gopalapuram",
+      "name": "Gopalapuram",
+      "reservation": "SC",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 72,
+      "id": "gudivada",
+      "name": "Gudivada",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 120,
+      "id": "gudur",
+      "name": "Gudur",
+      "reservation": "SC",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 150,
+      "id": "guntakal",
+      "name": "Guntakal",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 95,
+      "id": "guntur_east",
+      "name": "Guntur East",
+      "reservation": "Gen",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 94,
+      "id": "guntur_west",
+      "name": "Guntur West",
+      "reservation": "Gen",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 100,
+      "id": "gurajala",
+      "name": "Gurajala",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 157,
+      "id": "hindupur",
+      "name": "Hindupur",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 1,
+      "id": "ichchapuram",
+      "name": "Ichchapuram",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 52,
+      "id": "jaggampeta",
+      "name": "Jaggampeta",
+      "reservation": "Gen",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 84,
+      "id": "jaggayyapeta",
+      "name": "Jaggayyapeta",
+      "reservation": "Gen",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 131,
+      "id": "jammalamadugu",
+      "name": "Jammalamadugu",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 126,
+      "id": "kadapa",
+      "name": "Kadapa",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 161,
+      "id": "kadiri",
+      "name": "Kadiri",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 73,
+      "id": "kaikalur",
+      "name": "Kaikalur",
+      "reservation": "Gen",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 41,
+      "id": "kakinada_city",
+      "name": "Kakinada City",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 38,
+      "id": "kakinada_rural",
+      "name": "Kakinada Rural",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 154,
+      "id": "kalyandurg",
+      "name": "Kalyandurg",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 130,
+      "id": "kamalapuram",
+      "name": "Kamalapuram",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 109,
+      "id": "kandukur",
+      "name": "Kandukur",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 113,
+      "id": "kanigiri",
+      "name": "Kanigiri",
+      "reservation": "Gen",
+      "loksabha": "Ongole",
+      "district_id": "markapuram",
+      "district_name": "Markapuram"
+    },
+    {
+      "ac_no": 114,
+      "id": "kavali",
+      "name": "Kavali",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 143,
+      "id": "kodumur",
+      "name": "Kodumur",
+      "reservation": "SC",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 127,
+      "id": "kodur",
+      "name": "Kodur",
+      "reservation": "SC",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 110,
+      "id": "kondapi",
+      "name": "Kondapi",
+      "reservation": "SC",
+      "loksabha": "Ongole",
+      "district_id": "prakasam",
+      "district_name": "Prakasam"
+    },
+    {
+      "ac_no": 47,
+      "id": "kothapeta",
+      "name": "Kothapeta",
+      "reservation": "Gen",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 116,
+      "id": "kovuru",
+      "name": "Kovuru",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 54,
+      "id": "kovvur",
+      "name": "Kovvur",
+      "reservation": "SC",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 175,
+      "id": "kuppam",
+      "name": "Kuppam",
+      "reservation": "Gen",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 137,
+      "id": "kurnool",
+      "name": "Kurnool",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 11,
+      "id": "kurupam",
+      "name": "Kurupam",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "parvathipuram_manyam",
+      "district_name": "Parvathipuram Manyam"
+    },
+    {
+      "ac_no": 101,
+      "id": "macherla",
+      "name": "Macherla",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 75,
+      "id": "machilipatnam",
+      "name": "Machilipatnam",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 156,
+      "id": "madakasira",
+      "name": "Madakasira",
+      "reservation": "SC",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 164,
+      "id": "madanapalle",
+      "name": "Madanapalle",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 27,
+      "id": "madugula",
+      "name": "Madugula",
+      "reservation": "Gen",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 48,
+      "id": "mandapeta",
+      "name": "Mandapeta",
+      "reservation": "Gen",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 87,
+      "id": "mangalagiri",
+      "name": "Mangalagiri",
+      "reservation": "Gen",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 145,
+      "id": "mantralayam",
+      "name": "Mantralayam",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 111,
+      "id": "markapuram",
+      "name": "Markapuram",
+      "reservation": "Gen",
+      "loksabha": "Ongole",
+      "district_id": "markapuram",
+      "district_name": "Markapuram"
+    },
+    {
+      "ac_no": 43,
+      "id": "mummidivaram",
+      "name": "Mummidivaram",
+      "reservation": "none",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 133,
+      "id": "mydukur",
+      "name": "Mydukur",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 82,
+      "id": "mylavaram",
+      "name": "Mylavaram",
+      "reservation": "Gen",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 170,
+      "id": "nagari",
+      "name": "Nagari",
+      "reservation": "Gen",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 83,
+      "id": "nandigama",
+      "name": "Nandigama",
+      "reservation": "SC",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 136,
+      "id": "nandikotkur",
+      "name": "Nandikotkur",
+      "reservation": "SC",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 139,
+      "id": "nandyal",
+      "name": "Nandyal",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 8,
+      "id": "narasannapeta",
+      "name": "Narasannapeta",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 58,
+      "id": "narasapuram",
+      "name": "Narasapuram",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 97,
+      "id": "narasaraopet",
+      "name": "Narasaraopet",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 34,
+      "id": "narsipatnam",
+      "name": "Narsipatnam",
+      "reservation": "none",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 17,
+      "id": "nellimarla",
+      "name": "Nellimarla",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 117,
+      "id": "nellore_city",
+      "name": "Nellore City",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 118,
+      "id": "nellore_rural",
+      "name": "Nellore Rural",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 55,
+      "id": "nidadavole",
+      "name": "Nidadavole",
+      "reservation": "Gen",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 70,
+      "id": "nuzvid",
+      "name": "Nuzvid",
+      "reservation": "Gen",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 108,
+      "id": "ongole",
+      "name": "Ongole",
+      "reservation": "Gen",
+      "loksabha": "Ongole",
+      "district_id": "prakasam",
+      "district_name": "Prakasam"
+    },
+    {
+      "ac_no": 29,
+      "id": "paderu",
+      "name": "Paderu",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "alluri_sitharama_raju",
+      "district_name": "Alluri Sitharama Raju"
+    },
+    {
+      "ac_no": 57,
+      "id": "palakollu",
+      "name": "Palakollu",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 10,
+      "id": "palakonda",
+      "name": "Palakonda",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "parvathipuram_manyam",
+      "district_name": "Parvathipuram Manyam"
+    },
+    {
+      "ac_no": 174,
+      "id": "palamaner",
+      "name": "Palamaner",
+      "reservation": "Gen",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 2,
+      "id": "palasa",
+      "name": "Palasa",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 77,
+      "id": "pamarru",
+      "name": "Pamarru",
+      "reservation": "SC",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 138,
+      "id": "panyam",
+      "name": "Panyam",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 104,
+      "id": "parchur",
+      "name": "Parchur",
+      "reservation": "Gen",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 12,
+      "id": "parvathipuram",
+      "name": "Parvathipuram",
+      "reservation": "SC",
+      "loksabha": "Araku",
+      "district_id": "parvathipuram_manyam",
+      "district_name": "Parvathipuram Manyam"
+    },
+    {
+      "ac_no": 4,
+      "id": "pathapatnam",
+      "name": "Pathapatnam",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 142,
+      "id": "pattikonda",
+      "name": "Pattikonda",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 33,
+      "id": "payakaraopet",
+      "name": "Payakaraopet",
+      "reservation": "SC",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 85,
+      "id": "pedakurapadu",
+      "name": "Pedakurapadu",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 74,
+      "id": "pedana",
+      "name": "Pedana",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 39,
+      "id": "peddapuram",
+      "name": "Peddapuram",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 78,
+      "id": "penamaluru",
+      "name": "Penamaluru",
+      "reservation": "Gen",
+      "loksabha": "Machilipatnam",
+      "district_id": "krishna",
+      "district_name": "Krishna"
+    },
+    {
+      "ac_no": 31,
+      "id": "pendurthi",
+      "name": "Pendurthi",
+      "reservation": "Gen",
+      "loksabha": "Anakapalli",
+      "district_id": "anakapalli",
+      "district_name": "Anakapalli"
+    },
+    {
+      "ac_no": 158,
+      "id": "penukonda",
+      "name": "Penukonda",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 163,
+      "id": "pileru",
+      "name": "Pileru",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 37,
+      "id": "pithapuram",
+      "name": "Pithapuram",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 67,
+      "id": "polavaram",
+      "name": "Polavaram",
+      "reservation": "ST",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 88,
+      "id": "ponnuru",
+      "name": "Ponnuru",
+      "reservation": "Gen",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 36,
+      "id": "kakinada_prathipadu",
+      "name": "Prathipadu",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 93,
+      "id": "guntur_prathipadu",
+      "name": "Prathipadu",
+      "reservation": "SC",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 132,
+      "id": "proddatur",
+      "name": "Proddatur",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 129,
+      "id": "pulivendla",
+      "name": "Pulivendla",
+      "reservation": "Gen",
+      "loksabha": "Kadapa",
+      "district_id": "ysr_kadapa",
+      "district_name": "YSR Kadapa"
+    },
+    {
+      "ac_no": 165,
+      "id": "punganur",
+      "name": "Punganur",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 173,
+      "id": "puthalapattu",
+      "name": "Puthalapattu",
+      "reservation": "SC",
+      "loksabha": "Chittoor",
+      "district_id": "chittoor",
+      "district_name": "Chittoor"
+    },
+    {
+      "ac_no": 159,
+      "id": "puttaparthi",
+      "name": "Puttaparthi",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "sri_sathya_sai",
+      "district_name": "Sri Sathya Sai"
+    },
+    {
+      "ac_no": 50,
+      "id": "rajahmundry_city",
+      "name": "Rajahmundry City",
+      "reservation": "Gen",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 51,
+      "id": "rajahmundry_rural",
+      "name": "Rajahmundry Rural",
+      "reservation": "Gen",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 9,
+      "id": "rajam",
+      "name": "Rajam",
+      "reservation": "SC",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 125,
+      "id": "rajampet",
+      "name": "Rajampet",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 49,
+      "id": "rajanagaram",
+      "name": "Rajanagaram",
+      "reservation": "Gen",
+      "loksabha": "Rajahmundry",
+      "district_id": "east_godavari",
+      "district_name": "East Godavari"
+    },
+    {
+      "ac_no": 42,
+      "id": "ramachandrapuram",
+      "name": "Ramachandrapuram",
+      "reservation": "none",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 53,
+      "id": "rampachodavaram",
+      "name": "Rampachodavaram",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "polavaram",
+      "district_name": "Polavaram"
+    },
+    {
+      "ac_no": 155,
+      "id": "raptadu",
+      "name": "Raptadu",
+      "reservation": "Gen",
+      "loksabha": "Hindupur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 128,
+      "id": "rayachoti",
+      "name": "Rayachoti",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 148,
+      "id": "rayadurg",
+      "name": "Rayadurg",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 45,
+      "id": "razole",
+      "name": "Razole",
+      "reservation": "SC",
+      "loksabha": "Amalapuram",
+      "district_id": "dr_b_r_ambedkar_konaseema",
+      "district_name": "Dr. B.R. Ambedkar Konaseema"
+    },
+    {
+      "ac_no": 90,
+      "id": "repalle",
+      "name": "Repalle",
+      "reservation": "Gen",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 13,
+      "id": "salur",
+      "name": "Salur",
+      "reservation": "ST",
+      "loksabha": "Araku",
+      "district_id": "parvathipuram_manyam",
+      "district_name": "Parvathipuram Manyam"
+    },
+    {
+      "ac_no": 107,
+      "id": "santhanuthalapadu",
+      "name": "Santhanuthalapadu",
+      "reservation": "SC",
+      "loksabha": "Bapatla",
+      "district_id": "prakasam",
+      "district_name": "Prakasam"
+    },
+    {
+      "ac_no": 119,
+      "id": "sarvepalli",
+      "name": "Sarvepalli",
+      "reservation": "Gen",
+      "loksabha": "Tirupati",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 169,
+      "id": "sathyavedu",
+      "name": "Sathyavedu",
+      "reservation": "SC",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 98,
+      "id": "sattenapalle",
+      "name": "Sattenapalle",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 152,
+      "id": "singanamala",
+      "name": "Singanamala",
+      "reservation": "SC",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 5,
+      "id": "srikakulam",
+      "name": "Srikakulam",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 168,
+      "id": "srikalahasti",
+      "name": "Srikalahasti",
+      "reservation": "Gen",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 135,
+      "id": "srisailam",
+      "name": "Srisailam",
+      "reservation": "Gen",
+      "loksabha": "Nandyal",
+      "district_id": "nandyal",
+      "district_name": "Nandyal"
+    },
+    {
+      "ac_no": 19,
+      "id": "srungavarapukota",
+      "name": "Srungavarapukota",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 121,
+      "id": "sullurpeta",
+      "name": "Sullurpeta",
+      "reservation": "SC",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 62,
+      "id": "tadepalligudem",
+      "name": "Tadepalligudem",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 86,
+      "id": "tadikonda",
+      "name": "Tadikonda",
+      "reservation": "SC",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 151,
+      "id": "tadipatri",
+      "name": "Tadipatri",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 61,
+      "id": "tanuku",
+      "name": "Tanuku",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 3,
+      "id": "tekkali",
+      "name": "Tekkali",
+      "reservation": "Gen",
+      "loksabha": "Srikakulam",
+      "district_id": "srikakulam",
+      "district_name": "Srikakulam"
+    },
+    {
+      "ac_no": 91,
+      "id": "tenali",
+      "name": "Tenali",
+      "reservation": "Gen",
+      "loksabha": "Guntur",
+      "district_id": "guntur",
+      "district_name": "Guntur"
+    },
+    {
+      "ac_no": 162,
+      "id": "thamballapalle",
+      "name": "Thamballapalle",
+      "reservation": "Gen",
+      "loksabha": "Rajampet",
+      "district_id": "annamayya",
+      "district_name": "Annamayya"
+    },
+    {
+      "ac_no": 167,
+      "id": "tirupati",
+      "name": "Tirupati",
+      "reservation": "Gen",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 69,
+      "id": "tiruvuru",
+      "name": "Tiruvuru",
+      "reservation": "SC",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 35,
+      "id": "tuni",
+      "name": "Tuni",
+      "reservation": "none",
+      "loksabha": "Kakinada",
+      "district_id": "kakinada",
+      "district_name": "Kakinada"
+    },
+    {
+      "ac_no": 123,
+      "id": "udayagiri",
+      "name": "Udayagiri",
+      "reservation": "Gen",
+      "loksabha": "Nellore",
+      "district_id": "sri_potti_sriramulu_nellore",
+      "district_name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+      "ac_no": 60,
+      "id": "undi",
+      "name": "Undi",
+      "reservation": "Gen",
+      "loksabha": "Narasapuram",
+      "district_id": "west_godavari",
+      "district_name": "West Godavari"
+    },
+    {
+      "ac_no": 63,
+      "id": "unguturu",
+      "name": "Unguturu",
+      "reservation": "Gen",
+      "loksabha": "Eluru",
+      "district_id": "eluru",
+      "district_name": "Eluru"
+    },
+    {
+      "ac_no": 149,
+      "id": "uravakonda",
+      "name": "Uravakonda",
+      "reservation": "Gen",
+      "loksabha": "Anantapur",
+      "district_id": "ananthapuramu",
+      "district_name": "Ananthapuramu"
+    },
+    {
+      "ac_no": 89,
+      "id": "vemuru",
+      "name": "Vemuru",
+      "reservation": "SC",
+      "loksabha": "Bapatla",
+      "district_id": "bapatla",
+      "district_name": "Bapatla"
+    },
+    {
+      "ac_no": 122,
+      "id": "venkatagiri",
+      "name": "Venkatagiri",
+      "reservation": "Gen",
+      "loksabha": "Tirupati",
+      "district_id": "tirupati",
+      "district_name": "Tirupati"
+    },
+    {
+      "ac_no": 80,
+      "id": "vijayawada_central",
+      "name": "Vijayawada Central",
+      "reservation": "Gen",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 81,
+      "id": "vijayawada_east",
+      "name": "Vijayawada East",
+      "reservation": "Gen",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 79,
+      "id": "vijayawada_west",
+      "name": "Vijayawada West",
+      "reservation": "Gen",
+      "loksabha": "Vijayawada",
+      "district_id": "ntr",
+      "district_name": "NTR"
+    },
+    {
+      "ac_no": 99,
+      "id": "vinukonda",
+      "name": "Vinukonda",
+      "reservation": "Gen",
+      "loksabha": "Narasaraopet",
+      "district_id": "palnadu",
+      "district_name": "Palnadu"
+    },
+    {
+      "ac_no": 21,
+      "id": "visakhapatnam_east",
+      "name": "Visakhapatnam East",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 23,
+      "id": "visakhapatnam_north",
+      "name": "Visakhapatnam North",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 22,
+      "id": "visakhapatnam_south",
+      "name": "Visakhapatnam South",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 24,
+      "id": "visakhapatnam_west",
+      "name": "Visakhapatnam West",
+      "reservation": "Gen",
+      "loksabha": "Visakhapatnam",
+      "district_id": "visakhapatnam",
+      "district_name": "Visakhapatnam"
+    },
+    {
+      "ac_no": 18,
+      "id": "vizianagaram",
+      "name": "Vizianagaram",
+      "reservation": "Gen",
+      "loksabha": "Vizianagaram",
+      "district_id": "vizianagaram",
+      "district_name": "Vizianagaram"
+    },
+    {
+      "ac_no": 144,
+      "id": "yemmiganur",
+      "name": "Yemmiganur",
+      "reservation": "Gen",
+      "loksabha": "Kurnool",
+      "district_id": "kurnool",
+      "district_name": "Kurnool"
+    },
+    {
+      "ac_no": 102,
+      "id": "yerragondapalem",
+      "name": "Yerragondapalem",
+      "reservation": "SC",
+      "loksabha": "Ongole",
+      "district_id": "markapuram",
+      "district_name": "Markapuram"
+    }
+  ],
+  "mandals": [
+    {
+      "id": "achanta",
+      "name": "Achanta",
+      "code": "4981",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "addanki",
+      "name": "Addanki",
+      "code": "5112",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "addateegala",
+      "name": "Addateegala",
+      "code": "4887",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "adoni",
+      "name": "Adoni",
+      "code": "5271",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "adoni_2",
+      "name": "Adoni-2",
+      "code": "7563",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "agali",
+      "name": "Agali",
+      "code": "5354",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "agiripalli",
+      "name": "Agiripalli",
+      "code": "5005",
+      "district_id": "eluru"
+    },
+    {
+      "id": "ainavilli",
+      "name": "Ainavilli",
+      "code": "4933",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "akividu",
+      "name": "Akividu",
+      "code": "4975",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "alamuru",
+      "name": "Alamuru",
+      "code": "4925",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "allagadda",
+      "name": "Allagadda",
+      "code": "5298",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "allavaram",
+      "name": "Allavaram",
+      "code": "4940",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "allur",
+      "name": "Allur",
+      "code": "5167",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "alur",
+      "name": "Alur",
+      "code": "5274",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "amadagur",
+      "name": "Amadagur",
+      "code": "5361",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "amadalavalasa",
+      "name": "Amadalavalasa",
+      "code": "4798",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "amalapuram",
+      "name": "Amalapuram",
+      "code": "4941",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "amarapuram",
+      "name": "Amarapuram",
+      "code": "5351",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "amaravathi",
+      "name": "Amaravathi",
+      "code": "5052",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "amarthalur",
+      "name": "Amarthalur",
+      "code": "5086",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "ambajipeta",
+      "name": "Ambajipeta",
+      "code": "4935",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "anakapalli",
+      "name": "Anakapalli",
+      "code": "4871",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "anandapuram",
+      "name": "Anandapuram",
+      "code": "4863",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "anantapur_rural",
+      "name": "Anantapur Rural",
+      "code": "5330",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "anantapur_urban",
+      "name": "Anantapur Urban",
+      "code": "7426",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "ananthagiri",
+      "name": "Ananthagiri",
+      "code": "4845",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "ananthasagaram",
+      "name": "Ananthasagaram",
+      "code": "5173",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "anaparthi",
+      "name": "Anaparthi",
+      "code": "4917",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "anumasamudrampeta",
+      "name": "Anumasamudrampeta",
+      "code": "5165",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "araku_valley",
+      "name": "Araku Valley",
+      "code": "4844",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "ardhaveedu",
+      "name": "Ardhaveedu",
+      "code": "5116",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "aspari",
+      "name": "Aspari",
+      "code": "5275",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "atchampet",
+      "name": "Atchampet",
+      "code": "5050",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "atchuthapuram",
+      "name": "Atchuthapuram",
+      "code": "4878",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "atlapragada_konduru",
+      "name": "Atlapragada Konduru",
+      "code": "4998",
+      "district_id": "ntr"
+    },
+    {
+      "id": "atlur",
+      "name": "Atlur",
+      "code": "5227",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "atmakur",
+      "name": "Atmakur",
+      "code": "5164",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "atmakur",
+      "name": "Atmakur",
+      "code": "5265",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "atmakur",
+      "name": "Atmakur",
+      "code": "5322",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "atreyapuram",
+      "name": "Atreyapuram",
+      "code": "4919",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "attili",
+      "name": "Attili",
+      "code": "4973",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "avanigadda",
+      "name": "Avanigadda",
+      "code": "5037",
+      "district_id": "krishna"
+    },
+    {
+      "id": "b_kodur",
+      "name": "B.Kodur",
+      "code": "5209",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "badangi",
+      "name": "Badangi",
+      "code": "4820",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "badvel",
+      "name": "Badvel",
+      "code": "5210",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "baireddipalle",
+      "name": "Baireddipalle",
+      "code": "5423",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "balayapalli",
+      "name": "Balayapalli",
+      "code": "5188",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "balijipeta",
+      "name": "Balijipeta",
+      "code": "4815",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "ballikurava",
+      "name": "Ballikurava",
+      "code": "5105",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "banaganapalli",
+      "name": "Banaganapalli",
+      "code": "5288",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "bandi_atmakur",
+      "name": "Bandi Atmakur",
+      "code": "5283",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "bangarupalem",
+      "name": "Bangarupalem",
+      "code": "5429",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "bantumilli",
+      "name": "Bantumilli",
+      "code": "5019",
+      "district_id": "krishna"
+    },
+    {
+      "id": "bapatla",
+      "name": "Bapatla",
+      "code": "5093",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "bapulapadu",
+      "name": "Bapulapadu",
+      "code": "5004",
+      "district_id": "krishna"
+    },
+    {
+      "id": "bathalapalli",
+      "name": "Bathalapalli",
+      "code": "5337",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "beerongi_kothakota",
+      "name": "Beerongi Kothakota",
+      "code": "5391",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "bellamkonda",
+      "name": "Bellamkonda",
+      "code": "5049",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "beluguppa",
+      "name": "Beluguppa",
+      "code": "5318",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "bestavaripeta",
+      "name": "Bestavaripeta",
+      "code": "5131",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "bethamcherla",
+      "name": "Bethamcherla",
+      "code": "5279",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "bhamini",
+      "name": "Bhamini",
+      "code": "4771",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "bhattiprolu",
+      "name": "Bhattiprolu",
+      "code": "5089",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "bheemadole",
+      "name": "Bheemadole",
+      "code": "4963",
+      "district_id": "eluru"
+    },
+    {
+      "id": "bheemunipatnam",
+      "name": "Bheemunipatnam",
+      "code": "4865",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "bhimavaram",
+      "name": "Bhimavaram",
+      "code": "4984",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "bhogapuram",
+      "name": "Bhogapuram",
+      "code": "4840",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "biccavolu",
+      "name": "Biccavolu",
+      "code": "4916",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "bobbili",
+      "name": "Bobbili",
+      "code": "4816",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "bogole",
+      "name": "Bogole",
+      "code": "5159",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "bollapalli",
+      "name": "Bollapalli",
+      "code": "5061",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "bommanahal",
+      "name": "Bommanahal",
+      "code": "5307",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "bondapalli",
+      "name": "Bondapalli",
+      "code": "4829",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "brahmamgarimattam",
+      "name": "Brahmamgarimattam",
+      "code": "5205",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "brahmasamudram",
+      "name": "Brahmasamudram",
+      "code": "5320",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "buchinaidu_kandriga",
+      "name": "Buchinaidu Kandriga",
+      "code": "5380",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "buchireddipalem",
+      "name": "Buchireddipalem",
+      "code": "5170",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "bukkapatnam",
+      "name": "Bukkapatnam",
+      "code": "5345",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "bukkaraya_samudram",
+      "name": "Bukkaraya Samudram",
+      "code": "5329",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "burja",
+      "name": "Burja",
+      "code": "4794",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "butchayyapeta",
+      "name": "Butchayyapeta",
+      "code": "4873",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "buttayagudem",
+      "name": "Buttayagudem",
+      "code": "4948",
+      "district_id": "eluru"
+    },
+    {
+      "id": "c_belagal",
+      "name": "C.Belagal",
+      "code": "5256",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "chagalamarri",
+      "name": "Chagalamarri",
+      "code": "5303",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "chagallu",
+      "name": "Chagallu",
+      "code": "4959",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "chakrayapet",
+      "name": "Chakrayapet",
+      "code": "5234",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "challapalli",
+      "name": "Challapalli",
+      "code": "5035",
+      "district_id": "krishna"
+    },
+    {
+      "id": "chandarlapadu",
+      "name": "Chandarlapadu",
+      "code": "5008",
+      "district_id": "ntr"
+    },
+    {
+      "id": "chandra_sekhara_puram",
+      "name": "Chandra Sekhara Puram",
+      "code": "5145",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "chandragiri",
+      "name": "Chandragiri",
+      "code": "5384",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "chapad",
+      "name": "Chapad",
+      "code": "5213",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "chatrai",
+      "name": "Chatrai",
+      "code": "5001",
+      "district_id": "eluru"
+    },
+    {
+      "id": "chebrolu",
+      "name": "Chebrolu",
+      "code": "5079",
+      "district_id": "guntur"
+    },
+    {
+      "id": "cheedikada",
+      "name": "Cheedikada",
+      "code": "4858",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "cheepurupalli",
+      "name": "Cheepurupalli",
+      "code": "4827",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "chejerla",
+      "name": "Chejerla",
+      "code": "5172",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "chennekothapalli",
+      "name": "Chennekothapalli",
+      "code": "5347",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "chennur",
+      "name": "Chennur",
+      "code": "5226",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "cherukupalli",
+      "name": "Cherukupalli",
+      "code": "5090",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "chilakaluripet_h_o_purushotha_patnam",
+      "name": "Chilakaluripet H/O.Purushotha Patnam",
+      "code": "5070",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "chilamathur",
+      "name": "Chilamathur",
+      "code": "5366",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "chillakur",
+      "name": "Chillakur",
+      "code": "5190",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "chimakurthy",
+      "name": "Chimakurthy",
+      "code": "5128",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "chinaganjam",
+      "name": "Chinaganjam",
+      "code": "5125",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "chinnagottigallu",
+      "name": "Chinnagottigallu",
+      "code": "5385",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "chinnamandem",
+      "name": "Chinnamandem",
+      "code": "5236",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "chintalapudi",
+      "name": "Chintalapudi",
+      "code": "4944",
+      "district_id": "eluru"
+    },
+    {
+      "id": "chinthakommadinne",
+      "name": "Chinthakommadinne",
+      "code": "5231",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "chinthapalli",
+      "name": "Chinthapalli",
+      "code": "4849",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "chinturu",
+      "name": "Chinturu",
+      "code": "4732",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "chippagiri",
+      "name": "Chippagiri",
+      "code": "5291",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "chirala",
+      "name": "Chirala",
+      "code": "5123",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "chittamur",
+      "name": "Chittamur",
+      "code": "5193",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "chittoor_rural",
+      "name": "Chittoor Rural",
+      "code": "5421",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "chittoor_urban",
+      "name": "Chittoor Urban",
+      "code": "7427",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "chitvel",
+      "name": "Chitvel",
+      "code": "5245",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "chodavaram",
+      "name": "Chodavaram",
+      "code": "4872",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "chowdepalle",
+      "name": "Chowdepalle",
+      "code": "5413",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "cumbum",
+      "name": "Cumbum",
+      "code": "5117",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "d_hirehal",
+      "name": "D.Hirehal",
+      "code": "5304",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "dachepalli",
+      "name": "Dachepalli",
+      "code": "5045",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "dagadarthi",
+      "name": "Dagadarthi",
+      "code": "5166",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "dakkili",
+      "name": "Dakkili",
+      "code": "5186",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "darsi",
+      "name": "Darsi",
+      "code": "5114",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "dattirajeru",
+      "name": "Dattirajeru",
+      "code": "4823",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "denduluru",
+      "name": "Denduluru",
+      "code": "4967",
+      "district_id": "eluru"
+    },
+    {
+      "id": "denkada",
+      "name": "Denkada",
+      "code": "4839",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "devanakonda",
+      "name": "Devanakonda",
+      "code": "5276",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "devarapalle",
+      "name": "Devarapalle",
+      "code": "4957",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "devarapalli",
+      "name": "Devarapalli",
+      "code": "4859",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "devipatnam",
+      "name": "Devipatnam",
+      "code": "4885",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "dharmavaram",
+      "name": "Dharmavaram",
+      "code": "5336",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "dhone",
+      "name": "Dhone",
+      "code": "5289",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "donakonda",
+      "name": "Donakonda",
+      "code": "5102",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "doravarisatram",
+      "name": "Doravarisatram",
+      "code": "5196",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "dornala",
+      "name": "Dornala",
+      "code": "5100",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "dornipadu",
+      "name": "Dornipadu",
+      "code": "5299",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "duggirala",
+      "name": "Duggirala",
+      "code": "5076",
+      "district_id": "guntur"
+    },
+    {
+      "id": "dumbriguda",
+      "name": "Dumbriguda",
+      "code": "4843",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "durgi",
+      "name": "Durgi",
+      "code": "5042",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "duttalur",
+      "name": "Duttalur",
+      "code": "5162",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "duvvur",
+      "name": "Duvvur",
+      "code": "5203",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "dwarakatirumala",
+      "name": "Dwarakatirumala",
+      "code": "4955",
+      "district_id": "eluru"
+    },
+    {
+      "id": "edlapadu",
+      "name": "Edlapadu",
+      "code": "5071",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "eluru_rural",
+      "name": "Eluru Rural",
+      "code": "4966",
+      "district_id": "eluru"
+    },
+    {
+      "id": "eluru_urban",
+      "name": "Eluru Urban",
+      "code": "7428",
+      "district_id": "eluru"
+    },
+    {
+      "id": "etcherla",
+      "name": "Etcherla",
+      "code": "4806",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "g_madugula",
+      "name": "G.Madugula",
+      "code": "4848",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "gaddamanugu_konduru",
+      "name": "Gaddamanugu Konduru",
+      "code": "5006",
+      "district_id": "ntr"
+    },
+    {
+      "id": "gadivemula",
+      "name": "Gadivemula",
+      "code": "5281",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "gajapathinagaram",
+      "name": "Gajapathinagaram",
+      "code": "4825",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "gajuwaka",
+      "name": "Gajuwaka",
+      "code": "4869",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "galiveedu",
+      "name": "Galiveedu",
+      "code": "5235",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "gampalagudem",
+      "name": "Gampalagudem",
+      "code": "4996",
+      "district_id": "ntr"
+    },
+    {
+      "id": "ganapavaram",
+      "name": "Ganapavaram",
+      "code": "4974",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "gandepalli",
+      "name": "Gandepalli",
+      "code": "4904",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "gandlapenta",
+      "name": "Gandlapenta",
+      "code": "5342",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "gangadhara_nellore",
+      "name": "Gangadhara Nellore",
+      "code": "5420",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "gangavaram",
+      "name": "Gangavaram",
+      "code": "4894",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "gangavaram",
+      "name": "Gangavaram",
+      "code": "5417",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "ganguvarisigadam",
+      "name": "Ganguvarisigadam",
+      "code": "4797",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "gannavaram",
+      "name": "Gannavaram",
+      "code": "5012",
+      "district_id": "krishna"
+    },
+    {
+      "id": "gantyada",
+      "name": "Gantyada",
+      "code": "4830",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "gara",
+      "name": "Gara",
+      "code": "4801",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "garividi",
+      "name": "Garividi",
+      "code": "4826",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "garladinne",
+      "name": "Garladinne",
+      "code": "5324",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "garugubilli",
+      "name": "Garugubilli",
+      "code": "4811",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "ghantasala",
+      "name": "Ghantasala",
+      "code": "5033",
+      "district_id": "krishna"
+    },
+    {
+      "id": "giddalur",
+      "name": "Giddalur",
+      "code": "5133",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "gokavaram",
+      "name": "Gokavaram",
+      "code": "4897",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "gollaprolu",
+      "name": "Gollaprolu",
+      "code": "4902",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "golugonda",
+      "name": "Golugonda",
+      "code": "4853",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "gonegandla",
+      "name": "Gonegandla",
+      "code": "5270",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "gooty",
+      "name": "Gooty",
+      "code": "5310",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "gopalapatnam",
+      "name": "Gopalapatnam",
+      "code": "6838",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "gopalapuram",
+      "name": "Gopalapuram",
+      "code": "4951",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "gopavaram",
+      "name": "Gopavaram",
+      "code": "5211",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "gorantla",
+      "name": "Gorantla",
+      "code": "5362",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "gospadu",
+      "name": "Gospadu",
+      "code": "5287",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "gudem_kotha_veedhi",
+      "name": "Gudem Kotha Veedhi",
+      "code": "4850",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "gudibanda",
+      "name": "Gudibanda",
+      "code": "5352",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "gudipala",
+      "name": "Gudipala",
+      "code": "5431",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "gudivada",
+      "name": "Gudivada",
+      "code": "5021",
+      "district_id": "krishna"
+    },
+    {
+      "id": "gudlavalleru",
+      "name": "Gudlavalleru",
+      "code": "5029",
+      "district_id": "krishna"
+    },
+    {
+      "id": "gudluru",
+      "name": "Gudluru",
+      "code": "5151",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "gudupalle",
+      "name": "Gudupalle",
+      "code": "5426",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "gudur",
+      "name": "Gudur",
+      "code": "5184",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "gudur",
+      "name": "Gudur",
+      "code": "5257",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "guduru",
+      "name": "Guduru",
+      "code": "5031",
+      "district_id": "krishna"
+    },
+    {
+      "id": "gummagatta",
+      "name": "Gummagatta",
+      "code": "5319",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "gummalakshmipuram",
+      "name": "Gummalakshmipuram",
+      "code": "4808",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "guntakal",
+      "name": "Guntakal",
+      "code": "5309",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "guntur_east",
+      "name": "Guntur East",
+      "code": "6833",
+      "district_id": "guntur"
+    },
+    {
+      "id": "guntur_west",
+      "name": "Guntur West",
+      "code": "5074",
+      "district_id": "guntur"
+    },
+    {
+      "id": "gurajala",
+      "name": "Gurajala",
+      "code": "5044",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "gurla",
+      "name": "Gurla",
+      "code": "4828",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "gurramkonda",
+      "name": "Gurramkonda",
+      "code": "5370",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "gurthedu",
+      "name": "Gurthedu",
+      "code": "7562",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "halaharvi",
+      "name": "Halaharvi",
+      "code": "5273",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "hanumanthuni_padu",
+      "name": "Hanumanthuni Padu",
+      "code": "5130",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "hindupur",
+      "name": "Hindupur",
+      "code": "5364",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "hiramandalam",
+      "name": "Hiramandalam",
+      "code": "4783",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "holagunda",
+      "name": "Holagunda",
+      "code": "5272",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "hukumpeta",
+      "name": "Hukumpeta",
+      "code": "4846",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "i_polavaram",
+      "name": "I. Polavaram",
+      "code": "4931",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "ibrahimpatnam",
+      "name": "Ibrahimpatnam",
+      "code": "5009",
+      "district_id": "ntr"
+    },
+    {
+      "id": "ichchapuram",
+      "name": "Ichchapuram",
+      "code": "4778",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "indukurpet",
+      "name": "Indukurpet",
+      "code": "5179",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "inkollu",
+      "name": "Inkollu",
+      "code": "5110",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "ipuru",
+      "name": "Ipuru",
+      "code": "5065",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "iragavaram",
+      "name": "Iragavaram",
+      "code": "4979",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "irala",
+      "name": "Irala",
+      "code": "5411",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "j_pangulur",
+      "name": "J.Pangulur",
+      "code": "5111",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "jaggaiahpeta",
+      "name": "Jaggaiahpeta",
+      "code": "4991",
+      "district_id": "ntr"
+    },
+    {
+      "id": "jaggampeta",
+      "name": "Jaggampeta",
+      "code": "4898",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "jaladanki",
+      "name": "Jaladanki",
+      "code": "5157",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "jalumuru",
+      "name": "Jalumuru",
+      "code": "4792",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "jami",
+      "name": "Jami",
+      "code": "4835",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "jammalamadugu",
+      "name": "Jammalamadugu",
+      "code": "5215",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "jangareddigudem",
+      "name": "Jangareddigudem",
+      "code": "4953",
+      "district_id": "eluru"
+    },
+    {
+      "id": "jeelugu_milli",
+      "name": "Jeelugu Milli",
+      "code": "4947",
+      "district_id": "eluru"
+    },
+    {
+      "id": "jiyyammavalasa",
+      "name": "Jiyyammavalasa",
+      "code": "4810",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "jupadu_bunglow",
+      "name": "Jupadu Bunglow",
+      "code": "5262",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "k_gangavaram",
+      "name": "K Gangavaram",
+      "code": "4929",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "k_kotapadu",
+      "name": "K.Kotapadu",
+      "code": "4860",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "kadapa",
+      "name": "Kadapa",
+      "code": "5230",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "kadiam",
+      "name": "Kadiam",
+      "code": "4918",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "kadiri",
+      "name": "Kadiri",
+      "code": "5343",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "kaikaluru",
+      "name": "Kaikaluru",
+      "code": "5016",
+      "district_id": "eluru"
+    },
+    {
+      "id": "kajuluru",
+      "name": "Kajuluru",
+      "code": "4923",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "kakinada_rural",
+      "name": "Kakinada (Rural)",
+      "code": "4913",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "kakinada_urban",
+      "name": "Kakinada (Urban)",
+      "code": "4914",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "kakumanu",
+      "name": "Kakumanu",
+      "code": "5083",
+      "district_id": "guntur"
+    },
+    {
+      "id": "kalakada",
+      "name": "Kalakada",
+      "code": "5371",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "kalasapadu",
+      "name": "Kalasapadu",
+      "code": "5207",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "kalidindi",
+      "name": "Kalidindi",
+      "code": "5017",
+      "district_id": "eluru"
+    },
+    {
+      "id": "kaligiri",
+      "name": "Kaligiri",
+      "code": "5160",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kalikiri",
+      "name": "Kalikiri",
+      "code": "5387",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "kalla",
+      "name": "Kalla",
+      "code": "4985",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "kallur",
+      "name": "Kallur",
+      "code": "5258",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "kaluvoya",
+      "name": "Kaluvoya",
+      "code": "5174",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kalyanadurg",
+      "name": "Kalyanadurg",
+      "code": "5321",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "kamalapuram",
+      "name": "Kamalapuram",
+      "code": "5224",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "kamavarapukota",
+      "name": "Kamavarapukota",
+      "code": "4954",
+      "district_id": "eluru"
+    },
+    {
+      "id": "kambadur",
+      "name": "Kambadur",
+      "code": "5334",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "kambhamvaripalle",
+      "name": "Kambhamvaripalle",
+      "code": "5372",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "kanaganipalli",
+      "name": "Kanaganipalli",
+      "code": "5335",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "kanchikacherla",
+      "name": "Kanchikacherla",
+      "code": "5007",
+      "district_id": "ntr"
+    },
+    {
+      "id": "kanchili",
+      "name": "Kanchili",
+      "code": "4777",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "kandukuru",
+      "name": "Kandukuru",
+      "code": "5148",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "kanekal",
+      "name": "Kanekal",
+      "code": "5306",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "kanigiri",
+      "name": "Kanigiri",
+      "code": "5136",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "kankipadu",
+      "name": "Kankipadu",
+      "code": "5023",
+      "district_id": "krishna"
+    },
+    {
+      "id": "kapileswarapuram",
+      "name": "Kapileswarapuram",
+      "code": "4928",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "karamchedu",
+      "name": "Karamchedu",
+      "code": "5109",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "karapa",
+      "name": "Karapa",
+      "code": "4922",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "karempudi",
+      "name": "Karempudi",
+      "code": "5046",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "karlapalem",
+      "name": "Karlapalem",
+      "code": "5092",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "karvetinagar",
+      "name": "Karvetinagar",
+      "code": "5408",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "kasimkota",
+      "name": "Kasimkota",
+      "code": "4876",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "katrenikona",
+      "name": "Katrenikona",
+      "code": "4943",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "kavali",
+      "name": "Kavali",
+      "code": "5158",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kaviti",
+      "name": "Kaviti",
+      "code": "4779",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "khajipeta",
+      "name": "Khajipeta",
+      "code": "5212",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "kirlampudi",
+      "name": "Kirlampudi",
+      "code": "4899",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "kodavalur",
+      "name": "Kodavalur",
+      "code": "5169",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kodumur",
+      "name": "Kodumur",
+      "code": "5269",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "kodur",
+      "name": "Kodur",
+      "code": "5249",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "koduru",
+      "name": "Koduru",
+      "code": "5039",
+      "district_id": "krishna"
+    },
+    {
+      "id": "koilakuntla",
+      "name": "Koilakuntla",
+      "code": "5296",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "kolimigundla",
+      "name": "Kolimigundla",
+      "code": "5301",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "kollipara",
+      "name": "Kollipara",
+      "code": "5077",
+      "district_id": "guntur"
+    },
+    {
+      "id": "kolluru",
+      "name": "Kolluru",
+      "code": "5088",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "komarada",
+      "name": "Komarada",
+      "code": "4807",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "komarolu",
+      "name": "Komarolu",
+      "code": "5134",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "konakanamitla",
+      "name": "Konakanamitla",
+      "code": "5119",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "kondapi",
+      "name": "Kondapi",
+      "code": "5137",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "kondapuram",
+      "name": "Kondapuram",
+      "code": "5199",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "kondapuram",
+      "name": "Kondapuram",
+      "code": "5156",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "korisapadu",
+      "name": "Korisapadu",
+      "code": "5122",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "korukonda",
+      "name": "Korukonda",
+      "code": "4905",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "kosigi",
+      "name": "Kosigi",
+      "code": "5251",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "kota",
+      "name": "Kota",
+      "code": "5191",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kotabommali",
+      "name": "Kotabommali",
+      "code": "4791",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "kotananduru",
+      "name": "Kotananduru",
+      "code": "4889",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "kotauratla",
+      "name": "Kotauratla",
+      "code": "4874",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "kotha_patnam",
+      "name": "Kotha Patnam",
+      "code": "5140",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "kothacheruvu",
+      "name": "Kothacheruvu",
+      "code": "5346",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "kothapalle",
+      "name": "Kothapalle",
+      "code": "5263",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "kothapeta",
+      "name": "Kothapeta",
+      "code": "4927",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "kothavalasa",
+      "name": "Kothavalasa",
+      "code": "4834",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "kothuru",
+      "name": "Kothuru",
+      "code": "4772",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "kovur",
+      "name": "Kovur",
+      "code": "5178",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "kovvur",
+      "name": "Kovvur",
+      "code": "4958",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "kowthalam",
+      "name": "Kowthalam",
+      "code": "5252",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "koyyalagudem",
+      "name": "Koyyalagudem",
+      "code": "4952",
+      "district_id": "eluru"
+    },
+    {
+      "id": "koyyuru",
+      "name": "Koyyuru",
+      "code": "4851",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "krishnagiri",
+      "name": "Krishnagiri",
+      "code": "5277",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "krosuru",
+      "name": "Krosuru",
+      "code": "5051",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "kruthivennu",
+      "name": "Kruthivennu",
+      "code": "5018",
+      "district_id": "krishna"
+    },
+    {
+      "id": "kudair",
+      "name": "Kudair",
+      "code": "5323",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "kukunoor",
+      "name": "Kukunoor",
+      "code": "4735",
+      "district_id": "eluru"
+    },
+    {
+      "id": "kumara_venkata_bhupala_puram",
+      "name": "Kumara Venkata Bhupala Puram",
+      "code": "5382",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "kunavaram",
+      "name": "Kunavaram",
+      "code": "4731",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "kundurpi",
+      "name": "Kundurpi",
+      "code": "5333",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "kuppam",
+      "name": "Kuppam",
+      "code": "5427",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "kurabalakota",
+      "name": "Kurabalakota",
+      "code": "5389",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "kurichedu",
+      "name": "Kurichedu",
+      "code": "5103",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "kurnool_rural",
+      "name": "Kurnool Rural",
+      "code": "5259",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "kurnool_urban",
+      "name": "Kurnool Urban",
+      "code": "7183",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "kurupam",
+      "name": "Kurupam",
+      "code": "4809",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "lakkavarapukota",
+      "name": "Lakkavarapukota",
+      "code": "4833",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "lakkireddipalli",
+      "name": "Lakkireddipalli",
+      "code": "5240",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "laveru",
+      "name": "Laveru",
+      "code": "4804",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "laxminarasupeta",
+      "name": "Laxminarasupeta",
+      "code": "4787",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "lepakshi",
+      "name": "Lepakshi",
+      "code": "5365",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "lingala",
+      "name": "Lingala",
+      "code": "5218",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "lingapalem",
+      "name": "Lingapalem",
+      "code": "4945",
+      "district_id": "eluru"
+    },
+    {
+      "id": "lingasamudram",
+      "name": "Lingasamudram",
+      "code": "5150",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "machavaram",
+      "name": "Machavaram",
+      "code": "5048",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "macherla",
+      "name": "Macherla",
+      "code": "5040",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "machilipatnam_north",
+      "name": "Machilipatnam North",
+      "code": "7429",
+      "district_id": "krishna"
+    },
+    {
+      "id": "machilipatnam_south",
+      "name": "Machilipatnam South",
+      "code": "5034",
+      "district_id": "krishna"
+    },
+    {
+      "id": "madakasira",
+      "name": "Madakasira",
+      "code": "5350",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "madanapalle",
+      "name": "Madanapalle",
+      "code": "5392",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "maddikera_east",
+      "name": "Maddikera (East)",
+      "code": "5292",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "maddipadu",
+      "name": "Maddipadu",
+      "code": "5127",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "madugula",
+      "name": "Madugula",
+      "code": "4857",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "mahanandi",
+      "name": "Mahanandi",
+      "code": "5285",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "maharanipeta",
+      "name": "Maharanipeta",
+      "code": "6837",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "makavarapalem",
+      "name": "Makavarapalem",
+      "code": "4875",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "makkuva",
+      "name": "Makkuva",
+      "code": "4813",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "malikipuram",
+      "name": "Malikipuram",
+      "code": "4938",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "mamidikuduru",
+      "name": "Mamidikuduru",
+      "code": "4936",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "mandapeta",
+      "name": "Mandapeta",
+      "code": "4920",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "mandasa",
+      "name": "Mandasa",
+      "code": "4776",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "mandavalli",
+      "name": "Mandavalli",
+      "code": "5015",
+      "district_id": "eluru"
+    },
+    {
+      "id": "mangalagiri",
+      "name": "Mangalagiri",
+      "code": "5055",
+      "district_id": "guntur"
+    },
+    {
+      "id": "mantralayam",
+      "name": "Mantralayam",
+      "code": "5250",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "manubolu",
+      "name": "Manubolu",
+      "code": "5183",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "maredumilli",
+      "name": "Maredumilli",
+      "code": "4884",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "markapuram",
+      "name": "Markapuram",
+      "code": "5115",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "marripadu",
+      "name": "Marripadu",
+      "code": "5163",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "marripudi",
+      "name": "Marripudi",
+      "code": "5129",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "martur",
+      "name": "Martur",
+      "code": "5106",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "medikonduru",
+      "name": "Medikonduru",
+      "code": "5073",
+      "district_id": "guntur"
+    },
+    {
+      "id": "meliaputti",
+      "name": "Meliaputti",
+      "code": "4774",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "mentada",
+      "name": "Mentada",
+      "code": "4824",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "merakamudidam",
+      "name": "Merakamudidam",
+      "code": "4822",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "midthur",
+      "name": "Midthur",
+      "code": "5267",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "mogalthur",
+      "name": "Mogalthur",
+      "code": "4986",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "mopidevi",
+      "name": "Mopidevi",
+      "code": "5036",
+      "district_id": "krishna"
+    },
+    {
+      "id": "movva",
+      "name": "Movva",
+      "code": "5032",
+      "district_id": "krishna"
+    },
+    {
+      "id": "muddanur",
+      "name": "Muddanur",
+      "code": "5216",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "mudigubba",
+      "name": "Mudigubba",
+      "code": "5339",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "mudinepalle",
+      "name": "Mudinepalle",
+      "code": "5020",
+      "district_id": "eluru"
+    },
+    {
+      "id": "mulagada",
+      "name": "Mulagada",
+      "code": "6839",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "mulakalacheruvu",
+      "name": "Mulakalacheruvu",
+      "code": "5367",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "mummidivaram",
+      "name": "Mummidivaram",
+      "code": "4932",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "munagapaka",
+      "name": "Munagapaka",
+      "code": "4877",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "munchingi_puttu",
+      "name": "Munchingi Puttu",
+      "code": "4841",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "mundlamuru",
+      "name": "Mundlamuru",
+      "code": "5113",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "muppalla",
+      "name": "Muppalla",
+      "code": "5068",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "musunuru",
+      "name": "Musunuru",
+      "code": "5002",
+      "district_id": "eluru"
+    },
+    {
+      "id": "muthukur",
+      "name": "Muthukur",
+      "code": "5181",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "mylavaram",
+      "name": "Mylavaram",
+      "code": "5200",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "mylavaram",
+      "name": "Mylavaram",
+      "code": "4995",
+      "district_id": "ntr"
+    },
+    {
+      "id": "nadendla",
+      "name": "Nadendla",
+      "code": "5069",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "nagalapuram",
+      "name": "Nagalapuram",
+      "code": "5403",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "nagaram",
+      "name": "Nagaram",
+      "code": "5095",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "nagari",
+      "name": "Nagari",
+      "code": "5406",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "nagayalanka",
+      "name": "Nagayalanka",
+      "code": "5038",
+      "district_id": "krishna"
+    },
+    {
+      "id": "naguluppala_padu",
+      "name": "Naguluppala Padu",
+      "code": "5126",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "naidupet",
+      "name": "Naidupet",
+      "code": "5194",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "nakkapalli",
+      "name": "Nakkapalli",
+      "code": "4880",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "nallachervu",
+      "name": "Nallachervu",
+      "code": "5359",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "nallajerla",
+      "name": "Nallajerla",
+      "code": "4956",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "nallamada",
+      "name": "Nallamada",
+      "code": "5344",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "nambulapulakunta",
+      "name": "Nambulapulakunta",
+      "code": "5341",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "nandalur",
+      "name": "Nandalur",
+      "code": "5243",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "nandavaram",
+      "name": "Nandavaram",
+      "code": "5255",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "nandigam",
+      "name": "Nandigam",
+      "code": "4782",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "nandigama",
+      "name": "Nandigama",
+      "code": "4993",
+      "district_id": "ntr"
+    },
+    {
+      "id": "nandikotkur",
+      "name": "Nandikotkur",
+      "code": "5260",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "nandivada",
+      "name": "Nandivada",
+      "code": "5014",
+      "district_id": "krishna"
+    },
+    {
+      "id": "nandyal_rural",
+      "name": "Nandyal Rural",
+      "code": "5284",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "nandyal_urban",
+      "name": "Nandyal Urban",
+      "code": "7425",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "narasannapeta",
+      "name": "Narasannapeta",
+      "code": "4799",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "narasapuram",
+      "name": "Narasapuram",
+      "code": "4987",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "narasaraopet",
+      "name": "Narasaraopet",
+      "code": "5067",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "narayanavanam",
+      "name": "Narayanavanam",
+      "code": "5400",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "narpala",
+      "name": "Narpala",
+      "code": "5328",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "narsipatnam",
+      "name": "Narsipatnam",
+      "code": "4854",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "nathavaram",
+      "name": "Nathavaram",
+      "code": "4852",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "nekarikallu",
+      "name": "Nekarikallu",
+      "code": "5060",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "nellimarla",
+      "name": "Nellimarla",
+      "code": "4837",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "nellore_rural",
+      "name": "Nellore Rural",
+      "code": "5177",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "nellore_urban",
+      "name": "Nellore Urban",
+      "code": "7182",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "nidadavole",
+      "name": "Nidadavole",
+      "code": "4960",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "nidamarru",
+      "name": "Nidamarru",
+      "code": "4968",
+      "district_id": "eluru"
+    },
+    {
+      "id": "nimmanapalle",
+      "name": "Nimmanapalle",
+      "code": "5393",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "nindra",
+      "name": "Nindra",
+      "code": "5404",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "nizampatnam",
+      "name": "Nizampatnam",
+      "code": "5094",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "nuzendla",
+      "name": "Nuzendla",
+      "code": "5063",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "nuzividu",
+      "name": "Nuzividu",
+      "code": "5003",
+      "district_id": "eluru"
+    },
+    {
+      "id": "obuladevaracheruvu",
+      "name": "Obuladevaracheruvu",
+      "code": "5358",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "obulavaripalle",
+      "name": "Obulavaripalle",
+      "code": "5248",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "ongole_rural",
+      "name": "Ongole Rural",
+      "code": "5139",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "ongole_urban",
+      "name": "Ongole Urban",
+      "code": "7430",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "orvakal",
+      "name": "Orvakal",
+      "code": "5268",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "owk",
+      "name": "Owk",
+      "code": "5295",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "ozili",
+      "name": "Ozili",
+      "code": "5189",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "p_gannavaram",
+      "name": "P.Gannavaram",
+      "code": "4934",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "pachipenta",
+      "name": "Pachipenta",
+      "code": "4818",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "paderu",
+      "name": "Paderu",
+      "code": "4847",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "padmanabham",
+      "name": "Padmanabham",
+      "code": "4864",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "pagidyala",
+      "name": "Pagidyala",
+      "code": "5261",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "pakala",
+      "name": "Pakala",
+      "code": "5396",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "palacoderu",
+      "name": "Palacoderu",
+      "code": "4977",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "palacole",
+      "name": "Palacole",
+      "code": "4988",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "palakonda",
+      "name": "Palakonda",
+      "code": "4784",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "palamaner",
+      "name": "Palamaner",
+      "code": "5422",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "palasa",
+      "name": "Palasa",
+      "code": "4775",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "palasamudram",
+      "name": "Palasamudram",
+      "code": "5432",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "pamarru",
+      "name": "Pamarru",
+      "code": "5028",
+      "district_id": "krishna"
+    },
+    {
+      "id": "pamidi",
+      "name": "Pamidi",
+      "code": "5315",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "pamidimukkala",
+      "name": "Pamidimukkala",
+      "code": "5026",
+      "district_id": "krishna"
+    },
+    {
+      "id": "pamulapadu",
+      "name": "Pamulapadu",
+      "code": "5266",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "pamur",
+      "name": "Pamur",
+      "code": "5146",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "panyam",
+      "name": "Panyam",
+      "code": "5280",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "paravada",
+      "name": "Paravada",
+      "code": "4870",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "parchur",
+      "name": "Parchur",
+      "code": "5108",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "parigi",
+      "name": "Parigi",
+      "code": "5355",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "parvathipuram",
+      "name": "Parvathipuram",
+      "code": "4812",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "pathapatnam",
+      "name": "Pathapatnam",
+      "code": "4773",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "pattikonda",
+      "name": "Pattikonda",
+      "code": "5290",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "payakaraopeta",
+      "name": "Payakaraopeta",
+      "code": "4881",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "peapully",
+      "name": "Peapully",
+      "code": "5294",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "peda_bayalu",
+      "name": "Peda Bayalu",
+      "code": "4842",
+      "district_id": "alluri_sitharama_raju"
+    },
+    {
+      "id": "pedacherlo_palle",
+      "name": "Pedacherlo Palle",
+      "code": "5144",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "pedagantyada",
+      "name": "Pedagantyada",
+      "code": "4868",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "pedakakani",
+      "name": "Pedakakani",
+      "code": "5075",
+      "district_id": "guntur"
+    },
+    {
+      "id": "pedakurapadu",
+      "name": "Pedakurapadu",
+      "code": "5057",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "pedana",
+      "name": "Pedana",
+      "code": "5030",
+      "district_id": "krishna"
+    },
+    {
+      "id": "pedanandipadu",
+      "name": "Pedanandipadu",
+      "code": "5082",
+      "district_id": "guntur"
+    },
+    {
+      "id": "pedapadu",
+      "name": "Pedapadu",
+      "code": "4965",
+      "district_id": "eluru"
+    },
+    {
+      "id": "pedaparupudi",
+      "name": "Pedaparupudi",
+      "code": "5022",
+      "district_id": "krishna"
+    },
+    {
+      "id": "pedapudi",
+      "name": "Pedapudi",
+      "code": "4915",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "pedavegi",
+      "name": "Pedavegi",
+      "code": "4964",
+      "district_id": "eluru"
+    },
+    {
+      "id": "pedda_kadubur",
+      "name": "Pedda Kadubur",
+      "code": "5253",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "pedda_thippasamudram",
+      "name": "Pedda Thippasamudram",
+      "code": "5390",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "peddaaraveedu",
+      "name": "Peddaaraveedu",
+      "code": "5101",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "peddamandyam",
+      "name": "Peddamandyam",
+      "code": "5369",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "peddamudiam",
+      "name": "Peddamudiam",
+      "code": "5201",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "peddapanjani",
+      "name": "Peddapanjani",
+      "code": "5416",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "peddapappur",
+      "name": "Peddapappur",
+      "code": "5314",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "peddapuram",
+      "name": "Peddapuram",
+      "code": "4903",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "peddavaduguru",
+      "name": "Peddavaduguru",
+      "code": "5311",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "pellakur",
+      "name": "Pellakur",
+      "code": "5195",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "penagalur",
+      "name": "Penagalur",
+      "code": "5244",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "penamaluru",
+      "name": "Penamaluru",
+      "code": "5024",
+      "district_id": "krishna"
+    },
+    {
+      "id": "pendlimarry",
+      "name": "Pendlimarry",
+      "code": "5232",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "pendurthi",
+      "name": "Pendurthi",
+      "code": "4862",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "pentapadu",
+      "name": "Pentapadu",
+      "code": "4969",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "penuganchiprolu",
+      "name": "Penuganchiprolu",
+      "code": "4992",
+      "district_id": "ntr"
+    },
+    {
+      "id": "penugonda",
+      "name": "Penugonda",
+      "code": "4980",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "penukonda",
+      "name": "Penukonda",
+      "code": "5356",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "penumantra",
+      "name": "Penumantra",
+      "code": "4978",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "penumur",
+      "name": "Penumur",
+      "code": "5409",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "peravali",
+      "name": "Peravali",
+      "code": "4971",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "phirangipuram",
+      "name": "Phirangipuram",
+      "code": "5072",
+      "district_id": "guntur"
+    },
+    {
+      "id": "pichatur",
+      "name": "Pichatur",
+      "code": "5401",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "piduguralla",
+      "name": "Piduguralla",
+      "code": "5047",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "pileru",
+      "name": "Pileru",
+      "code": "5386",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "pithapuram",
+      "name": "Pithapuram",
+      "code": "4911",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "pittalavanipalem",
+      "name": "Pittalavanipalem",
+      "code": "5091",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "podalakur",
+      "name": "Podalakur",
+      "code": "5176",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "podili",
+      "name": "Podili",
+      "code": "5120",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "poduru",
+      "name": "Poduru",
+      "code": "4982",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "polaki",
+      "name": "Polaki",
+      "code": "4800",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "polavaram",
+      "name": "Polavaram",
+      "code": "4949",
+      "district_id": "eluru"
+    },
+    {
+      "id": "ponduru",
+      "name": "Ponduru",
+      "code": "4803",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "ponnaluru",
+      "name": "Ponnaluru",
+      "code": "5143",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "ponnur",
+      "name": "Ponnur",
+      "code": "5084",
+      "district_id": "guntur"
+    },
+    {
+      "id": "poosapatirega",
+      "name": "Poosapatirega",
+      "code": "4838",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "porumamilla",
+      "name": "Porumamilla",
+      "code": "5208",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "prathipadu",
+      "name": "Prathipadu",
+      "code": "4900",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "prathipadu",
+      "name": "Prathipadu",
+      "code": "5081",
+      "district_id": "guntur"
+    },
+    {
+      "id": "proddutur",
+      "name": "Proddutur",
+      "code": "5214",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "pulicherla",
+      "name": "Pulicherla",
+      "code": "5395",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "pulivendula",
+      "name": "Pulivendula",
+      "code": "5219",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "pullalacheruvu",
+      "name": "Pullalacheruvu",
+      "code": "5098",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "pullampeta",
+      "name": "Pullampeta",
+      "code": "5247",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "punganuru",
+      "name": "Punganuru",
+      "code": "5415",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "puthalapattu",
+      "name": "Puthalapattu",
+      "code": "5410",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "putlur",
+      "name": "Putlur",
+      "code": "5326",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "puttaparthy",
+      "name": "Puttaparthy",
+      "code": "5357",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "puttur",
+      "name": "Puttur",
+      "code": "5407",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "racherla",
+      "name": "Racherla",
+      "code": "5132",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "rajam",
+      "name": "Rajam",
+      "code": "4796",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "rajamahendravaram_rural",
+      "name": "Rajamahendravaram Rural",
+      "code": "4907",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "rajamahendravaram_urban",
+      "name": "Rajamahendravaram Urban",
+      "code": "4906",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "rajampet",
+      "name": "Rajampet",
+      "code": "5246",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "rajanagaram",
+      "name": "Rajanagaram",
+      "code": "4908",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "rajavommangi",
+      "name": "Rajavommangi",
+      "code": "4888",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "rajupalem",
+      "name": "Rajupalem",
+      "code": "5202",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "rajupalem",
+      "name": "Rajupalem",
+      "code": "5059",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "ramabhadrapuram",
+      "name": "Ramabhadrapuram",
+      "code": "4819",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "ramachandrapuram",
+      "name": "Ramachandrapuram",
+      "code": "4924",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "ramachandrapuram",
+      "name": "Ramachandrapuram",
+      "code": "5398",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "ramagiri",
+      "name": "Ramagiri",
+      "code": "5348",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "ramakuppam",
+      "name": "Ramakuppam",
+      "code": "5428",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "ramapuram",
+      "name": "Ramapuram",
+      "code": "5241",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "ramasamudram",
+      "name": "Ramasamudram",
+      "code": "5414",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "rambilli",
+      "name": "Rambilli",
+      "code": "4883",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "rampachodavaram",
+      "name": "Rampachodavaram",
+      "code": "4895",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "ranastalam",
+      "name": "Ranastalam",
+      "code": "4805",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "rangampeta",
+      "name": "Rangampeta",
+      "code": "4909",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "rapthadu",
+      "name": "Rapthadu",
+      "code": "5331",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "rapur",
+      "name": "Rapur",
+      "code": "5175",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "ravikamatham",
+      "name": "Ravikamatham",
+      "code": "4856",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "ravulapalem",
+      "name": "Ravulapalem",
+      "code": "4926",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "rayachoti",
+      "name": "Rayachoti",
+      "code": "5239",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "rayadurg",
+      "name": "Rayadurg",
+      "code": "5305",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "rayavaram",
+      "name": "Rayavaram",
+      "code": "4921",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "razole",
+      "name": "Razole",
+      "code": "4937",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "reddigudem",
+      "name": "Reddigudem",
+      "code": "4999",
+      "district_id": "ntr"
+    },
+    {
+      "id": "regidi_amadalavalasa",
+      "name": "Regidi Amadalavalasa",
+      "code": "4786",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "renigunta",
+      "name": "Renigunta",
+      "code": "5376",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "rentachintala",
+      "name": "Rentachintala",
+      "code": "5043",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "repalle",
+      "name": "Repalle",
+      "code": "5096",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "roddam",
+      "name": "Roddam",
+      "code": "5349",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "rolla",
+      "name": "Rolla",
+      "code": "5353",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "rolugunta",
+      "name": "Rolugunta",
+      "code": "4855",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "rompicharla",
+      "name": "Rompicharla",
+      "code": "5066",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "rompicherla",
+      "name": "Rompicherla",
+      "code": "5373",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "rowthulapudi",
+      "name": "Rowthulapudi",
+      "code": "4891",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "rudravaram",
+      "name": "Rudravaram",
+      "code": "5297",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "s_mydukur",
+      "name": "S.Mydukur",
+      "code": "5204",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "s_rayavaram",
+      "name": "S.Rayavaram",
+      "code": "4882",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "sabbavaram",
+      "name": "Sabbavaram",
+      "code": "4861",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "sakhinetipalli",
+      "name": "Sakhinetipalli",
+      "code": "4939",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "salur",
+      "name": "Salur",
+      "code": "4817",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "samalkota",
+      "name": "Samalkota",
+      "code": "4910",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "sambepalle",
+      "name": "Sambepalle",
+      "code": "5237",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "sangam",
+      "name": "Sangam",
+      "code": "5171",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "sanjamala",
+      "name": "Sanjamala",
+      "code": "5300",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "sankhavaram",
+      "name": "Sankhavaram",
+      "code": "4892",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "santhabommali",
+      "name": "Santhabommali",
+      "code": "4790",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "santhakaviti",
+      "name": "Santhakaviti",
+      "code": "4795",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "santhamaguluru",
+      "name": "Santhamaguluru",
+      "code": "5104",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "santhanuthala_padu",
+      "name": "Santhanuthala Padu",
+      "code": "5138",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "santhipuram",
+      "name": "Santhipuram",
+      "code": "5425",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "saravakota",
+      "name": "Saravakota",
+      "code": "4788",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "sarubujjili",
+      "name": "Sarubujjili",
+      "code": "4793",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "sattenapalli",
+      "name": "Sattenapalli",
+      "code": "5058",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "satyavedu",
+      "name": "Satyavedu",
+      "code": "5402",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "savalyapuram_h_o_kanamarlapudi",
+      "name": "Savalyapuram H/O Kanamarlapudi",
+      "code": "5064",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "seethammadhara",
+      "name": "Seethammadhara",
+      "code": "6836",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "seethampeta",
+      "name": "Seethampeta",
+      "code": "4770",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "seethanagaram",
+      "name": "Seethanagaram",
+      "code": "4814",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "seethanagaram",
+      "name": "Seethanagaram",
+      "code": "4896",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "seetharamapuram",
+      "name": "Seetharamapuram",
+      "code": "5153",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "settur",
+      "name": "Settur",
+      "code": "5332",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "sidhout",
+      "name": "Sidhout",
+      "code": "5229",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "simhadripuram",
+      "name": "Simhadripuram",
+      "code": "5217",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "singanamala",
+      "name": "Singanamala",
+      "code": "5325",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "singarayakonda",
+      "name": "Singarayakonda",
+      "code": "5149",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "sirvel",
+      "name": "Sirvel",
+      "code": "5286",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "sodam",
+      "name": "Sodam",
+      "code": "5394",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "somala",
+      "name": "Somala",
+      "code": "5412",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "somandepalli",
+      "name": "Somandepalli",
+      "code": "5363",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "sompeta",
+      "name": "Sompeta",
+      "code": "4780",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "sri_avadhutha_kasinayana",
+      "name": "Sri Avadhutha Kasinayana",
+      "code": "5206",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "srikakulam",
+      "name": "Srikakulam",
+      "code": "4802",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "srikalahasti",
+      "name": "Srikalahasti",
+      "code": "5378",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "srirangarajapuram",
+      "name": "Srirangarajapuram",
+      "code": "5419",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "srisailam",
+      "name": "Srisailam",
+      "code": "6538",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "srungavarapukota",
+      "name": "Srungavarapukota",
+      "code": "4831",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "sullurpeta",
+      "name": "Sullurpeta",
+      "code": "5197",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "sydapuram",
+      "name": "Sydapuram",
+      "code": "5185",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "t_narasapuram",
+      "name": "T.Narasapuram",
+      "code": "4946",
+      "district_id": "eluru"
+    },
+    {
+      "id": "t_sundupalle",
+      "name": "T.Sundupalle",
+      "code": "5238",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "tada",
+      "name": "Tada",
+      "code": "5198",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "tadepalli",
+      "name": "Tadepalli",
+      "code": "5054",
+      "district_id": "guntur"
+    },
+    {
+      "id": "tadepalligudem",
+      "name": "Tadepalligudem",
+      "code": "4961",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "tadikonda",
+      "name": "Tadikonda",
+      "code": "5056",
+      "district_id": "guntur"
+    },
+    {
+      "id": "tadimarri",
+      "name": "Tadimarri",
+      "code": "5338",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "tadipatri",
+      "name": "Tadipatri",
+      "code": "5313",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "tallapudi",
+      "name": "Tallapudi",
+      "code": "4950",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "tallarevu",
+      "name": "Tallarevu",
+      "code": "4930",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "talupula",
+      "name": "Talupula",
+      "code": "5340",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "tanakal",
+      "name": "Tanakal",
+      "code": "5360",
+      "district_id": "sri_sathya_sai"
+    },
+    {
+      "id": "tangutur",
+      "name": "Tangutur",
+      "code": "5141",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "tanuku",
+      "name": "Tanuku",
+      "code": "4972",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "tarlupadu",
+      "name": "Tarlupadu",
+      "code": "5118",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "tekkali",
+      "name": "Tekkali",
+      "code": "4789",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "tenali",
+      "name": "Tenali",
+      "code": "5078",
+      "district_id": "guntur"
+    },
+    {
+      "id": "thallur",
+      "name": "Thallur",
+      "code": "5121",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "thamballapalle",
+      "name": "Thamballapalle",
+      "code": "5368",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "thavanampalle",
+      "name": "Thavanampalle",
+      "code": "5418",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "therlam",
+      "name": "Therlam",
+      "code": "4821",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "thondangi",
+      "name": "Thondangi",
+      "code": "4901",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "thondur",
+      "name": "Thondur",
+      "code": "5221",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "thotapalligudur",
+      "name": "Thotapalligudur",
+      "code": "5180",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "thotlavalluru",
+      "name": "Thotlavalluru",
+      "code": "5025",
+      "district_id": "krishna"
+    },
+    {
+      "id": "thottambedu",
+      "name": "Thottambedu",
+      "code": "5379",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "thulluru",
+      "name": "Thulluru",
+      "code": "5053",
+      "district_id": "guntur"
+    },
+    {
+      "id": "tirupati_rural",
+      "name": "Tirupati (Rural)",
+      "code": "5375",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "tirupati_urban",
+      "name": "Tirupati (Urban)",
+      "code": "5383",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "tiruvuru",
+      "name": "Tiruvuru",
+      "code": "4997",
+      "district_id": "ntr"
+    },
+    {
+      "id": "tripuranthakam",
+      "name": "Tripuranthakam",
+      "code": "5099",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "tsunduru",
+      "name": "Tsunduru",
+      "code": "5085",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "tuggali",
+      "name": "Tuggali",
+      "code": "5293",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "tuni",
+      "name": "Tuni",
+      "code": "4890",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "u_kothapalli",
+      "name": "U.Kothapalli",
+      "code": "4912",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "udayagiri",
+      "name": "Udayagiri",
+      "code": "5154",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "ulavapadu",
+      "name": "Ulavapadu",
+      "code": "5152",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "undi",
+      "name": "Undi",
+      "code": "4976",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "undrajavaram",
+      "name": "Undrajavaram",
+      "code": "4970",
+      "district_id": "east_godavari"
+    },
+    {
+      "id": "unguturu",
+      "name": "Unguturu",
+      "code": "4962",
+      "district_id": "eluru"
+    },
+    {
+      "id": "unguturu",
+      "name": "Unguturu",
+      "code": "5013",
+      "district_id": "krishna"
+    },
+    {
+      "id": "uppalaguptam",
+      "name": "Uppalaguptam",
+      "code": "4942",
+      "district_id": "dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "id": "uravakonda",
+      "name": "Uravakonda",
+      "code": "5317",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "uyyalawada",
+      "name": "Uyyalawada",
+      "code": "5302",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "vadamalapet",
+      "name": "Vadamalapet",
+      "code": "5399",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "vajrakarur",
+      "name": "Vajrakarur",
+      "code": "5316",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "vajrapukotturu",
+      "name": "Vajrapukotturu",
+      "code": "4781",
+      "district_id": "srikakulam"
+    },
+    {
+      "id": "vakadu",
+      "name": "Vakadu",
+      "code": "5192",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "vallur",
+      "name": "Vallur",
+      "code": "5225",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "valmikipuram",
+      "name": "Valmikipuram",
+      "code": "5388",
+      "district_id": "annamayya"
+    },
+    {
+      "id": "vangara",
+      "name": "Vangara",
+      "code": "4785",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "varadaiahpalem",
+      "name": "Varadaiahpalem",
+      "code": "5381",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "vararamachandrapuram",
+      "name": "Vararamachandrapuram",
+      "code": "4733",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "varikuntapadu",
+      "name": "Varikuntapadu",
+      "code": "5155",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "vatsavai",
+      "name": "Vatsavai",
+      "code": "4990",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vatticherukuru",
+      "name": "Vatticherukuru",
+      "code": "5080",
+      "district_id": "guntur"
+    },
+    {
+      "id": "vedurukuppam",
+      "name": "Vedurukuppam",
+      "code": "5397",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "veeraballe",
+      "name": "Veeraballe",
+      "code": "5242",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "veeraghattam",
+      "name": "Veeraghattam",
+      "code": "4769",
+      "district_id": "parvathipuram_manyam"
+    },
+    {
+      "id": "veerapunayunipalle",
+      "name": "Veerapunayunipalle",
+      "code": "5222",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "veeravasaram",
+      "name": "Veeravasaram",
+      "code": "4983",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "veerullapadu",
+      "name": "Veerullapadu",
+      "code": "4994",
+      "district_id": "ntr"
+    },
+    {
+      "id": "velairpadu",
+      "name": "Velairpadu",
+      "code": "4734",
+      "district_id": "eluru"
+    },
+    {
+      "id": "veldurthy",
+      "name": "Veldurthy",
+      "code": "5278",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "veldurthy",
+      "name": "Veldurthy",
+      "code": "5041",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "veligandla",
+      "name": "Veligandla",
+      "code": "5135",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "velugodu",
+      "name": "Velugodu",
+      "code": "5282",
+      "district_id": "nandyal"
+    },
+    {
+      "id": "vempalli",
+      "name": "Vempalli",
+      "code": "5233",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "vemula",
+      "name": "Vemula",
+      "code": "5220",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "vemuru",
+      "name": "Vemuru",
+      "code": "5087",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "venkatachalam",
+      "name": "Venkatachalam",
+      "code": "5182",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "venkatagiri",
+      "name": "Venkatagiri",
+      "code": "5187",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "venkatagirikota",
+      "name": "Venkatagirikota",
+      "code": "5424",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "vepada",
+      "name": "Vepada",
+      "code": "4832",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "vetapalem",
+      "name": "Vetapalem",
+      "code": "5124",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "vidapanakal",
+      "name": "Vidapanakal",
+      "code": "5308",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "vidavalur",
+      "name": "Vidavalur",
+      "code": "5168",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "vijayapuram",
+      "name": "Vijayapuram",
+      "code": "5405",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "vijayawada_rural",
+      "name": "Vijayawada (Rural)",
+      "code": "5011",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vijayawada_central",
+      "name": "Vijayawada Central",
+      "code": "5010",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vijayawada_east",
+      "name": "Vijayawada East",
+      "code": "6863",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vijayawada_north",
+      "name": "Vijayawada North",
+      "code": "6864",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vijayawada_west",
+      "name": "Vijayawada West",
+      "code": "6865",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vinjamur",
+      "name": "Vinjamur",
+      "code": "5161",
+      "district_id": "sri_potti_sriramulu_nellore"
+    },
+    {
+      "id": "vinukonda",
+      "name": "Vinukonda",
+      "code": "5062",
+      "district_id": "palnadu"
+    },
+    {
+      "id": "visakhapatnam_rural",
+      "name": "Visakhapatnam (Rural)",
+      "code": "4866",
+      "district_id": "visakhapatnam"
+    },
+    {
+      "id": "vissannapeta",
+      "name": "Vissannapeta",
+      "code": "5000",
+      "district_id": "ntr"
+    },
+    {
+      "id": "vizianagaram_rural",
+      "name": "Vizianagaram Rural",
+      "code": "4836",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "vizianagaram_urban",
+      "name": "Vizianagaram Urban",
+      "code": "7431",
+      "district_id": "vizianagaram"
+    },
+    {
+      "id": "voletivaripalem",
+      "name": "Voletivaripalem",
+      "code": "5147",
+      "district_id": "prakasam"
+    },
+    {
+      "id": "vontimitta",
+      "name": "Vontimitta",
+      "code": "5228",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "vuyyuru",
+      "name": "Vuyyuru",
+      "code": "5027",
+      "district_id": "krishna"
+    },
+    {
+      "id": "y_ramavaram",
+      "name": "Y. Ramavaram",
+      "code": "4886",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "yadamarri",
+      "name": "Yadamarri",
+      "code": "5430",
+      "district_id": "chittoor"
+    },
+    {
+      "id": "yadiki",
+      "name": "Yadiki",
+      "code": "5312",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "yeddana_pudi",
+      "name": "Yeddana Pudi",
+      "code": "5107",
+      "district_id": "bapatla"
+    },
+    {
+      "id": "yelamanchili",
+      "name": "Yelamanchili",
+      "code": "4879",
+      "district_id": "anakapalli"
+    },
+    {
+      "id": "yelamanchili",
+      "name": "Yelamanchili",
+      "code": "4989",
+      "district_id": "west_godavari"
+    },
+    {
+      "id": "yeleswaram",
+      "name": "Yeleswaram",
+      "code": "4893",
+      "district_id": "kakinada"
+    },
+    {
+      "id": "yellanur",
+      "name": "Yellanur",
+      "code": "5327",
+      "district_id": "ananthapuramu"
+    },
+    {
+      "id": "yemmiganur",
+      "name": "Yemmiganur",
+      "code": "5254",
+      "district_id": "kurnool"
+    },
+    {
+      "id": "yerpedu",
+      "name": "Yerpedu",
+      "code": "5377",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "yerragondapalem",
+      "name": "Yerragondapalem",
+      "code": "5097",
+      "district_id": "markapuram"
+    },
+    {
+      "id": "yerraguntla",
+      "name": "Yerraguntla",
+      "code": "5223",
+      "district_id": "ysr_kadapa"
+    },
+    {
+      "id": "yerravaripalem",
+      "name": "Yerravaripalem",
+      "code": "5374",
+      "district_id": "tirupati"
+    },
+    {
+      "id": "yetapaka",
+      "name": "Yetapaka",
+      "code": "6063",
+      "district_id": "polavaram"
+    },
+    {
+      "id": "zarugumalli",
+      "name": "Zarugumalli",
+      "code": "5142",
+      "district_id": "prakasam"
+    }
+  ]
+}

@@ -85,6 +85,7 @@ export async function POST(req: NextRequest) {
       customWhatsappAccessToken,
       customZohoFolderId,
       initialWardCount = 5,
+      starterWards,
     } = body;
 
     if (!name?.trim() || !founderPhone?.trim() || !mlaName?.trim()) {
@@ -170,16 +171,34 @@ export async function POST(req: NextRequest) {
     });
 
     // 2. Seed Initial Wards so Citizen Portal is immediately usable
-    const wardTotal = Math.min(Math.max(Number(initialWardCount) || 1, 1), 50);
-    const wardRows = Array.from({ length: wardTotal }, (_, idx) => {
-      const num = String(idx + 1).padStart(2, '0');
-      return {
-        organization_id: newOrg.id,
-        ward_number: num,
-        name: `Ward ${num}`,
-      };
-    });
-    await supabaseAdmin.from('wards').insert(wardRows);
+    if (Array.isArray(starterWards) && starterWards.length > 0) {
+      const cleanWards = starterWards
+        .map((w: any) => String(w || '').trim())
+        .filter(Boolean)
+        .slice(0, 100);
+      if (cleanWards.length > 0) {
+        const wardRows = cleanWards.map((wName: string, idx: number) => {
+          const num = String(idx + 1).padStart(2, '0');
+          return {
+            organization_id: newOrg.id,
+            ward_number: num,
+            name: wName,
+          };
+        });
+        await supabaseAdmin.from('wards').insert(wardRows);
+      }
+    } else if (Number(initialWardCount) > 0) {
+      const wardTotal = Math.min(Math.max(Number(initialWardCount), 1), 50);
+      const wardRows = Array.from({ length: wardTotal }, (_, idx) => {
+        const num = String(idx + 1).padStart(2, '0');
+        return {
+          organization_id: newOrg.id,
+          ward_number: num,
+          name: `Ward ${num}`,
+        };
+      });
+      await supabaseAdmin.from('wards').insert(wardRows);
+    }
 
     // 3. Dispatch WhatsApp Onboarding Message to Constituency Admin
     try {
