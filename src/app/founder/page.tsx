@@ -988,19 +988,6 @@ export default function FounderPortalPage() {
                   />
                 </div>
                 {!editingOrg && (
-                  <>
-                    <div>
-                      <label className="block text-[11px] font-bold uppercase text-zinc-400 mb-1">
-                        Primary Admin Name
-                      </label>
-                      <input
-                        type="text"
-                        value={adminName}
-                        onChange={(e) => setAdminName(e.target.value)}
-                        placeholder="Defaults to Leader Name"
-                        className="w-full h-10 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-sm text-white focus:outline-none focus:border-[#EF629F]"
-                      />
-                    </div>
                     <div className="sm:col-span-2 p-3 rounded-xl bg-white/[0.03] border border-white/10 space-y-2.5">
                       <label className="flex items-center gap-2 text-xs font-bold text-zinc-200 cursor-pointer">
                         <input
@@ -1062,7 +1049,6 @@ export default function FounderPortalPage() {
                         </div>
                       )}
                     </div>
-                  </>
                 )}
               </div>
 
@@ -1085,29 +1071,6 @@ export default function FounderPortalPage() {
                     onChange={(e) => setConstituencySlogan(e.target.value)}
                     placeholder="Constituency Slogan"
                     className="w-full h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
-                  />
-                </div>
-              </div>
-
-              {/* 3. WhatsApp Dispatch Channels */}
-              <div className="p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
-                <p className="text-xs font-extrabold text-[#EF629F] flex items-center gap-1.5">
-                  <MessageSquare className="w-4 h-4" /> WhatsApp Dispatch Channels
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  <input
-                    type="text"
-                    value={whatsappGroupMla}
-                    onChange={(e) => setWhatsappGroupMla(e.target.value)}
-                    placeholder="MLA Leadership WhatsApp Group ID"
-                    className="h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
-                  />
-                  <input
-                    type="text"
-                    value={whatsappGroupTown}
-                    onChange={(e) => setWhatsappGroupTown(e.target.value)}
-                    placeholder="Town / Public WhatsApp Group ID"
-                    className="h-9 px-3 rounded-xl bg-white/[0.06] border border-white/10 text-xs text-white"
                   />
                 </div>
               </div>
