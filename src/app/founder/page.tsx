@@ -111,7 +111,14 @@ export default function FounderPortalPage() {
   const [selectedState, setSelectedState] = useState('Andhra Pradesh');
   const [districts, setDistricts] = useState<Array<{ id: string; name: string; code: string }>>([]);
   const [constituencies, setConstituencies] = useState<
-    Array<{ ac_no: number; id: string; name: string; reservation: string; loksabha: string }>
+    Array<{
+      ac_no: number;
+      id: string;
+      name: string;
+      reservation: string;
+      loksabha: string;
+      mandals?: string[];
+    }>
   >([]);
   const [mandals, setMandals] = useState<Array<{ id: string; name: string; code: string }>>([]);
   const [villages, setVillages] = useState<
@@ -284,9 +291,14 @@ export default function FounderPortalPage() {
 
   const handleConstituencyChange = (acName: string) => {
     setSelectedConstituency(acName);
-    if (acName && !selectedMandal && !selectedVillage) {
+    setSelectedMandal('');
+    setSelectedVillage('');
+    setVillages([]);
+    if (acName) {
       setName(`${acName} Assembly Constituency`);
       setMlaDesignation('Member of Legislative Assembly (MLA)');
+    } else {
+      setName('');
     }
   };
 
@@ -394,10 +406,16 @@ export default function FounderPortalPage() {
             whatsappGroupMla,
             whatsappGroupTown,
             initialWardCount: seedStarterWards ? initialWardCount : 0,
-            starterWards:
-              seedStarterWards && selectedMandal && !selectedVillage && seedMandalVillages && villages.length > 0
-                ? villages.map((v) => v.name)
-                : undefined,
+            starterWards: (() => {
+              if (!seedStarterWards || !seedMandalVillages) return undefined;
+              if (selectedMandal && !selectedVillage && villages.length > 0) {
+                return villages.map((v) => v.name);
+              }
+              if (selectedConstituency && !selectedMandal && filteredMandals.length > 0) {
+                return filteredMandals.map((m) => m.name);
+              }
+              return undefined;
+            })(),
           };
 
       const res = await fetch('/api/founder/organizations', {
@@ -554,6 +572,15 @@ export default function FounderPortalPage() {
   // =========================================================================
   // MAIN FOUNDER COMMAND CENTER
   // =========================================================================
+  const selectedAcObj = constituencies.find((c) => c.name === selectedConstituency);
+  const filteredMandals =
+    selectedAcObj?.mandals && selectedAcObj.mandals.length > 0
+      ? selectedAcObj.mandals.map((mName) => {
+          const existing = mandals.find((m) => m.name.toLowerCase() === mName.toLowerCase());
+          return existing || { id: mName.toLowerCase().replace(/[^a-z0-9]+/g, '_'), name: mName, code: '' };
+        })
+      : mandals;
+
   return (
     <div className="min-h-screen bg-[#09090E] text-white relative overflow-x-hidden">
       {/* Ambient Background Glows */}
@@ -848,14 +875,20 @@ export default function FounderPortalPage() {
                       value={selectedMandal}
                       placeholder={
                         selectedDistrictId
-                          ? '-- Whole Constituency / Select Mandal --'
+                          ? selectedConstituency
+                            ? `-- Whole ${selectedConstituency} / Select Mandal --`
+                            : '-- Whole District / Select Mandal --'
                           : 'Select District first'
                       }
                       emptyOptionLabel={
-                        selectedDistrictId ? '-- Whole Constituency / Select Mandal --' : undefined
+                        selectedDistrictId
+                          ? selectedConstituency
+                            ? `-- Whole ${selectedConstituency} / Select Mandal --`
+                            : '-- Whole District / Select Mandal --'
+                          : undefined
                       }
                       disabled={!selectedDistrictId}
-                      options={mandals.map((m) => ({
+                      options={filteredMandals.map((m) => ({
                         value: m.name,
                         label: m.name,
                       }))}
@@ -994,9 +1027,26 @@ export default function FounderPortalPage() {
                                 <strong>{selectedMandal}</strong> as Wards
                               </span>
                             </label>
+                          ) : selectedConstituency && !selectedMandal && filteredMandals.length > 0 ? (
+                            <label className="flex items-center gap-2 text-[11px] text-[#EECDA3] cursor-pointer">
+                              <input
+                                type="checkbox"
+                                checked={seedMandalVillages}
+                                onChange={(e) => setSeedMandalVillages(e.target.checked)}
+                                className="rounded accent-[#EECDA3]"
+                              />
+                              <span>
+                                Pre-fill all {filteredMandals.length} Mandals in{' '}
+                                <strong>{selectedConstituency}</strong> as Wards
+                              </span>
+                            </label>
                           ) : null}
 
-                          {(!selectedMandal || selectedVillage || !seedMandalVillages || villages.length === 0) && (
+                          {(!seedMandalVillages ||
+                            !(
+                              (selectedMandal && !selectedVillage && villages.length > 0) ||
+                              (selectedConstituency && !selectedMandal && filteredMandals.length > 0)
+                            )) && (
                             <div className="flex items-center gap-2">
                               <span className="text-[11px] text-zinc-400">Number of starter wards:</span>
                               <input

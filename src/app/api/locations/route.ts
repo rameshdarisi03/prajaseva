@@ -30,8 +30,27 @@ export async function GET(req: NextRequest) {
   }
 
   if (!mandal) {
+    const constituencyName = (searchParams.get('constituency') || '').trim().toLowerCase();
     const constituencies = hierarchy.constituencies.filter((c) => c.district_id === districtId);
-    const mandals = hierarchy.mandals.filter((m) => m.district_id === districtId);
+    const matchedAc = constituencyName
+      ? constituencies.find((c) => c.name.toLowerCase() === constituencyName)
+      : null;
+    const allDistMandals = hierarchy.mandals.filter((m) => m.district_id === districtId);
+    const mandals =
+      matchedAc && Array.isArray((matchedAc as any).mandals) && (matchedAc as any).mandals.length > 0
+        ? (matchedAc as any).mandals.map((mName: string) => {
+            const existing = allDistMandals.find((m) => m.name.toLowerCase() === mName.toLowerCase());
+            return (
+              existing || {
+                id: mName.toLowerCase().replace(/[^a-z0-9]+/g, '_'),
+                name: mName,
+                code: '',
+                district_id: districtId,
+              }
+            );
+          })
+        : allDistMandals;
+
     return NextResponse.json({
       success: true,
       constituencies,

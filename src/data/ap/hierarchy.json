@@ -150,7 +150,13 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Achanta",
+        "Penugonda",
+        "Penumantra",
+        "Poduru"
+      ]
     },
     {
       "ac_no": 105,
@@ -159,7 +165,14 @@
       "reservation": "Gen",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Addanki",
+        "Ballikurava",
+        "Janakavaram Panguluru",
+        "Korsipadu",
+        "Santhamaguluru"
+      ]
     },
     {
       "ac_no": 146,
@@ -168,7 +181,10 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Adoni"
+      ]
     },
     {
       "ac_no": 134,
@@ -177,7 +193,15 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Allagadda",
+        "Chagalamarri",
+        "Dornipadu",
+        "Rudravaram",
+        "Sirvel",
+        "Uyyalawada"
+      ]
     },
     {
       "ac_no": 147,
@@ -186,7 +210,15 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Alur",
+        "Aspari",
+        "Chippagiri",
+        "Devanakonda",
+        "Halaharvi",
+        "Holagunda"
+      ]
     },
     {
       "ac_no": 6,
@@ -195,7 +227,13 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Amudalavalasa",
+        "Burja",
+        "Ponduru",
+        "Sarubujjili"
+      ]
     },
     {
       "ac_no": 44,
@@ -204,7 +242,12 @@
       "reservation": "SC",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Allavaram",
+        "Amalapuram",
+        "Uppalaguptam"
+      ]
     },
     {
       "ac_no": 30,
@@ -213,7 +256,11 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Anakapalle",
+        "Kasimkota"
+      ]
     },
     {
       "ac_no": 153,
@@ -222,7 +269,11 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Anantapur Rural",
+        "Anantapur Urban"
+      ]
     },
     {
       "ac_no": 40,
@@ -231,7 +282,13 @@
       "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Anaparthy",
+        "Biccavolu",
+        "Pedapudi",
+        "Rangampeta"
+      ]
     },
     {
       "ac_no": 28,
@@ -240,7 +297,15 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "alluri_sitharama_raju",
-      "district_name": "Alluri Sitharama Raju"
+      "district_name": "Alluri Sitharama Raju",
+      "mandals": [
+        "Ananthagiri",
+        "Araku Valley",
+        "Dumbriguda",
+        "Hukumpeta",
+        "Munchingi Puttu",
+        "Peda Bayalu"
+      ]
     },
     {
       "ac_no": 115,
@@ -249,7 +314,15 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Ananthasagaram",
+        "Anumasamudrampeta",
+        "Atmakur",
+        "Chejerla",
+        "Marripadu",
+        "Sangam"
+      ]
     },
     {
       "ac_no": 76,
@@ -258,7 +331,15 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Avanigadda",
+        "Challapalli",
+        "Ghantashala",
+        "Koduru",
+        "Mopidevi",
+        "Nagayalanka"
+      ]
     },
     {
       "ac_no": 124,
@@ -267,7 +348,16 @@
       "reservation": "SC",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Atlur",
+        "B.Kodur",
+        "Badvel",
+        "Gopavaram",
+        "Kalasapadu",
+        "Porumamilla",
+        "Sri Avadhutha Kasinayana"
+      ]
     },
     {
       "ac_no": 140,
@@ -276,7 +366,14 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Banaganapalle",
+        "Koilkuntla",
+        "Kolimigundla",
+        "Owk",
+        "Sanjamala"
+      ]
     },
     {
       "ac_no": 92,
@@ -285,7 +382,12 @@
       "reservation": "Gen",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Bapatla",
+        "Karlapalem",
+        "Pittalavanipalem"
+      ]
     },
     {
       "ac_no": 59,
@@ -294,7 +396,11 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Bhimavaram",
+        "Veeravasaram"
+      ]
     },
     {
       "ac_no": 20,
@@ -303,7 +409,13 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Anandapuram",
+        "Bheemili",
+        "Padmanabham",
+        "Visakhapatnam (Rural)"
+      ]
     },
     {
       "ac_no": 14,
@@ -312,7 +424,13 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Badangi",
+        "Bobbili",
+        "Ramabhadrapuram",
+        "Therlam"
+      ]
     },
     {
       "ac_no": 166,
@@ -321,7 +439,15 @@
       "reservation": "Gen",
       "loksabha": "Chittoor",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Chandragiri",
+        "Chinnagottigallu",
+        "Pakala",
+        "Ramachandrapuram",
+        "Tirupati (Rural)",
+        "Yerravaripalem"
+      ]
     },
     {
       "ac_no": 15,
@@ -330,7 +456,13 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Cheepurupalli",
+        "Garividi",
+        "Gurla",
+        "Merakamudidam"
+      ]
     },
     {
       "ac_no": 96,
@@ -339,7 +471,12 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Chilakaluripet H/O.Purushotha Patnam",
+        "Edlapudu",
+        "Nadendla"
+      ]
     },
     {
       "ac_no": 68,
@@ -348,7 +485,13 @@
       "reservation": "SC",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Chintalapudi",
+        "Jangareddigudem",
+        "Kamavarapukota",
+        "Lingapalem"
+      ]
     },
     {
       "ac_no": 106,
@@ -357,7 +500,11 @@
       "reservation": "Gen",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Chirala",
+        "Vetapalem"
+      ]
     },
     {
       "ac_no": 172,
@@ -366,7 +513,11 @@
       "reservation": "Gen",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Chittoor Rural",
+        "Gudipala"
+      ]
     },
     {
       "ac_no": 26,
@@ -375,7 +526,13 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Butchayyapeta",
+        "Chodavaram",
+        "Ravikamatham",
+        "Rolugunta"
+      ]
     },
     {
       "ac_no": 103,
@@ -384,7 +541,14 @@
       "reservation": "Gen",
       "loksabha": "Ongole",
       "district_id": "prakasam",
-      "district_name": "Prakasam"
+      "district_name": "Prakasam",
+      "mandals": [
+        "Darsi",
+        "Donakonda",
+        "Kurichedu",
+        "Mundlamuru",
+        "Talluru"
+      ]
     },
     {
       "ac_no": 64,
@@ -393,7 +557,13 @@
       "reservation": "Gen",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Denduluru",
+        "Eluru Rural",
+        "Pedapadu",
+        "Pedavegi"
+      ]
     },
     {
       "ac_no": 160,
@@ -402,7 +572,13 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Bathalapalle",
+        "Dharmavaram",
+        "Mudigubba",
+        "Tadimarri"
+      ]
     },
     {
       "ac_no": 141,
@@ -411,7 +587,12 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Bethamcherla",
+        "Dhone",
+        "Peapally"
+      ]
     },
     {
       "ac_no": 32,
@@ -420,7 +601,13 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Atchutapuram",
+        "Munagapaka",
+        "Rambilli",
+        "Yelamanchili"
+      ]
     },
     {
       "ac_no": 65,
@@ -429,7 +616,10 @@
       "reservation": "Gen",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Eluru Rural"
+      ]
     },
     {
       "ac_no": 7,
@@ -438,7 +628,13 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Etcherla",
+        "G.Sigadam",
+        "Laveru",
+        "Ranasthalam"
+      ]
     },
     {
       "ac_no": 16,
@@ -447,7 +643,14 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Bondapalli",
+        "Dattirajeru",
+        "Gajapathinagaram",
+        "Gantyada",
+        "Jami"
+      ]
     },
     {
       "ac_no": 25,
@@ -456,7 +659,11 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Gajuwaka",
+        "Pedagantyada"
+      ]
     },
     {
       "ac_no": 171,
@@ -465,7 +672,15 @@
       "reservation": "SC",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Gangadhara Nellore",
+        "Karvetinagar",
+        "Palasamudram",
+        "Penumur",
+        "Srirangarajapuram",
+        "Vedurukuppam"
+      ]
     },
     {
       "ac_no": 46,
@@ -474,7 +689,13 @@
       "reservation": "SC",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Ainavilli",
+        "Ambajipeta",
+        "Mamidikuduru",
+        "P.Gannavaram"
+      ]
     },
     {
       "ac_no": 71,
@@ -483,7 +704,13 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Ainavilli",
+        "Ambajipeta",
+        "Mamidikuduru",
+        "P.Gannavaram"
+      ]
     },
     {
       "ac_no": 112,
@@ -492,7 +719,15 @@
       "reservation": "Gen",
       "loksabha": "Ongole",
       "district_id": "markapuram",
-      "district_name": "Markapuram"
+      "district_name": "Markapuram",
+      "mandals": [
+        "Ardhaveedu",
+        "Bestavaripeta",
+        "Cumbum",
+        "Giddalur",
+        "Komarolu",
+        "Racherla"
+      ]
     },
     {
       "ac_no": 66,
@@ -501,7 +736,13 @@
       "reservation": "SC",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Devarapalli",
+        "Dwarakatirumala",
+        "Gopalapuram",
+        "Nallajerla"
+      ]
     },
     {
       "ac_no": 72,
@@ -510,7 +751,12 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Gudivada",
+        "Gudlavalleru",
+        "Nandivada"
+      ]
     },
     {
       "ac_no": 120,
@@ -519,7 +765,14 @@
       "reservation": "SC",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Chillakur",
+        "Chittamur",
+        "Gudur",
+        "Kota",
+        "Vakadu"
+      ]
     },
     {
       "ac_no": 150,
@@ -528,7 +781,12 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Gooty",
+        "Guntakal",
+        "Pamidi"
+      ]
     },
     {
       "ac_no": 95,
@@ -537,7 +795,10 @@
       "reservation": "Gen",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Guntur East"
+      ]
     },
     {
       "ac_no": 94,
@@ -546,7 +807,10 @@
       "reservation": "Gen",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Guntur East"
+      ]
     },
     {
       "ac_no": 100,
@@ -555,7 +819,13 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Dachepalli",
+        "Gurazala",
+        "Machavaram",
+        "Piduguralla"
+      ]
     },
     {
       "ac_no": 157,
@@ -564,7 +834,12 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Chilamathur",
+        "Hindupur",
+        "Lepakshi"
+      ]
     },
     {
       "ac_no": 1,
@@ -573,7 +848,13 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Ichchapuram",
+        "Kanchili",
+        "Kaviti",
+        "Sompeta"
+      ]
     },
     {
       "ac_no": 52,
@@ -582,7 +863,13 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Gandepalle",
+        "Gokavaram",
+        "Jaggampeta",
+        "Kirlampudi"
+      ]
     },
     {
       "ac_no": 84,
@@ -591,7 +878,13 @@
       "reservation": "Gen",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Jaggayyapeta",
+        "Nandigama",
+        "Penuganchiprolu",
+        "Vatsavai"
+      ]
     },
     {
       "ac_no": 131,
@@ -600,7 +893,15 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Jammalamadugu",
+        "Kondapuram",
+        "Muddanur",
+        "Mylavaram",
+        "Peddamudium",
+        "Yerraguntla"
+      ]
     },
     {
       "ac_no": 126,
@@ -609,7 +910,10 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Kadapa"
+      ]
     },
     {
       "ac_no": 161,
@@ -618,7 +922,15 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Gandlapenta",
+        "Kadiri",
+        "Nallacheruvu",
+        "Nambulapulakunta",
+        "Talupula",
+        "Tanakal"
+      ]
     },
     {
       "ac_no": 73,
@@ -627,7 +939,13 @@
       "reservation": "Gen",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Kaikaluru",
+        "Kalidindi",
+        "Mandavalli",
+        "Mudinepalli"
+      ]
     },
     {
       "ac_no": 41,
@@ -636,7 +954,10 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Kakinada (Rural)"
+      ]
     },
     {
       "ac_no": 38,
@@ -645,7 +966,11 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Kakinada (Rural)",
+        "Karapa"
+      ]
     },
     {
       "ac_no": 154,
@@ -654,7 +979,14 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Brahmsamudram",
+        "Kalyandurg",
+        "Kambdur",
+        "Kundrupi",
+        "Settur"
+      ]
     },
     {
       "ac_no": 130,
@@ -663,7 +995,15 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Chennur",
+        "Chinthakommadinne",
+        "Kamalapuram",
+        "Pendlimarri",
+        "Vallur",
+        "Veerapunayunipalle"
+      ]
     },
     {
       "ac_no": 109,
@@ -672,7 +1012,14 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Gudluru",
+        "Kandukur",
+        "Lingasamudram",
+        "Ulavapadu",
+        "Voletivaripalem"
+      ]
     },
     {
       "ac_no": 113,
@@ -681,7 +1028,15 @@
       "reservation": "Gen",
       "loksabha": "Ongole",
       "district_id": "markapuram",
-      "district_name": "Markapuram"
+      "district_name": "Markapuram",
+      "mandals": [
+        "Chandra Sekhara Puram",
+        "Hanumanthuni Padu",
+        "Kanigiri",
+        "Pamur",
+        "Pedacherlo Palle",
+        "Veligandla"
+      ]
     },
     {
       "ac_no": 114,
@@ -690,7 +1045,13 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Allur",
+        "Bogole",
+        "Dagadarthi",
+        "Kavali"
+      ]
     },
     {
       "ac_no": 143,
@@ -699,7 +1060,13 @@
       "reservation": "SC",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "C.Belagal",
+        "Gudur",
+        "Kodumur",
+        "Kurnool Rural"
+      ]
     },
     {
       "ac_no": 127,
@@ -708,7 +1075,14 @@
       "reservation": "SC",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "Chitvel",
+        "Obulavaripalle",
+        "Penagalur",
+        "Pullampeta",
+        "Railway Koduru"
+      ]
     },
     {
       "ac_no": 110,
@@ -717,7 +1091,15 @@
       "reservation": "SC",
       "loksabha": "Ongole",
       "district_id": "prakasam",
-      "district_name": "Prakasam"
+      "district_name": "Prakasam",
+      "mandals": [
+        "Kondapi",
+        "Marripudi",
+        "Ponnaluru",
+        "Singarayakonda",
+        "Tangutur",
+        "Zarugumilli"
+      ]
     },
     {
       "ac_no": 47,
@@ -726,7 +1108,13 @@
       "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Alamuru",
+        "Atreyapuram",
+        "Kothapeta",
+        "Ravulapalem"
+      ]
     },
     {
       "ac_no": 116,
@@ -735,7 +1123,14 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Buchireddipalem",
+        "Indukurpet",
+        "Kodavalur",
+        "Kovur",
+        "Vidavalur"
+      ]
     },
     {
       "ac_no": 54,
@@ -744,7 +1139,12 @@
       "reservation": "SC",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Chagallu",
+        "Kovvur",
+        "Tallapudi"
+      ]
     },
     {
       "ac_no": 175,
@@ -753,7 +1153,13 @@
       "reservation": "Gen",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Gudupalle",
+        "Kuppam",
+        "Ramakuppam",
+        "Santipuram"
+      ]
     },
     {
       "ac_no": 137,
@@ -762,7 +1168,11 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Kurnool Rural",
+        "Kurnool Urban"
+      ]
     },
     {
       "ac_no": 11,
@@ -771,7 +1181,14 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "parvathipuram_manyam",
-      "district_name": "Parvathipuram Manyam"
+      "district_name": "Parvathipuram Manyam",
+      "mandals": [
+        "Garugubilli",
+        "Gummalaxmipuram",
+        "Jiyyammavalasa",
+        "Komarada",
+        "Kurupam"
+      ]
     },
     {
       "ac_no": 101,
@@ -780,7 +1197,14 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Durgi",
+        "Karempudi",
+        "Macherla",
+        "Rentachintala",
+        "Veldurthi"
+      ]
     },
     {
       "ac_no": 75,
@@ -789,7 +1213,11 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Machilipatnam North",
+        "Machilipatnam South"
+      ]
     },
     {
       "ac_no": 156,
@@ -798,7 +1226,14 @@
       "reservation": "SC",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Agali",
+        "Amarapuram",
+        "Gudibanda",
+        "Madakasira",
+        "Rolla"
+      ]
     },
     {
       "ac_no": 164,
@@ -807,7 +1242,12 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "Madanapalle",
+        "Nimmanapalli",
+        "Ramasamudram"
+      ]
     },
     {
       "ac_no": 27,
@@ -816,7 +1256,13 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Cheedikada",
+        "Devarapalli",
+        "K.Kotapadu",
+        "Madugula"
+      ]
     },
     {
       "ac_no": 48,
@@ -825,7 +1271,12 @@
       "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Kapileswarapuram",
+        "Mandapeta",
+        "Rayavaram"
+      ]
     },
     {
       "ac_no": 87,
@@ -834,7 +1285,12 @@
       "reservation": "Gen",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Duggirala",
+        "Mangalagiri",
+        "Tadepalli"
+      ]
     },
     {
       "ac_no": 145,
@@ -843,7 +1299,13 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Kosigi",
+        "Kowthalam",
+        "Mantralayam",
+        "Peda Kadubur"
+      ]
     },
     {
       "ac_no": 111,
@@ -852,7 +1314,13 @@
       "reservation": "Gen",
       "loksabha": "Ongole",
       "district_id": "markapuram",
-      "district_name": "Markapuram"
+      "district_name": "Markapuram",
+      "mandals": [
+        "Konakanamitla",
+        "Markapuram",
+        "Podili",
+        "Tarlupadu"
+      ]
     },
     {
       "ac_no": 43,
@@ -861,7 +1329,13 @@
       "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Island Polavaram",
+        "Katrenikona",
+        "Mummidivaram",
+        "Thallarevu"
+      ]
     },
     {
       "ac_no": 133,
@@ -870,7 +1344,14 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Brahmamgarimattam",
+        "Chapad",
+        "Duvvur",
+        "Khajipeta",
+        "S.Mydukur"
+      ]
     },
     {
       "ac_no": 82,
@@ -879,7 +1360,14 @@
       "reservation": "Gen",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "G. Konduru mandal",
+        "Ibrahimpatnam",
+        "Mylavaram",
+        "Reddigudem",
+        "Vijayawada (Rural)"
+      ]
     },
     {
       "ac_no": 170,
@@ -888,7 +1376,14 @@
       "reservation": "Gen",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Nagari",
+        "Nindra",
+        "Puttur",
+        "Vadamalapeta",
+        "Vijayapuram"
+      ]
     },
     {
       "ac_no": 83,
@@ -897,7 +1392,13 @@
       "reservation": "SC",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Chandarlapadu",
+        "Kanchikacherla",
+        "Nandigama",
+        "Veerullapadu"
+      ]
     },
     {
       "ac_no": 136,
@@ -906,7 +1407,15 @@
       "reservation": "SC",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "J. Bungalow",
+        "Kothapalle",
+        "Midthur",
+        "Nandikotkur",
+        "Pagidyala",
+        "Pamulapadu"
+      ]
     },
     {
       "ac_no": 139,
@@ -915,7 +1424,11 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Gospadu",
+        "Nandyal Rural"
+      ]
     },
     {
       "ac_no": 8,
@@ -924,7 +1437,13 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Jalumuru",
+        "Narasannapeta",
+        "Polaki",
+        "Saravakota"
+      ]
     },
     {
       "ac_no": 58,
@@ -933,7 +1452,11 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Mogalthur",
+        "Narsapuram"
+      ]
     },
     {
       "ac_no": 97,
@@ -942,7 +1465,11 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Narsaraopet",
+        "Rompicherla"
+      ]
     },
     {
       "ac_no": 34,
@@ -951,7 +1478,13 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Golugonda",
+        "Makavarapalem",
+        "Narsipatnam",
+        "Nathavaram"
+      ]
     },
     {
       "ac_no": 17,
@@ -960,7 +1493,13 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Bhogapuram",
+        "Denkada",
+        "Nellimarla",
+        "Poosapatirega"
+      ]
     },
     {
       "ac_no": 117,
@@ -969,7 +1508,11 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Nellore Rural",
+        "Nellore Urban"
+      ]
     },
     {
       "ac_no": 118,
@@ -978,7 +1521,11 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Nellore Rural",
+        "Nellore Urban"
+      ]
     },
     {
       "ac_no": 55,
@@ -987,7 +1534,12 @@
       "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Nidadavole",
+        "Peravali",
+        "Undrajavaram"
+      ]
     },
     {
       "ac_no": 70,
@@ -996,7 +1548,13 @@
       "reservation": "Gen",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Agiripalli",
+        "Chatrai",
+        "Musunuru",
+        "Nuzvid"
+      ]
     },
     {
       "ac_no": 108,
@@ -1005,7 +1563,11 @@
       "reservation": "Gen",
       "loksabha": "Ongole",
       "district_id": "prakasam",
-      "district_name": "Prakasam"
+      "district_name": "Prakasam",
+      "mandals": [
+        "Kotha Patnam",
+        "Ongole Rural"
+      ]
     },
     {
       "ac_no": 29,
@@ -1014,7 +1576,14 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "alluri_sitharama_raju",
-      "district_name": "Alluri Sitharama Raju"
+      "district_name": "Alluri Sitharama Raju",
+      "mandals": [
+        "Chintapalli",
+        "G.Madugula",
+        "Gudem Kotha Veedhi",
+        "Koyyuru",
+        "Paderu"
+      ]
     },
     {
       "ac_no": 57,
@@ -1023,7 +1592,12 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Palakollu",
+        "Poduru",
+        "Yelamanchili"
+      ]
     },
     {
       "ac_no": 10,
@@ -1032,7 +1606,13 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "parvathipuram_manyam",
-      "district_name": "Parvathipuram Manyam"
+      "district_name": "Parvathipuram Manyam",
+      "mandals": [
+        "Bhamini",
+        "Palakonda",
+        "Seethampeta",
+        "Veeraghattam"
+      ]
     },
     {
       "ac_no": 174,
@@ -1041,7 +1621,14 @@
       "reservation": "Gen",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Baireddypalle",
+        "Gangavaram",
+        "Palamaner",
+        "Peddapanjani",
+        "V. Kota"
+      ]
     },
     {
       "ac_no": 2,
@@ -1050,7 +1637,12 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Mandasa",
+        "Palasa",
+        "Vajrapukotturu"
+      ]
     },
     {
       "ac_no": 77,
@@ -1059,7 +1651,14 @@
       "reservation": "SC",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Movva",
+        "Pamarru",
+        "Pamidimukkala",
+        "Pedaparupudi",
+        "Thotlavalluru"
+      ]
     },
     {
       "ac_no": 138,
@@ -1068,7 +1667,13 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Gadivemula",
+        "Kallur mandal, Kurnool district",
+        "Nandyal Rural",
+        "Orvakal mandal, Kurnool district"
+      ]
     },
     {
       "ac_no": 104,
@@ -1077,7 +1682,15 @@
       "reservation": "Gen",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Chinaganjam",
+        "Inkollu",
+        "Karamchedu",
+        "Martur",
+        "Parchur",
+        "Yeddana Pudi"
+      ]
     },
     {
       "ac_no": 12,
@@ -1086,7 +1699,12 @@
       "reservation": "SC",
       "loksabha": "Araku",
       "district_id": "parvathipuram_manyam",
-      "district_name": "Parvathipuram Manyam"
+      "district_name": "Parvathipuram Manyam",
+      "mandals": [
+        "Balijipeta",
+        "Parvathipuram",
+        "Seethanagaram"
+      ]
     },
     {
       "ac_no": 4,
@@ -1095,7 +1713,14 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Hiramandalam",
+        "Kothuru",
+        "L. N. Peta",
+        "Meliaputti",
+        "Pathapatnam"
+      ]
     },
     {
       "ac_no": 142,
@@ -1104,7 +1729,14 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Krishnagiri",
+        "Maddikera (East)",
+        "Pattikonda",
+        "Tuggali",
+        "Veldurthi"
+      ]
     },
     {
       "ac_no": 33,
@@ -1113,7 +1745,13 @@
       "reservation": "SC",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Kotauratla",
+        "Nakkapalli",
+        "Payakaraopeta",
+        "S.Rayavaram"
+      ]
     },
     {
       "ac_no": 85,
@@ -1122,7 +1760,14 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Amaravathi",
+        "Atchampet",
+        "Bellamkonda",
+        "Krosuru",
+        "Pedakurapadu"
+      ]
     },
     {
       "ac_no": 74,
@@ -1131,7 +1776,13 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Bantumilli",
+        "Gudur",
+        "Kruthivennu",
+        "Pedana"
+      ]
     },
     {
       "ac_no": 39,
@@ -1140,7 +1791,11 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Peddapuram",
+        "Samalkota"
+      ]
     },
     {
       "ac_no": 78,
@@ -1149,7 +1804,12 @@
       "reservation": "Gen",
       "loksabha": "Machilipatnam",
       "district_id": "krishna",
-      "district_name": "Krishna"
+      "district_name": "Krishna",
+      "mandals": [
+        "Kankipadu",
+        "Penamaluru",
+        "Vuyyuru"
+      ]
     },
     {
       "ac_no": 31,
@@ -1158,7 +1818,13 @@
       "reservation": "Gen",
       "loksabha": "Anakapalli",
       "district_id": "anakapalli",
-      "district_name": "Anakapalli"
+      "district_name": "Anakapalli",
+      "mandals": [
+        "Parawada, Anakapalle dist",
+        "Pedagantyada (excluding areas included in Gajuwaka(GVMC)), Visakhapatnam dist",
+        "Pendurthi, Visakhaptnam dist",
+        "Sabbavaram"
+      ]
     },
     {
       "ac_no": 158,
@@ -1167,7 +1833,14 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Gorantla",
+        "Parigi",
+        "Penukonda",
+        "Roddam",
+        "Somandepalle"
+      ]
     },
     {
       "ac_no": 163,
@@ -1176,7 +1849,15 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "Gurramkonda",
+        "Kalakada",
+        "Kalikiri",
+        "Kambhamvaripalle",
+        "Pileru",
+        "Valmikipuram"
+      ]
     },
     {
       "ac_no": 37,
@@ -1185,7 +1866,12 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Gollaprolu",
+        "Kothapalle",
+        "Pithapuram"
+      ]
     },
     {
       "ac_no": 67,
@@ -1194,7 +1880,16 @@
       "reservation": "ST",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Buttayagudem",
+        "Jeelugu Milli",
+        "Koyyalagudem",
+        "Kukkunoor",
+        "Polavaram",
+        "T.Narasapuram",
+        "Velerupadu"
+      ]
     },
     {
       "ac_no": 88,
@@ -1203,7 +1898,12 @@
       "reservation": "Gen",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Chebrolu",
+        "Pedakakani",
+        "Ponnur"
+      ]
     },
     {
       "ac_no": 36,
@@ -1212,7 +1912,13 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Prathipadu",
+        "Rowthulapudi",
+        "Sankhavaram",
+        "Yeleswaram"
+      ]
     },
     {
       "ac_no": 93,
@@ -1221,7 +1927,13 @@
       "reservation": "SC",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Prathipadu",
+        "Rowthulapudi",
+        "Sankhavaram",
+        "Yeleswaram"
+      ]
     },
     {
       "ac_no": 132,
@@ -1230,7 +1942,11 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Proddatur",
+        "Rajupalem"
+      ]
     },
     {
       "ac_no": 129,
@@ -1239,7 +1955,16 @@
       "reservation": "Gen",
       "loksabha": "Kadapa",
       "district_id": "ysr_kadapa",
-      "district_name": "YSR Kadapa"
+      "district_name": "YSR Kadapa",
+      "mandals": [
+        "Chakrayapet",
+        "Lingala",
+        "Pulivendula",
+        "Simhadripuram",
+        "Thondur",
+        "Vempalle",
+        "Vemula"
+      ]
     },
     {
       "ac_no": 165,
@@ -1248,7 +1973,15 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Chowdepalle",
+        "Pulicherla",
+        "Punganur",
+        "Rompicherla",
+        "Sodam",
+        "Somala"
+      ]
     },
     {
       "ac_no": 173,
@@ -1257,7 +1990,14 @@
       "reservation": "SC",
       "loksabha": "Chittoor",
       "district_id": "chittoor",
-      "district_name": "Chittoor"
+      "district_name": "Chittoor",
+      "mandals": [
+        "Bangarupalem",
+        "Irala",
+        "Puthalapattu",
+        "Thavanampalle",
+        "Yadamari"
+      ]
     },
     {
       "ac_no": 159,
@@ -1266,7 +2006,15 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "sri_sathya_sai",
-      "district_name": "Sri Sathya Sai"
+      "district_name": "Sri Sathya Sai",
+      "mandals": [
+        "Amadagur",
+        "Bukkapatnam",
+        "Kothacheruvu",
+        "Nallamada",
+        "O.D. Cheruvu",
+        "Puttaparthi"
+      ]
     },
     {
       "ac_no": 50,
@@ -1275,7 +2023,10 @@
       "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Rajamahendravaram Urban"
+      ]
     },
     {
       "ac_no": 51,
@@ -1284,7 +2035,12 @@
       "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Kadiam",
+        "Rajahmundry Municipal Corporation (Ward No.1 to 6, 36 to 41 and 90)",
+        "Rajahmundry Rural"
+      ]
     },
     {
       "ac_no": 9,
@@ -1293,7 +2049,13 @@
       "reservation": "SC",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Rajam",
+        "Regidi Amadalavalasa",
+        "Santhakaviti",
+        "Vangara"
+      ]
     },
     {
       "ac_no": 125,
@@ -1302,7 +2064,15 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "Nandalur",
+        "Rajampet",
+        "Siddavatam",
+        "T Sundupalli",
+        "Veeraballe",
+        "Vontimitta"
+      ]
     },
     {
       "ac_no": 49,
@@ -1311,7 +2081,12 @@
       "reservation": "Gen",
       "loksabha": "Rajahmundry",
       "district_id": "east_godavari",
-      "district_name": "East Godavari"
+      "district_name": "East Godavari",
+      "mandals": [
+        "Korukonda",
+        "Rajanagaram",
+        "Seethanagaram"
+      ]
     },
     {
       "ac_no": 42,
@@ -1320,7 +2095,12 @@
       "reservation": "Gen",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "K Gangavaram",
+        "Kajuluru",
+        "Ramachandrapuram"
+      ]
     },
     {
       "ac_no": 53,
@@ -1329,7 +2109,20 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "polavaram",
-      "district_name": "Polavaram"
+      "district_name": "Polavaram",
+      "mandals": [
+        "Addateegala",
+        "Chintoor",
+        "Devipatnam",
+        "Gangavaram",
+        "Kunavaram",
+        "Maredumilli",
+        "Nellipaka",
+        "Rajavommangi",
+        "Rampachodavaram",
+        "Vararamachandrapuram",
+        "Y. Ramavaram"
+      ]
     },
     {
       "ac_no": 155,
@@ -1338,7 +2131,15 @@
       "reservation": "Gen",
       "loksabha": "Hindupur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Anantapur Rural",
+        "Atmakur",
+        "C.K.Palli",
+        "Kanaganapalli",
+        "Ramagiri",
+        "Raptadu"
+      ]
     },
     {
       "ac_no": 128,
@@ -1347,7 +2148,15 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "Chinnamandem",
+        "Galiveedu",
+        "Lakkireddipalli",
+        "Ramapuram",
+        "Rayachoty",
+        "Sambepalli"
+      ]
     },
     {
       "ac_no": 148,
@@ -1356,7 +2165,14 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Bommanahal",
+        "D.Hirehal",
+        "Gummagatta",
+        "Kanekal",
+        "Rayadurg"
+      ]
     },
     {
       "ac_no": 45,
@@ -1365,7 +2181,13 @@
       "reservation": "SC",
       "loksabha": "Amalapuram",
       "district_id": "dr_b_r_ambedkar_konaseema",
-      "district_name": "Dr. B.R. Ambedkar Konaseema"
+      "district_name": "Dr. B.R. Ambedkar Konaseema",
+      "mandals": [
+        "Malikipuram",
+        "Mamidikuduru",
+        "Razole",
+        "Sakhinetipalle"
+      ]
     },
     {
       "ac_no": 90,
@@ -1374,7 +2196,13 @@
       "reservation": "Gen",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Cherukupalle",
+        "Nagaram",
+        "Nizampatnam",
+        "Repalle"
+      ]
     },
     {
       "ac_no": 13,
@@ -1383,7 +2211,13 @@
       "reservation": "ST",
       "loksabha": "Araku",
       "district_id": "parvathipuram_manyam",
-      "district_name": "Parvathipuram Manyam"
+      "district_name": "Parvathipuram Manyam",
+      "mandals": [
+        "Makkuva",
+        "Mentada",
+        "Pachipenta",
+        "Salur"
+      ]
     },
     {
       "ac_no": 107,
@@ -1392,7 +2226,13 @@
       "reservation": "SC",
       "loksabha": "Bapatla",
       "district_id": "prakasam",
-      "district_name": "Prakasam"
+      "district_name": "Prakasam",
+      "mandals": [
+        "Chimakurthi",
+        "Maddipadu",
+        "Naguluppala Padu",
+        "Santhanuthala Padu"
+      ]
     },
     {
       "ac_no": 119,
@@ -1401,7 +2241,14 @@
       "reservation": "Gen",
       "loksabha": "Tirupati",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Manubolu",
+        "Muthukur",
+        "Podalakur",
+        "Thotapalligudur",
+        "Venkatachalam"
+      ]
     },
     {
       "ac_no": 169,
@@ -1410,7 +2257,16 @@
       "reservation": "SC",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Buchinaidu Kandriga",
+        "K.V.B.Puram",
+        "Nagalapuram",
+        "Narayanavanam",
+        "Pichatur",
+        "Satyavedu",
+        "Varadaiahpalem"
+      ]
     },
     {
       "ac_no": 98,
@@ -1419,7 +2275,13 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Muppalla",
+        "Nekarikallu",
+        "Rajupalem",
+        "Sattenapalle"
+      ]
     },
     {
       "ac_no": 152,
@@ -1428,7 +2290,15 @@
       "reservation": "SC",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "B.K. Samudram",
+        "Garladinne",
+        "Narpala",
+        "Putlur",
+        "Singanamala",
+        "Yellanur"
+      ]
     },
     {
       "ac_no": 5,
@@ -1437,7 +2307,11 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Gara",
+        "Srikakulam"
+      ]
     },
     {
       "ac_no": 168,
@@ -1446,7 +2320,13 @@
       "reservation": "Gen",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Renigunta",
+        "Srikalahasti",
+        "Thottambedu",
+        "Yerpedu"
+      ]
     },
     {
       "ac_no": 135,
@@ -1455,7 +2335,14 @@
       "reservation": "Gen",
       "loksabha": "Nandyal",
       "district_id": "nandyal",
-      "district_name": "Nandyal"
+      "district_name": "Nandyal",
+      "mandals": [
+        "Atmakur",
+        "Bandi Atmakur",
+        "Mahanandi",
+        "Srisailam",
+        "Velgode"
+      ]
     },
     {
       "ac_no": 19,
@@ -1464,7 +2351,14 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Jami",
+        "Kothavalasa",
+        "Lakkavarapukota",
+        "Srungavarapukota",
+        "Vepada"
+      ]
     },
     {
       "ac_no": 121,
@@ -1473,7 +2367,15 @@
       "reservation": "SC",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Doravarisatram",
+        "Naidupet",
+        "Ojili",
+        "Pellakur",
+        "Sullurupeta",
+        "Tada"
+      ]
     },
     {
       "ac_no": 62,
@@ -1482,7 +2384,11 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Pentapadu",
+        "Tadepalligudem"
+      ]
     },
     {
       "ac_no": 86,
@@ -1491,7 +2397,13 @@
       "reservation": "SC",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Medikonduru",
+        "Phirangipuram",
+        "Tadikonda",
+        "Tullur"
+      ]
     },
     {
       "ac_no": 151,
@@ -1500,7 +2412,13 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Peddapappur",
+        "Peddavaduguru",
+        "Tadpatri",
+        "Yadiki"
+      ]
     },
     {
       "ac_no": 61,
@@ -1509,7 +2427,12 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Attili",
+        "Iragavaram",
+        "Tanuku"
+      ]
     },
     {
       "ac_no": 3,
@@ -1518,7 +2441,13 @@
       "reservation": "Gen",
       "loksabha": "Srikakulam",
       "district_id": "srikakulam",
-      "district_name": "Srikakulam"
+      "district_name": "Srikakulam",
+      "mandals": [
+        "Kotabommali",
+        "Nandigam",
+        "Santhabommali",
+        "Tekkali"
+      ]
     },
     {
       "ac_no": 91,
@@ -1527,7 +2456,11 @@
       "reservation": "Gen",
       "loksabha": "Guntur",
       "district_id": "guntur",
-      "district_name": "Guntur"
+      "district_name": "Guntur",
+      "mandals": [
+        "Kollipara",
+        "Tenali"
+      ]
     },
     {
       "ac_no": 162,
@@ -1536,7 +2469,15 @@
       "reservation": "Gen",
       "loksabha": "Rajampet",
       "district_id": "annamayya",
-      "district_name": "Annamayya"
+      "district_name": "Annamayya",
+      "mandals": [
+        "B.Kothakota",
+        "Kurabalakota",
+        "Mulakalacheruvu",
+        "Pedda Thippasamudram",
+        "Peddamandyam",
+        "Thambalapalle"
+      ]
     },
     {
       "ac_no": 167,
@@ -1545,7 +2486,10 @@
       "reservation": "Gen",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Tirupati (Rural)"
+      ]
     },
     {
       "ac_no": 69,
@@ -1554,7 +2498,13 @@
       "reservation": "SC",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Atlapragada Konduru",
+        "Gampalagudem",
+        "Tiruvuru",
+        "Vissannapeta"
+      ]
     },
     {
       "ac_no": 35,
@@ -1563,7 +2513,12 @@
       "reservation": "Gen",
       "loksabha": "Kakinada",
       "district_id": "kakinada",
-      "district_name": "Kakinada"
+      "district_name": "Kakinada",
+      "mandals": [
+        "Kotananduru",
+        "Thondangi",
+        "Tuni"
+      ]
     },
     {
       "ac_no": 123,
@@ -1572,7 +2527,17 @@
       "reservation": "Gen",
       "loksabha": "Nellore",
       "district_id": "sri_potti_sriramulu_nellore",
-      "district_name": "Sri Potti Sriramulu Nellore"
+      "district_name": "Sri Potti Sriramulu Nellore",
+      "mandals": [
+        "Duttalur",
+        "Jaladanki",
+        "Kaligiri",
+        "Kondapuram",
+        "Seetharamapuram",
+        "Udayagiri",
+        "Varikuntapadu",
+        "Vinjamur"
+      ]
     },
     {
       "ac_no": 60,
@@ -1581,7 +2546,14 @@
       "reservation": "Gen",
       "loksabha": "Narasapuram",
       "district_id": "west_godavari",
-      "district_name": "West Godavari"
+      "district_name": "West Godavari",
+      "mandals": [
+        "Akividu",
+        "Bhimavaram",
+        "Kalla",
+        "Palacoderu",
+        "Undi"
+      ]
     },
     {
       "ac_no": 63,
@@ -1590,7 +2562,13 @@
       "reservation": "Gen",
       "loksabha": "Eluru",
       "district_id": "eluru",
-      "district_name": "Eluru"
+      "district_name": "Eluru",
+      "mandals": [
+        "Bhimadole",
+        "Ganapavaram",
+        "Nidamarru",
+        "Unguturu"
+      ]
     },
     {
       "ac_no": 149,
@@ -1599,7 +2577,14 @@
       "reservation": "Gen",
       "loksabha": "Anantapur",
       "district_id": "ananthapuramu",
-      "district_name": "Ananthapuramu"
+      "district_name": "Ananthapuramu",
+      "mandals": [
+        "Beluguppa",
+        "Kudair",
+        "Uravakonda",
+        "Vajrakarur",
+        "Vidapanakal"
+      ]
     },
     {
       "ac_no": 89,
@@ -1608,7 +2593,14 @@
       "reservation": "SC",
       "loksabha": "Bapatla",
       "district_id": "bapatla",
-      "district_name": "Bapatla"
+      "district_name": "Bapatla",
+      "mandals": [
+        "Amruthalur",
+        "Bhattiprolu",
+        "Kolluru",
+        "Tsunduru",
+        "Vemuru"
+      ]
     },
     {
       "ac_no": 122,
@@ -1617,7 +2609,15 @@
       "reservation": "Gen",
       "loksabha": "Tirupati",
       "district_id": "tirupati",
-      "district_name": "Tirupati"
+      "district_name": "Tirupati",
+      "mandals": [
+        "Balayapalli",
+        "Dakkili",
+        "Kaluvoya",
+        "Rapur",
+        "Sydapuram",
+        "Venkatagiri"
+      ]
     },
     {
       "ac_no": 80,
@@ -1626,7 +2626,10 @@
       "reservation": "Gen",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Vijayawada (Rural)"
+      ]
     },
     {
       "ac_no": 81,
@@ -1635,7 +2638,10 @@
       "reservation": "Gen",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Vijayawada (Rural)"
+      ]
     },
     {
       "ac_no": 79,
@@ -1644,7 +2650,10 @@
       "reservation": "Gen",
       "loksabha": "Vijayawada",
       "district_id": "ntr",
-      "district_name": "NTR"
+      "district_name": "NTR",
+      "mandals": [
+        "Vijayawada (Rural)"
+      ]
     },
     {
       "ac_no": 99,
@@ -1653,7 +2662,13 @@
       "reservation": "Gen",
       "loksabha": "Narasaraopet",
       "district_id": "palnadu",
-      "district_name": "Palnadu"
+      "district_name": "Palnadu",
+      "mandals": [
+        "Bollapalle",
+        "Ipuru",
+        "Nuzendla",
+        "Savalyapuram H/O Kanamarlapudi"
+      ]
     },
     {
       "ac_no": 21,
@@ -1662,7 +2677,10 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Visakhapatnam (Rural)"
+      ]
     },
     {
       "ac_no": 23,
@@ -1671,7 +2689,10 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Visakhapatnam (Rural)"
+      ]
     },
     {
       "ac_no": 22,
@@ -1680,7 +2701,10 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Visakhapatnam (Rural)"
+      ]
     },
     {
       "ac_no": 24,
@@ -1689,7 +2713,11 @@
       "reservation": "Gen",
       "loksabha": "Visakhapatnam",
       "district_id": "visakhapatnam",
-      "district_name": "Visakhapatnam"
+      "district_name": "Visakhapatnam",
+      "mandals": [
+        "Gopalapatnam",
+        "Mulagada"
+      ]
     },
     {
       "ac_no": 18,
@@ -1698,7 +2726,10 @@
       "reservation": "Gen",
       "loksabha": "Vizianagaram",
       "district_id": "vizianagaram",
-      "district_name": "Vizianagaram"
+      "district_name": "Vizianagaram",
+      "mandals": [
+        "Vizianagaram Rural"
+      ]
     },
     {
       "ac_no": 144,
@@ -1707,7 +2738,12 @@
       "reservation": "Gen",
       "loksabha": "Kurnool",
       "district_id": "kurnool",
-      "district_name": "Kurnool"
+      "district_name": "Kurnool",
+      "mandals": [
+        "Gonegandla",
+        "Nandavaram",
+        "Yemmiganur"
+      ]
     },
     {
       "ac_no": 102,
@@ -1716,7 +2752,14 @@
       "reservation": "SC",
       "loksabha": "Ongole",
       "district_id": "markapuram",
-      "district_name": "Markapuram"
+      "district_name": "Markapuram",
+      "mandals": [
+        "Dornala",
+        "Peda Araveedu",
+        "Pullalacheruvu",
+        "Tripuranthakam",
+        "Yerragondapalem"
+      ]
     }
   ],
   "mandals": [
